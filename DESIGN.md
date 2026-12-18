@@ -1,7 +1,7 @@
 ---
 name: Intelligence assessment
 description: The look of the analysis subpages. A dark estimate document: answer first, a contents list, evidence as a ledger with its source, judgments with bracketed confidence.
-applies-to: docs/analysis.html (the thread readings and the claims ledger).
+applies-to: docs/analysis.html (the thread readings and the claims ledger); docs/capabilities.html (the definitions of superintelligence, the labs' thresholds, and the measured record mapped against them).
 not-for: docs/index.html (the timeline keeps its own look: one page, a phone layout and a wide layout chosen by media query)
 colors:
   page: "#1e1e1e"      # grey, set apart from the cryptographic watch's near-black
@@ -94,6 +94,15 @@ These pages are edited by the `update-situation` command. The design must never 
 - Don't add colour outside the token set, and don't use colour for emphasis in running text. Colour carries meaning only: status (red, orange, teal, grey) and confidence (teal, amber).
 - Don't add web fonts. The owner chose the system font.
 - Don't use em dashes in copy (house style; see the stop-slop rules).
+
+## The capabilities page (docs/capabilities.html)
+
+Hand-maintained; the watch job never writes it. Same masthead, contents rail, tokens and confidence language as the analysis page, no script.
+
+- The map is two tables in a `.tablewrap`: DeepMind's Levels of AGI ladder annotated with the record, then the labs' own thresholds. On phones each row stacks with `data-h` labels; nothing scrolls sideways.
+- Table status chips use the claims ledger's meaning (`open`, `met`, `missed`, `moved`) so the page and the ledger agree. A `.st.self` chip (amber) marks a threshold only the lab itself measures; amber here means self-measured, nothing else.
+- Definitions are quoted verbatim, one card per maker, `.who` carries the source. A paraphrase never goes in a quotation.
+- Measurements come from the timeline's sourced record (`docs/events.js`); a self-measured result is labelled `[self-measured]` in its `.who`. The bottom line is a `.bottom` panel with a `.turn`; the gaps are a `.dark` list.
 
 ## The claims ledger (inside docs/analysis.html)
 

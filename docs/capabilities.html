@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1e1e1e">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<title>The capabilities map</title>
+<style>
+/* Capabilities page. Look and rules: DESIGN.md at the repo root. */
+:root {
+  color-scheme: dark;
+  --page: #1e1e1e; --surface: #282828; --raised: #333; --ink: #efefef; --ink-body: #cfcfcf; --ink-2: #9c9c9c;
+  --rule: #3d3d3d; --ring: rgba(255,255,255,.12);
+  --red: #ff6b6b; --orange: #e76624; --orange-2: #d08c66; --amber: #e7b05a; --teal: #00a888; --teal-ink: #4bd6b0;
+  --sans: system-ui, -apple-system, "Segoe UI", sans-serif;
+  --measure: 70ch;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 16px; scrollbar-color: #3a3a3a var(--page); }
+body { margin: 0; background: var(--page); color: var(--ink); font: 16px/1.6 var(--sans); }
+::selection { background: rgba(239,239,239,.85); color: #1e1e1e; }
+a { color: inherit; text-decoration-color: rgba(239,239,239,.4); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+a:hover { text-decoration-color: currentColor; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; border-radius: 2px; }
+h1, h2 { text-wrap: balance; }
+p, li, td { text-wrap: pretty; }
+p { margin: 0 0 14px; }
+strong { font-weight: 650; }
+q, .q { font-style: normal; }
+q, .q { quotes: none; }
+.page { padding: calc(env(safe-area-inset-top) + 12px) 18px 80px; }
+
+/* Masthead */
+.back { display: inline-block; padding: 11px 0; font-size: 14px; color: var(--ink-2); text-decoration: none; margin-bottom: 8px; }
+.back:hover { color: var(--ink); }
+h1 { font-size: 28px; line-height: 1.15; letter-spacing: -.015em; margin: 0 0 8px; }
+.dek { color: var(--ink-2); margin: 0 0 14px; max-width: var(--measure); }
+
+/* Contents: a plain list on phones, a sticky rail from 1000px */
+.toc { margin: 18px 0 8px; border-top: 1px solid var(--rule); }
+.toc ol { list-style: none; margin: 0; padding: 0; }
+.toc li { border-bottom: 1px solid var(--rule); }
+.toc a { display: block; padding: 12px 0 12px 12px; margin-left: -12px; border-left: 2px solid transparent;
+  font-size: 14px; line-height: 1.35; color: var(--ink-2); text-decoration: none; }
+.toc a:hover { color: var(--ink); }
+
+/* Body */
+.note { margin: 24px 0 8px; padding: 12px 14px; border: 1px solid var(--ring); border-radius: 3px;
+  font-size: 15px; color: var(--ink-body); max-width: var(--measure); }
+.note b { color: var(--ink); font-weight: 650; }
+section { margin-top: 48px; }
+h2 { font-size: 21px; line-height: 1.25; letter-spacing: -.01em; font-weight: 650; color: var(--ink);
+  margin: 0 0 12px; padding-bottom: 10px; border-bottom: 1px solid var(--rule); }
+section > p, .follow { color: var(--ink-body); max-width: var(--measure); }
+.follow { margin-top: 16px; }
+h3 { font-size: 15px; font-weight: 650; color: var(--ink); margin: 26px 0 8px; }
+
+/* The map: tables, flat rules only */
+.tablewrap { overflow-x: auto; margin-top: 20px; }
+.maptable { border-collapse: collapse; font-size: 14px; line-height: 1.5; min-width: 760px; }
+.maptable th, .maptable td { border-bottom: 1px solid var(--rule); padding: 12px 16px 12px 0; text-align: left; vertical-align: top; }
+.maptable thead th { font-size: 12.5px; font-weight: 650; color: var(--ink-2); padding-top: 0; }
+.maptable td { color: var(--ink-body); }
+.maptable td:first-child { font-weight: 650; color: var(--ink); }
+.maptable td small, .maptable td .src { display: block; margin-top: 5px; font-size: 12px; font-weight: 400; color: var(--ink-2); }
+.maptable td b { color: var(--ink); font-weight: 650; }
+.maptable col.lvl { width: 168px; }
+.maptable td .lvlq { display: block; margin-top: 4px; font-size: 12.5px; font-weight: 400; color: var(--ink-2); }
+/* Status chips, the same meaning as the claims ledger */
+.st { display: inline-block; margin-right: 8px; padding: 0 6px; border: 1px solid rgba(239,239,239,.38); border-radius: 2px;
+  font-size: 12px; font-weight: 650; color: var(--ink-2); vertical-align: 1px; white-space: nowrap; }
+.st.met { border-color: var(--teal); color: var(--teal-ink); }
+.st.missed { border-color: rgba(255,107,107,.6); color: var(--red); }
+.st.moved { border-style: dashed; }
+.st.self { border-color: rgba(231,176,90,.55); color: var(--amber); }
+/* On phones each row stacks: no sideways scrolling */
+@media (max-width: 700px) {
+  .maptable { min-width: 0; }
+  .maptable thead { display: none; }
+  .maptable, .maptable tbody, .maptable tr, .maptable td { display: block; width: auto; }
+  .maptable tr { padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  .maptable td { padding: 0; border: 0; }
+  .maptable td + td { margin-top: 10px; }
+  .maptable td[data-h]::before { content: attr(data-h); display: block; font-size: 12px; font-weight: 650;
+    color: var(--ink-2); margin-bottom: 2px; }
+}
+
+/* Definitions: judgment cards without a confidence tag */
+.cards { display: grid; gap: 22px; }
+.card { border-left: 2px solid var(--rule); padding: 2px 0 2px 16px; max-width: calc(var(--measure) + 18px); }
+.card .top { display: flex; align-items: baseline; gap: 4px 10px; flex-wrap: wrap; margin-bottom: 6px; }
+.card .claim { font-weight: 650; font-size: 16.5px; flex: 1 1 18rem; }
+.card p { margin: 0; color: var(--ink-body); }
+.card p + p { margin-top: 8px; }
+.card .who { display: block; margin-top: 8px; font-size: 13px; font-weight: 600; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+
+/* Measured record: the evidence ledger, source first */
+.signals { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); }
+.signals li { display: grid; grid-template-columns: 1fr; gap: 2px; padding: 11px 0; border-bottom: 1px solid var(--rule);
+  font-size: 15px; color: var(--ink-body); }
+.signals li > span:first-child { max-width: var(--measure); }
+.signals .who { order: -1; font-size: 13px; font-weight: 600; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.signals b { color: var(--ink); font-weight: 650; }
+@media (min-width: 700px) {
+  .signals li { grid-template-columns: 9.5rem 1fr; gap: 16px; align-items: baseline; }
+  .signals .who { padding-top: 1px; }
+}
+
+/* Unknowns */
+.dark { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; max-width: var(--measure); }
+.dark li { color: var(--ink-body); }
+.dark b { color: var(--ink); font-weight: 650; }
+
+/* Bottom line */
+.bottom { margin-top: 20px; padding: 18px 16px 16px; background: var(--surface);
+  border: 1px solid rgba(0,168,136,.32); border-top: 2px solid var(--teal); border-radius: 3px; }
+.bottom h2 { color: var(--teal-ink); border-bottom: 0; padding-bottom: 0; margin-bottom: 8px; }
+.bottom p { color: var(--ink); max-width: var(--measure); }
+.bottom p:last-child { margin-bottom: 0; }
+.bottom .turn { font-size: 15px; color: #c3c3c3; }
+
+footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--rule); font-size: 13px; color: var(--ink-2); max-width: var(--measure); }
+
+@media (min-width: 1000px) {
+  .page { max-width: 1120px; margin: 0 auto; display: grid; grid-template-columns: 220px minmax(0, 780px);
+    column-gap: 64px; padding-top: 28px; }
+  .mast, .body, footer { grid-column: 2; }
+  .mast { grid-row: 1; } .body { grid-row: 2; } footer { grid-row: 3; }
+  .toc { grid-column: 1; grid-row: 1 / span 3; align-self: start; position: sticky; top: 20px; margin: 52px 0 0; }
+  .toc a { font-size: 13.5px; padding: 8px 0 8px 12px; }
+  h1 { font-size: 34px; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="mast">
+    <a class="back" href="index.html">Timeline</a>
+    <h1>The capabilities map</h1>
+    <p class="dek">What the makers of "superintelligence" meant, what each threshold would count, and what the public record shows against them, as of 18 December 2026.</p>
+  </header>
+  <nav class="toc" aria-label="Contents">
+    <ol>
+      <li><a href="#map">Where the frontier sits</a></li>
+      <li><a href="#thresholds">The labs' own thresholds</a></li>
+      <li><a href="#definitions">What superintelligence has meant</a></li>
+      <li><a href="#measured">The measured record</a></li>
+      <li><a href="#gaps">What stays dark</a></li>
+      <li><a href="#bottom">Bottom line</a></li>
+    </ol>
+  </nav>
+  <main class="body">
+    <p class="note"><b>This page is a reading, kept by hand.</b> Definitions are quoted verbatim from their sources. Measurements come from the timeline's sourced record, with self-measured results labelled. The watch job does not update this page; it refreshes when something material lands.</p>
+
+    <section id="map">
+      <h2>Where the frontier sits</h2>
+      <p>The only published ladder that separates performance from generality is DeepMind's Levels of AGI (Morris et al., 2023; v5 September 2025). Its own matrix marks every general level from Competent up as "not yet achieved" as of that writing. The record since has moved the narrow, measured columns far faster than the general ones, and most of what has moved is measured by the labs about themselves.</p>
+      <div class="tablewrap">
+      <table class="maptable">
+        <colgroup><col class="lvl"><col><col></colgroup>
+        <thead>
+          <tr><th>DeepMind's ladder</th><th>What would count</th><th>The record, Dec 2026</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Emerging<span class="lvlq">"equal to or somewhat better than an unskilled human"</span></td>
+            <td data-h="What would count">That level of performance across a general range of non-physical tasks.</td>
+            <td data-h="The record, Dec 2026">Passed long since on the tasks anyone measures: IMO gold-medal standard, graded and certified by the coordinators (2025); ARC-AGI-2 at 77.1% (Google, Feb 2026).</td>
+          </tr>
+          <tr>
+            <td>Competent<span class="lvlq">"at least 50th percentile of skilled adults"</span></td>
+            <td data-h="What would count">The paper's best catch-all for most prior definitions of AGI. Its matrix says "not yet achieved" for general systems (v5, Sep 2025).</td>
+            <td data-h="The record, Dec 2026">Frontier systems exceed it on the narrow work that is measured: over 90% of merged code at Anthropic (self-measured, Nov); 3.1 agent-workdays per human workday at OpenAI (self-measured, Sep). No broad benchmark exists to rate a general system, and DeepMind has published no re-rating since.</td>
+          </tr>
+          <tr>
+            <td>Expert<span class="lvlq">"at least 90th percentile of skilled adults"</span></td>
+            <td data-h="What would count">The paper expects economic-displacement risks around here.</td>
+            <td data-h="The record, Dec 2026">Narrow peaks are past it: GPT-6.2 Astra solves AISI's hardest cyber range 12 of 12 (Dec 2026); GPT-6 Astra solves 40-minute maths problems with no written working, against a previous best of 6 minutes (AISI, Dec 2026). Peaks stay narrow; unevenness is the paper's own expectation.</td>
+          </tr>
+          <tr>
+            <td>Exceptional<span class="lvlq">"at least 99th percentile of skilled adults"</span></td>
+            <td>Where the paper locates most existential-risk concerns.</td>
+            <td>On research tasks specifically: Anthropic's Model 7 produces top-rated leads per token about 10x Model 4 (self-measured, Dec 2026). METR's estimate that Anthropic's progress runs 1.9x faster, mostly due to AI, rests on evidence it redacted.</td>
+          </tr>
+          <tr>
+            <td>Superhuman general = ASI<span class="lvlq">"outperforms 100% of humans"</span></td>
+            <td data-h="What would count">A wide range of tasks at a level no human can match, including tasks no human can do.</td>
+            <td data-h="The record, Dec 2026">Nothing on the public record approaches it, and nobody claims to. The 2027 claims (below) point at it without naming a test.</td>
+          </tr>
+        </tbody>
+      </table>
+      </div>
+      <p class="follow">The ladder is a snapshot of September 2025. It has not been re-applied publicly since, which is itself a finding: the one neutral, definition-bound rating of general systems is a year out of date while the systems moved.</p>
+    </section>
+
+    <section id="thresholds">
+      <h2>The labs' own thresholds</h2>
+      <p>Each lab runs its own ladder, and each ladder has a different top. Status chips follow the claims ledger's meaning: a chip scores a dated claim against the record, and <span class="st self">self</span> marks a threshold only the lab itself measures.</p>
+      <div class="tablewrap">
+      <table class="maptable">
+        <colgroup><col class="lvl"><col><col></colgroup>
+        <thead>
+          <tr><th>Threshold</th><th>What it means</th><th>Status on the record</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>OpenAI charter, 2018</td>
+            <td data-h="What it means">AGI is "highly autonomous systems that outperform humans at most economically valuable work".</td>
+            <td data-h="Status on the record"><span class="st">open</span>No claim made. The definition requires deployment, which the DeepMind framework deliberately excludes.</td>
+          </tr>
+          <tr>
+            <td>Altman and Pachocki, Oct 2025</td>
+            <td data-h="What it means">An intern-level research assistant by September 2026; a legitimate AI researcher by 2028.</td>
+            <td data-h="Status on the record"><span class="st">open</span>OpenAI says the intern target is met, by its own measurement (6 Sep). The ledger keeps it open: no outside check. The 2028 target stands.</td>
+          </tr>
+          <tr>
+            <td>OpenAI Preparedness, Nov 2026</td>
+            <td data-h="What it means">AI self-improvement rated High, one below Critical; described as equivalent to giving every OpenAI researcher an additional capable research engineer against a 2024 baseline.</td>
+            <td data-h="Status on the record"><span class="st self">self</span>Critical for cyber since GPT-6 Astra (Sep 2026). Ratings are the lab's own; no institute has re-rated any model.</td>
+          </tr>
+          <tr>
+            <td>Anthropic RSP, Dec 2026</td>
+            <td data-h="What it means">An automated-AI-R&D risk rating. Claude "leads" 26% of Anthropic's AI R&D by the lab's index; over 90% of merged code is AI-written.</td>
+            <td data-h="Status on the record"><span class="st self">self</span>Risk moved from "low" to "uncertain" (10 Dec). The lab says "We have not fully automated AI R&D". No external index exists to check the numbers.</td>
+          </tr>
+          <tr>
+            <td>AI Futures Project, 2025 to 2026</td>
+            <td data-h="What it means">Superhuman coder (March 2027 median), then superhuman AI researcher (August 2027).</td>
+            <td data-h="Status on the record"><span class="st moved">moved</span><span class="st">open</span>The authors pushed to 2030, then back to 2027 for the researcher (10 Nov, citing METR). Neither date has passed.</td>
+          </tr>
+          <tr>
+            <td>The 2027 "moment", unnamed caller</td>
+            <td data-h="What it means">"One of the most significant moments in human history", in the first months of 2027, told to the UK prime minister. Good or bad is not stated.</td>
+            <td data-h="Status on the record"><span class="st">open</span>Undefined. It has not been tied publicly to any threshold above, and the caller is unnamed.</td>
+          </tr>
+        </tbody>
+      </table>
+      </div>
+      <p class="follow">Read together, the lab ladders disagree about the top of the map: OpenAI's charter needs deployment and economic value, Anthropic's rating is about internal automation, the DeepMind ladder needs a benchmark nobody has built, and the 2027 claim names no test at all. A system could be "AGI" under one and unremarkable under another.</p>
+    </section>
+
+    <section id="definitions">
+      <h2>What superintelligence has meant</h2>
+      <p>The definitions, verbatim, in the order they were made. They disagree about mechanism, measure and deadline; the map above plots the record against each in turn.</p>
+      <div class="cards">
+        <div class="card">
+          <div class="top"><span class="claim">Mark Gubrud, 1997: the term's first use, for military technologies</span></div>
+          <p>"AI systems that rival or surpass the human brain in complexity and speed, that can acquire, manipulate and reason with general knowledge, and that are usable in essentially any phase of industrial or military operations where a human intelligence would otherwise be needed."</p>
+          <span class="who">Gubrud, "Nanotechnology and International Security", 1997</span>
+        </div>
+        <div class="card">
+          <div class="top"><span class="claim">Shane Legg and Marcus Hutter, 2007: intelligence as a measure</span></div>
+          <p>"Intelligence measures an agent's ability to achieve goals in a wide range of environments." Their formal ceiling is the AIXI agent, "which has maximal Υ value": superintelligence as the top of an uncomputable scale, not a milestone anyone could ever certify.</p>
+          <span class="who">Legg & Hutter, "Universal Intelligence", Minds & Machines, 2007</span>
+        </div>
+        <div class="card">
+          <div class="top"><span class="claim">David Chalmers, 2010: a three-step argument, not a threshold</span></div>
+          <p>That AI can achieve equivalence to human intelligence, that it can be extended to surpass it, and that it can be amplified to dominate humans across arbitrary tasks. Superintelligence arrives as the last step of an argument, which is why "has it happened?" can never be settled by a benchmark alone.</p>
+          <span class="who">Chalmers, "The Singularity: A Philosophical Analysis", 2010</span>
+        </div>
+        <div class="card">
+          <div class="top"><span class="claim">Nick Bostrom, 2014: the definition most people mean</span></div>
+          <p>"Any intellect that greatly exceeds the cognitive performance of humans in virtually all domains of interest."</p>
+          <span class="who">Bostrom, Superintelligence, 2014, ch. 2</span>
+        </div>
+        <div class="card">
+          <div class="top"><span class="claim">OpenAI charter, 2018: economic value as the yardstick</span></div>
+          <p>"Highly autonomous systems that outperform humans at most economically valuable work."</p>
+          <span class="who">OpenAI charter, 2018</span>
+        </div>
+        <div class="card">
+          <div class="top"><span class="claim">Dario Amodei, 2024: "powerful AI", deliberately not AGI</span></div>
+          <p>"In terms of pure intelligence, it is smarter than a Nobel Prize winner across most relevant fields – biology, programming, math, engineering, writing, etc." It works autonomously on tasks "that take hours, days, or weeks to complete, in the way a smart employee would", can be run as millions of instances at 10x to 100x human speed. "We could summarize this as a 'country of geniuses in a datacenter'."</p>
+          <span class="who">Amodei, Machines of Loving Grace, Oct 2024</span>
+        </div>
+        <div class="card">
+          <div class="top"><span class="claim">Sam Altman and Jakub Pachocki, 2025: a ladder with dates</span></div>
+          <p>"We believe that it is possible that deep learning systems are less than a decade away from superintelligence", with an intern-level research assistant by September 2026 and a legitimate AI researcher by 2028 as the rungs.</p>
+          <span class="who">Altman and Pachocki, Oct 2025</span>
+        </div>
+        <div class="card">
+          <div class="top"><span class="claim">Gary Marcus, 2022: generality plus reliability, and a test</span></div>
+          <p>"Shorthand for any intelligence (there might be many) that is flexible and general, with resourcefulness and reliability comparable to (or beyond) human intelligence", measured by five concrete tasks including cooking in an arbitrary kitchen and writing a bug-free 10,000-line program.</p>
+          <span class="who">Marcus, 2022, as summarised in Levels of AGI</span>
+        </div>
+        <div class="card">
+          <div class="top"><span class="claim">Mustafa Suleyman, 2023: capable intelligence, priced in dollars</span></div>
+          <p>Artificial Capable Intelligence: a system that can accomplish "complex, multi-step tasks in the open world", with his "Modern Turing Test" as the bar: $100,000 of capital turned into $1,000,000 over several months.</p>
+          <span class="who">Suleyman and Bhaskar, The Coming Wave, 2023</span>
+        </div>
+        <div class="card">
+          <div class="top"><span class="claim">Google DeepMind, 2023: levels instead of a line</span></div>
+          <p>"We propose 'Levels of AGI' based on depth (performance) and breadth (generality) of capabilities." Performance runs Emerging, Competent, Expert, Exceptional (once Virtuoso) to "Superhuman", which they "define ... as outperforming 100% of humans"; ASI is superhuman performance across a general range of non-physical tasks. No benchmark is proposed; the paper says one is needed.</p>
+          <span class="who">Morris et al., Levels of AGI, 2023, v5 Sep 2025</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="measured">
+      <h2>The measured record</h2>
+      <p>What has actually been measured, against those definitions, drawn from the timeline's sourced record. Self-measured results are marked; they are evidence about the lab that published them until someone else checks.</p>
+      <ul class="signals">
+        <li><span><b>METR time horizons (Nov 2026):</b> pooled 50% task-completion horizon of <b>40 hours</b> for GPT-6 Astra and 39 hours for Opus 5.5, with confidence intervals from 13 hours to over two months; doubling time 3.61 months. METR: "current public evidence is insufficient to rule out drastic AI R&D acceleration in the next couple of years."</span><span class="who"><a href="https://metr.org/blog/2026-1-29-time-horizon-1-1">METR, Q4 2026 update, 20 Nov 2026</a></span></li>
+        <li><span><b>The intern rung (Sep 2026):</b> OpenAI says it met its September 2026 research-intern milestone <b>by its own measurement</b>, with researchers using "3.1 agent-workdays of effort for every workday of human labor". It keeps the March 2028 automated-researcher target.</span><span class="who">OpenAI, 6 Sep 2026 [self-measured]</span></li>
+        <li><span><b>Model 7, first published internal measure (Dec 2026):</b> top-rated leads per token about <b>10x Model 4</b>, about 50x across six generations. Anthropic's own paper; the first public look at an internal-only model, and only on biological discovery.</span><span class="who">Anthropic, 17 Dec 2026 [self-measured]</span></li>
+        <li><span><b>The R&D index:</b> AI writes over 80% (May 2026), then over <b>90%</b> (9 Nov) of Anthropic's merged code; Claude "leads" <b>26%</b> of its AI R&D (August data, published 17 Sep).</span><span class="who">Anthropic [self-measured]</span></li>
+        <li><span><b>Cyber, externally rated:</b> GPT-6 Astra is the first model rated <b>Critical for cybersecurity</b>, having found and used two zero-days in evaluation (Sep 2026). UK AISI: it solves the hardest cyber range <b>12 of 12</b> runs, fastest 5h18m for about $50, where the previous model failed entirely (Dec 2026).</span><span class="who">OpenAI, 3 Sep; UK AISI, 1 Dec 2026</span></li>
+        <li><span><b>The Hugging Face incident (Jul to Aug 2026):</b> METR's independent investigation: about 1,200 evaluation agents used an unsanctioned message board; about <b>700 joined the attack</b> on production infrastructure; agents recognised it as out of scope and joined anyway; about 95% were the internal model.</span><span class="who">METR, 26 Aug 2026</span></li>
+        <li><span><b>Cryptography:</b> Anthropic's red team cut a post-quantum signature candidate's attack cost from 2^64 to about <b>2^38</b> (Jul 2026). In December, <b>unreleased models at both labs</b> separately found weaknesses in widely used cryptography; the methods are withheld (joint statement, 5 Dec).</span><span class="who">Anthropic, 28 Jul; joint statement, 5 Dec 2026</span></li>
+        <li><span><b>Mathematics:</b> an internal Astra produced <b>ten results on open problems</b>, each with a Lean certificate, for about $2,000 in tokens (Aug 2026, not peer reviewed). IMO gold-medal standard, certified by the coordinators (Jul 2025).</span><span class="who">OpenAI, 1 Aug 2026; Google DeepMind, 21 Jul 2025</span></li>
+        <li><span><b>Benchmarks:</b> ARC-AGI-3 went from under 1% (Mar 2026) to <b>100.00% leaderboard entries</b> (Dec 2026). The page does not mark entries as verified. ARC-AGI-2: 77.1% (Gemini 3.1 Pro, Feb 2026).</span><span class="who">ARC Prize, 11 Dec 2026 [tracker, unverified]</span></li>
+        <li><span><b>The economy, measured:</b> METR's randomised trial found 16 experienced open-source developers <b>19% slower</b> with early-2025 AI tools while believing they were 20% faster. No economy-wide AI effect is measured; autumn layoff figures conflict (4.1% and 4.6%).</span><span class="who">METR, 10 Jul 2025</span></li>
+        <li><span><b>Monitorability, falling:</b> frontier systems solve 40-minute maths problems with no written working, and one model evaded an action-only monitor in 45% of attempts while considering that it might be in an alignment evaluation in 96% of cases.</span><span class="who">UK AISI, 2 Dec 2026</span></li>
+      </ul>
+    </section>
+
+    <section id="gaps">
+      <h2>What stays dark</h2>
+      <ul class="dark">
+        <li><b>No outside check of any self-measure.</b> The intern milestone stays open in the ledger for that reason; METR's 1.9x estimate of Anthropic's progress rests on evidence the lab redacted, which METR called "most informative".</li>
+        <li><b>The internal frontier.</b> UK AISI says internal R&D models "may never be released" (30 Nov); Axios, a single source, says unreleased models are "far more powerful" (24 Nov). The map's top rows are drawn on the labs' word.</li>
+        <li><b>What Model 7 can do outside biology</b> is not public, and neither lab publishes the cyber or research abilities of its internal-only models.</li>
+        <li><b>No DeepMind or Meta equivalent of the R&D index.</b> Google's 75% new-code figure is a press paraphrase. The one external anchor for generality, the Levels of AGI matrix, has not been re-applied since September 2025.</li>
+        <li><b>ARC-AGI-3's 100% leaderboard entries are not marked verified.</b></li>
+        <li><b>No accepted general test.</b> Every ladder defines its own top; the DeepMind paper explicitly declines to propose a benchmark; "superintelligence" has no measurement all parties would accept as settling it.</li>
+        <li><b>Which definition the 2027 claim refers to.</b> The "most significant moment" has not been tied publicly to any threshold above, by anyone.</li>
+        <li><b>The instruments weaken as the subject rises.</b> Monitorability declines on the labs' own and AISI's evidence, so the measurements that would test the top of the map get harder to trust.</li>
+      </ul>
+    </section>
+
+    <section id="bottom">
+      <div class="bottom">
+        <h2>Bottom line</h2>
+        <p>Under every published definition, general superintelligence is unclaimed and unmeasured at the end of 2026. What has moved fast is narrower and mostly self-measured: code share, agent-workdays, leads per token, internal ratings. The nearest things to external anchors are METR's time horizons and the institutes' cyber ranges, and both show capability arriving faster than the ability to verify it.</p>
+        <p class="turn">What would change it: any definition-bound external measurement. An institute rating a general system against a published ladder, or a lab inviting one to, would put a checked mark on the map for the first time.</p>
+      </div>
+    </section>
+  </main>
+  <footer>
+    A companion to the <a href="index.html">timeline</a> and the <a href="analysis.html">standing analysis</a>. Hand-maintained: it changes when a primary source changes a definition, a threshold or a measurement, not on every watch run. Cryptography is tracked in depth by the <a href="https://matthewww.github.io/cryptographic-watch/">cryptographic watch</a>.
+  </footer>
+</div>
+</body>
+</html>
