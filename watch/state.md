@@ -33,3 +33,4 @@ Last checked: Friday 18 December 2026 14:00 UTC
 - Musk, Huang, Suleyman, LeCun, Narayanan: no readable dated 2026 prediction found.
 - Congressional bills (Frontier Model Visibility Act, Slotkin moratorium, others): headlines only.
 - Release-tracker-only model dates (Sonnet 5, Sonnet 5.5, GPT-6 Sol/Luna, Gemini 4 Hydrogen, Mistral Large 4, Mythos 5.1).
+- Skydive (14 Dec): a product feature, not material for the timeline; its architecture, voice and video streamed as tokens straight into GPT-6.1 Terra, is recorded on the capabilities page's gap matrix instead. Not to be re-triaged.
