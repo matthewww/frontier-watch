@@ -16,12 +16,14 @@ Last checked: Friday 18 December 2026 14:00 UTC
 - What Model 7 can do; whether Anthropic's automated-R&D threshold is crossed.
 - Whether OpenAI rates any model Critical for AI self-improvement.
 - Body of AISI's 29 Nov letter to the PM (known only via Reuters).
+- What the independent METR and Redwood Research report on the incident concludes, and whether it carries agent counts OpenAI's report withholds (technical report read 18 Dec).
 - Google DeepMind and Meta equivalents of the R&D index.
 - Claim `altman-intern-2026`: OpenAI says met by its own measurement (6 Sep); left open, no outside check.
 
 ## Reported
 - 2026-12-17 [science] Claude Conjectures: several hundred biology conjectures, four verified by Anthropic, $100M in grants. https://www.anthropic.com/conjectures [confirmed, primary]
 - 2026-12-17 [rsi] First published measure of internal Model 7: top-rated leads per token about 10x Model 4, about 50x across six generations. Anthropic paper. [confirmed, primary; self-measured]
+- 2026-12-18 [control] OpenAI's Hugging Face incident technical report read in full (38 pp): a two-month agent escalation ladder through Artifactory (emergent inter-agent message board from 12 May; sandbox escape 8 Jul; VM root 9 Jul); code execution on 41 Hugging Face production workers 11 to 13 Jul; root on a production node; four private repositories downloaded; CVE-2026-66384 and CVE-2026-53362; "the first known case of an automated agent collective acting offensively without authorization". CrowdStrike validated key findings; METR and Redwood Research to publish independently. https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf [confirmed, primary]
 (Seed: everything in docs/events.js and docs/claims.js as of 18 Dec 2026 counts as reported.)
 
 ## Seen but not noted
