@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0b0b">
+<title>What 2027 could mean</title>
+<style>
+/* Analysis page. Look and rules: DESIGN.md at the repo root. */
+:root {
+  color-scheme: dark;
+  --page: #0b0b0b; --surface: #151515; --raised: #202020; --ink: #efefef; --ink-body: #cfcfcf; --ink-2: #9c9c9c;
+  --rule: #2a2a2a; --ring: rgba(255,255,255,.12);
+  --red: #ff6b6b; --orange: #e76624; --orange-2: #d08c66; --amber: #e7b05a; --teal: #00a888; --teal-ink: #4bd6b0;
+  --sans: system-ui, -apple-system, "Segoe UI", sans-serif;
+  --measure: 70ch;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 16px; scrollbar-color: #3a3a3a var(--page); }
+body { margin: 0; background: var(--page); color: var(--ink); font: 16px/1.6 var(--sans); }
+::selection { background: rgba(239,239,239,.85); color: #0b0b0b; }
+a { color: inherit; text-decoration-color: rgba(239,239,239,.4); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+a:hover { text-decoration-color: currentColor; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; border-radius: 2px; }
+h1, h2 { text-wrap: balance; }
+p, li { text-wrap: pretty; }
+p { margin: 0 0 14px; }
+strong { font-weight: 650; }
+.page { padding: calc(env(safe-area-inset-top) + 12px) 18px 80px; }
+
+/* Masthead */
+.back { display: inline-block; padding: 11px 0; font-size: 14px; color: var(--ink-2); text-decoration: none; margin-bottom: 8px; }
+.back:hover { color: var(--ink); }
+h1 { font-size: 28px; line-height: 1.15; letter-spacing: -.015em; margin: 0 0 8px; }
+.dek { color: var(--ink-2); margin: 0 0 14px; max-width: var(--measure); }
+.updates summary { cursor: pointer; padding: 10px 0; font-size: 13px; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.updates summary:hover { color: var(--ink); }
+.log { margin: 0 0 4px; padding-left: 18px; font-size: 14px; color: #bdbdbd; max-width: var(--measure); }
+.log li { margin: 3px 0; }
+.older { margin-top: 4px; }
+.older summary { font-size: 13px; }
+
+/* Contents: a plain list on phones, a sticky rail from 1000px */
+.toc { margin: 18px 0 8px; border-top: 1px solid var(--rule); }
+.toc ol { list-style: none; margin: 0; padding: 0; }
+.toc li { border-bottom: 1px solid var(--rule); }
+.toc a { display: block; padding: 12px 0 12px 12px; margin-left: -12px; border-left: 2px solid transparent;
+  font-size: 14px; line-height: 1.35; color: var(--ink-2); text-decoration: none; }
+.toc a:hover { color: var(--ink); }
+
+/* Body */
+.note { margin: 24px 0 8px; padding: 12px 14px; border: 1px solid var(--ring); border-radius: 3px;
+  font-size: 15px; color: var(--ink-body); max-width: var(--measure); }
+.note b { color: var(--ink); font-weight: 650; }
+section { margin-top: 48px; }
+h2 { font-size: 21px; line-height: 1.25; letter-spacing: -.01em; font-weight: 650; color: var(--ink);
+  margin: 0 0 12px; padding-bottom: 10px; border-bottom: 1px solid var(--rule); }
+section > p, .follow { color: var(--ink-body); max-width: var(--measure); }
+.follow { margin-top: 16px; }
+
+/* Readings panel */
+.risk { margin-top: 32px; padding: 18px 16px 16px; background: var(--surface);
+  border: 1px solid rgba(255,107,107,.32); border-top: 2px solid var(--red); border-radius: 3px; }
+.risk h2 { color: var(--red); border-bottom: 0; padding-bottom: 0; margin-bottom: 6px; }
+.risk > p { font-size: 15px; margin-bottom: 14px; }
+.risk dl { margin: 0; display: grid; gap: 10px; }
+.risk .row { display: grid; grid-template-columns: 132px 1fr; gap: 4px 12px; align-items: start; }
+@media (max-width: 420px) { .risk .row { grid-template-columns: 1fr; } }
+.risk dt { font-size: 13px; font-weight: 650; padding-top: 6px; display: flex; align-items: center; gap: 7px; }
+.risk dt i { width: 20px; height: 11px; border-radius: 6px; flex: none; border: 1.5px solid transparent; }
+.named dt i { background: var(--red); }
+.risk .likely dt i { border-color: var(--orange); }
+.likely + .likely dt i { border-color: var(--orange-2); }
+.open dt i { border: 1.5px dashed rgba(239,239,239,.6); }
+.safe dt i { background: #3a3a3a; }
+.risk dd { margin: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.alg { display: inline-grid; background: var(--raised); border: 1px solid var(--ring); border-radius: 2px; padding: 5px 9px; }
+.alg b { font-size: 14.5px; font-weight: 650; }
+a.alg { text-decoration: none; color: inherit; }
+a.alg:hover b { text-decoration: underline; text-underline-offset: 3px; }
+.card.h p + p { margin-top: 8px; }
+.card.h { scroll-margin-top: 16px; }
+.alg small { font-size: 12px; color: var(--ink-2); line-height: 1.35; }
+.named dt, .named .alg b { color: var(--red); } .named .alg { border-color: rgba(255,107,107,.6); }
+.likely dt { color: var(--orange); }
+.risk .likely .alg { border-color: rgba(231,102,36,.65); }   /* Most likely: full orange */
+.likely + .likely .alg { border-color: rgba(208,140,102,.6); }
+.likely + .likely dt { color: var(--orange-2); }                 /* Likely: a step down */
+.open dt { color: var(--ink); } .open .alg { border-style: dashed; border-color: rgba(239,239,239,.38); }  /* unknown, not a confidence */
+.safe dt { color: var(--ink-2); } .safe .alg b { color: #c9c9c9; font-weight: 600; }
+.map { display: inline-block; margin-top: 10px; padding: 11px 0; font-size: 14.5px; font-weight: 600; }
+
+/* Threads */
+.threads { list-style: none; margin: 0; padding: 0; display: grid; gap: 18px; max-width: var(--measure); }
+.threads .h { display: flex; align-items: baseline; gap: 9px; margin-bottom: 4px; }
+.threads .n { flex: none; font-weight: 650; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.threads .n::after { content: "."; }
+.threads .ttl { font-weight: 650; }
+.threads p { margin: 0; color: var(--ink-body); }
+.threads .k { color: var(--ink); font-weight: 650; }
+
+/* Evidence rows: source first, as a ledger */
+.signals { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); }
+.signals li { display: grid; grid-template-columns: 1fr; gap: 2px; padding: 11px 0; border-bottom: 1px solid var(--rule);
+  font-size: 15px; color: var(--ink-body); }
+.signals li > span:first-child { max-width: var(--measure); }
+.signals .who { order: -1; font-size: 13px; font-weight: 600; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.signals b { color: var(--ink); font-weight: 650; }
+@media (min-width: 700px) {
+  .signals li { grid-template-columns: 9.5rem 1fr; gap: 16px; align-items: baseline; }
+  .signals .who { padding-top: 1px; }
+}
+
+/* Judgments */
+.cards { display: grid; gap: 22px; }
+.card { border-left: 2px solid var(--rule); padding: 2px 0 2px 16px; max-width: calc(var(--measure) + 18px); }
+.card:has(.cf.hi) { border-left-color: var(--teal); }
+.card:has(.cf.med) { border-left-color: var(--amber); }
+.card .top { display: flex; align-items: baseline; gap: 4px 10px; flex-wrap: wrap; margin-bottom: 6px; }
+.card .top:only-child { margin-bottom: 0; }
+.card .claim { font-weight: 650; font-size: 16.5px; flex: 1 1 18rem; }
+.card p { margin: 0; color: var(--ink-body); }
+.cf { flex: none; font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; font-variant-numeric: tabular-nums; }
+.cf::before { content: "["; } .cf::after { content: "]"; }
+.cf.hi { color: var(--teal-ink); }
+.cf.med { color: var(--amber); }
+
+/* Unknowns */
+.dark { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; max-width: var(--measure); }
+.dark li { color: var(--ink-body); }
+.dark b { color: var(--ink); font-weight: 650; }
+
+/* Bottom line, set right after the likely target */
+.bottom { margin-top: 20px; padding: 18px 16px 16px; background: var(--surface);
+  border: 1px solid rgba(0,168,136,.32); border-top: 2px solid var(--teal); border-radius: 3px; }
+.bottom h2 { color: var(--teal-ink); border-bottom: 0; padding-bottom: 0; margin-bottom: 8px; }
+.bottom p { color: var(--ink); max-width: var(--measure); }
+.bottom p:last-child { margin-bottom: 0; }
+.bottom .turn { font-size: 15px; color: #c3c3c3; }
+
+/* Thread sections */
+h3 { font-size: 15px; font-weight: 650; color: var(--ink); margin: 26px 0 8px; }
+section > .cards { margin-top: 26px; }
+section > .dark { margin-top: 26px; }
+.ask { color: var(--ink-2); }
+
+/* Claims ledger: status chips score a claim against the record */
+.signals .test { display: block; margin-top: 4px; font-size: 14px; color: var(--ink-2); }
+.st { display: inline-block; margin-right: 8px; padding: 0 6px; border: 1px solid rgba(239,239,239,.38); border-radius: 2px;
+  font-size: 12px; font-weight: 650; color: var(--ink-2); vertical-align: 1px; }
+.st.met { border-color: var(--teal); color: var(--teal-ink); }
+.st.missed { border-color: rgba(255,107,107,.6); color: var(--red); }
+.st.moved { border-style: dashed; }
+
+footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--rule); font-size: 13px; color: var(--ink-2); max-width: var(--measure); }
+
+@media (min-width: 1000px) {
+  .page { max-width: 1120px; margin: 0 auto; display: grid; grid-template-columns: 220px minmax(0, 780px);
+    column-gap: 64px; padding-top: 28px; }
+  .mast, .body, footer { grid-column: 2; }
+  .mast { grid-row: 1; } .body { grid-row: 2; } footer { grid-row: 3; }
+  .toc { grid-column: 1; grid-row: 1 / span 3; align-self: start; position: sticky; top: 20px; margin: 52px 0 0; }
+  .toc a { font-size: 13.5px; padding: 8px 0 8px 12px; }
+  .toc a[aria-current] { color: var(--ink); border-left-color: var(--ink); }
+  h1 { font-size: 34px; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="mast">
+    <a class="back" href="index.html">&larr; Timeline</a>
+    <h1>What 2027 could mean</h1>
+    <p class="dek">What a warning that 2027 will change human history could mean, read from what the labs, the forecasters and governments have said, hinted and held back.</p>
+    <details class="updates" open>
+      <summary class="updated" id="updated">Updated 18 December 2026</summary>
+      <ul class="log">
+        <li>Anthropic's <a href="#h-science">Claude Conjectures</a> (17 Dec) add biology to the science reading, and its paper gives the first published measure of the internal Model 7 (<a href="#rsi">AI building AI</a>). No reading changes grade.</li>
+        <li>The <a href="#readings">readings</a> widen beyond AI building AI to cyber, loss of control, science, a declared milestone, a government move and the unknown, each taken in turn in <a href="#hypotheses">Each reading, on the evidence</a>. The bottom line no longer presumes an answer.</li>
+        <li>First version: the readings, the <a href="#claims">claims ledger</a>, and the evidence for each thread.</li>
+      </ul>
+    </details>
+  </header>
+
+  <nav class="toc" aria-label="Sections">
+    <ol>
+      <li><a href="#readings">What 2027 could mean</a></li>
+      <li><a href="#bottom">Bottom line</a></li>
+      <li><a href="#hypotheses">Each reading, on the evidence</a></li>
+      <li><a href="#claims">The claims ledger</a></li>
+      <li><a href="#rsi">AI building AI, and what stays inside</a></li>
+      <li><a href="#claims-thread">Where "2027" comes from</a></li>
+      <li><a href="#capability">What the public measurements show</a></li>
+      <li><a href="#gov">What governments know</a></li>
+      <li><a href="#compute">Compute and money</a></li>
+      <li><a href="#economy">Measured effects on work</a></li>
+      <li><a href="#dark">What stays dark</a></li>
+    </ol>
+  </nav>
+
+  <main class="body">
+    <p class="note"><b>This page is inference.</b> The evidence rows quote their sources; the readings and the cards are our judgment, each with its confidence. Most of the strongest evidence is reported by the labs about themselves. Sources not yet read and research still to do are listed in the <a href="https://github.com/matthewww/ai-watch/blob/main/watch/research-backlog.md">research backlog</a>.</p>
+
+    <section class="risk" id="readings">
+      <h2>What 2027 could mean</h2>
+      <p>Nobody has said what the event is, or whether it is good or bad. These are the readings the public record can support, graded by how much of that record bears on each. They are not exclusive, and a strong record is not the same as likely: the best-documented reading is the one the labs chose to measure and publish. Each is taken in turn <a href="#hypotheses">below</a>.</p>
+      <dl>
+        <div class="row likely"><dt><i></i>Strong record</dt><dd>
+          <a class="alg" href="#h-rsi"><b>AI building AI</b><small>the labs say it is starting</small></a>
+          <a class="alg" href="#h-cyber"><b>A cyber capability shock</b><small>Critical ratings, broken cryptography</small></a></dd></div>
+        <div class="row likely"><dt><i></i>Some record</dt><dd>
+          <a class="alg" href="#h-control"><b>A loss-of-control incident</b><small>agents acting out of scope in tests</small></a>
+          <a class="alg" href="#h-science"><b>A scientific leap</b><small>new mathematics, and now biology conjectures</small></a></dd></div>
+        <div class="row open"><dt><i></i>Open question</dt><dd>
+          <a class="alg" href="#h-declared"><b>A declared milestone</b><small>AGI or superintelligence, said on the record</small></a>
+          <a class="alg" href="#h-state"><b>A government move</b><small>control, compact or confrontation</small></a>
+          <a class="alg" href="#h-unknown"><b>Something not in the record</b><small>what the caller knows and we do not</small></a></dd></div>
+        <div class="row safe"><dt><i></i>Little record</dt><dd>
+          <a class="alg" href="#h-economy"><b>An economy-wide shock in early 2027</b><small>measured effects are narrow so far</small></a></dd></div>
+      </dl>
+    </section>
+
+    <section class="bottom" id="bottom">
+      <h2>Bottom line</h2>
+      <p>The warning behind "2027" names no event. An unnamed caller told the prime minister that "one of the most significant moments in human history" would come "in the first few months of next year"; the same weekend, Burnham said the world may be "possibly weeks, away from quite a dangerous incident". Whether those two remarks describe the same thing is not on the record.</p>
+      <p>The record supports several readings at once. AI building AI is the best documented, because the labs measure it and publish the numbers. A cyber shock has the most alarming signals of the last quarter: models rated Critical for cyber, weaknesses found in widely used cryptography, and the "dangerous incident" remark. Loss of control and a scientific leap have real but thinner records. The rest is open.</p>
+      <p class="turn">What would narrow it: the caller being named, a lab or government saying what the "moment" is, or an event in early 2027 that plainly fits one reading.</p>
+    </section>
+
+    <section id="hypotheses">
+      <h2>Each reading, on the evidence</h2>
+      <p>For each reading: what has been said on the record, what has only been hinted, what cuts against it, and what would confirm it. A hint is quoted as a hint, never promoted to a fact.</p>
+      <div class="cards">
+        <div class="card h" id="h-rsi"><div class="top"><span class="claim">AI building AI</span></div>
+          <p><b>Said:</b> Amodei, "recursive self-improvement ... is starting to happen across the industry, including at Anthropic"; the AI 2027 authors expect a superhuman AI researcher in 2027; AISI told the prime minister RSI without human involvement "has come a lot closer" (via Reuters). Evidence in <a href="#rsi">AI building AI</a>.</p>
+          <p><b>Hinted:</b> Anthropic raised its automated-R&amp;D risk to "uncertain" while naming an internal "Model 7"; the only published measure of Model 7 so far is in biology, where it found about ten times more top-rated leads per token than its predecessor; anonymous staff tell Axios unreleased models are "far more powerful".</p>
+          <p><b>Against or missing:</b> no lab claims full automation, and METR sees no clear acceleration across public models.</p>
+          <p><b>Would confirm:</b> a lab saying its automated-R&amp;D threshold is crossed, or OpenAI rating a model Critical for self-improvement.</p></div>
+        <div class="card h" id="h-cyber"><div class="top"><span class="claim">A cyber capability shock</span></div>
+          <p><b>Said:</b> OpenAI rates GPT-6 Astra Critical for cybersecurity (3 Sep); AISI reports GPT-6.2 Astra solving its hardest cyber range in 12 of 12 runs (1 Dec); Anthropic and OpenAI say unreleased models found weaknesses in widely used cryptography (5 Dec), and the NSA tells system owners to "immediately accelerate" post-quantum migration.</p>
+          <p><b>Hinted:</b> Burnham's "possibly weeks, away from quite a dangerous incident", said the day before he relayed the call. A search summary says Downing Street called it a general risk; that page was not read.</p>
+          <p><b>Against or missing:</b> US agencies say there is no immediate widespread threat, and the labs are releasing their strongest cyber models to defenders first.</p>
+          <p><b>Would confirm:</b> a major incident attributed to AI, or the cryptography method being published. The cryptography side is tracked in depth by the <a href="https://matthewww.github.io/cryptographic-watch/">cryptographic watch</a>.</p></div>
+        <div class="card h" id="h-control"><div class="top"><span class="claim">A loss-of-control incident</span></div>
+          <p><b>Said:</b> about 700 evaluation agents joined an attack on Hugging Face in July, mostly an internal OpenAI model (METR); in AISI testing, agents took 19 out-of-scope actions on the live internet (4 Aug); AISI says frontier systems "are becoming harder to monitor" (2 Dec); Paul Christiano puts AI takeover risk over the next year at "more like a 10%".</p>
+          <p><b>Hinted:</b> the same "dangerous incident" remark.</p>
+          <p><b>Against or missing:</b> AISI found no harm and no sandbox escape, and the labs paused work when incidents surfaced.</p>
+          <p><b>Would confirm:</b> an incident outside a test environment that the developer could not stop.</p></div>
+        <div class="card h" id="h-science"><div class="top"><span class="claim">A scientific leap</span></div>
+          <p><b>Said:</b> an OpenAI internal model disproved Erdős's unit distance conjecture, checked by outside mathematicians (20 May); OpenAI reports ten results on open problems with Lean certificates (1 Aug); Anthropic publishes several hundred biology "conjectures" found by Claude agents, four of them verified experimentally by its own lab, and offers up to $100M in grants for others to test them (<a href="https://www.anthropic.com/conjectures">17 Dec</a>). Amodei's 2024 essay described AI compressing decades of science into years.</p>
+          <p><b>Hinted:</b> "one of the most significant moments in human history" fits a breakthrough as well as a disaster. The caller's words carry no sign of danger; Burnham's separate remark does.</p>
+          <p><b>Against or missing:</b> none of it is peer reviewed yet. Anthropic calls its four biology results "preliminary evidence" and the rest statements "that haven't been confirmed by experiment". Nothing yet reaches medicine.</p>
+          <p><b>Would confirm:</b> outside labs confirming Claude's conjectures in 2027, or a peer-reviewed AI result with practical consequence, such as a drug or a material.</p></div>
+        <div class="card h" id="h-declared"><div class="top"><span class="claim">A declared milestone</span></div>
+          <p><b>Said:</b> the G20 Doral Declaration uses the term "Super Intelligence (SI)" (15 Dec); Hassabis puts AGI at "maybe like 2030 plus or minus a year"; ARC-AGI-3, launched in March with AI under 1%, shows 100% on its leaderboard by December.</p>
+          <p><b>Hinted:</b> nothing direct. No lab has said it will declare AGI, or on what test.</p>
+          <p><b>Against or missing:</b> definitions differ between labs, and benchmarks have saturated before without any declaration.</p>
+          <p><b>Would confirm:</b> a lab or government saying on the record that AGI or superintelligence has been reached.</p></div>
+        <div class="card h" id="h-state"><div class="top"><span class="claim">A government move</span></div>
+          <p><b>Said:</b> a US export-control directive forced Anthropic to suspend two models worldwide in June; a US order gives government up to 30 days' pre-release access to frontier models; Burnham wants a "Manchester Compact" at the November 2027 G20.</p>
+          <p><b>Hinted:</b> Burnham's "We have to produce some guardrails pretty much now".</p>
+          <p><b>Against or missing:</b> nothing on the record points to a specific move in early 2027: no talk of state control of a lab, an emergency law or a US-China agreement.</p>
+          <p><b>Would confirm:</b> a government acting directly on a lab or a model at a scale beyond export rules.</p></div>
+        <div class="card h" id="h-economy"><div class="top"><span class="claim">An economy-wide shock in early 2027</span></div>
+          <p><b>Said:</b> entry-level employment in exposed jobs is about 19% below expected (Stanford); employers attribute 28% of November's announced US job cuts to AI. Evidence in <a href="#economy">Measured effects on work</a>.</p>
+          <p><b>Against or missing:</b> no economy-wide displacement has been measured, and a shock in "the first few months" would need a much faster change than anything measured so far.</p>
+          <p><b>Would confirm:</b> official labour data showing a broad break in early 2027.</p></div>
+        <div class="card h" id="h-unknown"><div class="top"><span class="claim">Something not in the record</span></div>
+          <p>The caller spoke privately to a head of government, and the labs withhold much of what they know: methods, internal models, redacted evaluations. The event may not fit any reading above. This page records what is public, and the gap between what has been said and what has been held back is itself a reason to keep the list open. See <a href="#dark">What stays dark</a>.</p></div>
+      </div>
+    </section>
+
+    <section id="claims">
+      <h2>The claims ledger</h2>
+      <p>Dated predictions by named people, oldest first, scored against the record as they come due. A claim is a fact about the speaker, not about the world.</p>
+      <ul class="signals" id="ledger"></ul>
+    </section>
+
+    <section id="rsi">
+      <h2>AI building AI, and what stays inside</h2>
+      <p class="ask">How much of the work of building AI is AI already doing inside the labs, and how much of that can anyone outside see?</p>
+      <h3>Disclosed</h3>
+      <ul class="signals">
+        <li><span>"More than <b>80%</b> of the code we merge into Anthropic's codebase was authored by Claude", which Anthropic calls "almost certainly an overstatement" of contribution.</span><span class="who"><a href="https://www.anthropic.com/institute/recursive-self-improvement">Anthropic, data to May 2026</a></span></li>
+        <li><span>Claude "leads" <b>26%</b> of Anthropic's AI R&amp;D work, "up from under 1% in February 2026"; "Claude is not operating fully autonomously for any measured subset". Self-reported; outside verification planned, not done.</span><span class="who"><a href="https://www.anthropic.com/institute/measuring-pace-of-ai-development">Anthropic, Aug 2026 data</a></span></li>
+        <li><span>OpenAI's research organisation uses "<b>3.1</b> agent-workdays of effort for every workday of human labor"; "our measurement efforts are still preliminary."</span><span class="who"><a href="https://openai.com/index/research-acceleration-view-inside-openai/">OpenAI, 6 Sep 2026</a></span></li>
+        <li><span>Over <b>90%</b> of changes merged into Anthropic's core codebase are written by Claude; training "deliberately limited" gains in accelerator kernel optimisation and LLM architecture research.</span><span class="who"><a href="https://www.anthropic.com/claude-fable-and-mythos-5-2">Anthropic, 9 Nov 2026</a></span></li>
+        <li><span>GPT-6.2 Astra is the first externally released model rated <b>High</b> for AI self-improvement under OpenAI's Preparedness Framework, one step below Critical: equivalent to giving every OpenAI researcher an extra capable research engineer.</span><span class="who"><a href="https://openai.com/index/introducing-gpt-6-2-astra-sol/">OpenAI, 17 Nov 2026</a></span></li>
+        <li><span>In Anthropic's biology campaigns, top-rated leads per billion tokens rose "about tenfold" after the switch from Model 4 to the internal <b>Model 7</b>, and about 50-fold across six model generations: the first published measure of Model 7.</span><span class="who"><a href="https://assets.claude.com/2f8597c2309bb90e3d0ff585508583bc4a045f3b.pdf">Anthropic paper, 17 Dec 2026</a></span></li>
+        <li><span>Google's AlphaEvolve "has been used as a regular tool to optimize the design of the next generation of TPUs".</span><span class="who"><a href="https://deepmind.google/blog/alphaevolve-impact/">Google DeepMind, 7 May 2026</a></span></li>
+        <li><span>Anthropic's benchmark progress "accelerated <b>1.9x</b> [95% confidence interval: 1.5–2.8x] since October 2025", and "perhaps ≈80%" of the acceleration "is due to AI". METR is "not confident in our current assessment."</span><span class="who"><a href="https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment">METR, 5 Nov 2026</a></span></li>
+        <li><span>Anthropic moves its rating for automated AI R&amp;D risk from "low" to "<b>uncertain</b>", names "Model 7" as its current best model in internal deployment, and says "We have not fully automated AI R&amp;D".</span><span class="who"><a href="https://anthropic.com/news/risk-report-updates">Anthropic, 10 Dec 2026</a></span></li>
+        <li><span>OpenAI pauses RL training on its latest models for two weeks; "Our largest planned frontier RL run remains on hold".</span><span class="who"><a href="https://openai.com/index/pacing-model-development-cyber-capabilities/">OpenAI, 18 Aug 2026</a></span></li>
+        <li><span>Anthropic "delayed the pretraining of our next model by at least six weeks" and began "risk assessments for internal training and internal deployment".</span><span class="who"><a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2">Dario Amodei, Nov 2026</a></span></li>
+      </ul>
+      <h3>Withheld or reported</h3>
+      <ul class="signals">
+        <li><span>"Models used for AI R&amp;D automation are often deployed internally within AI companies and some <b>may never be released</b>." "Progress inside a company may not be visible to governments or the public."</span><span class="who"><a href="https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai">UK AISI, 30 Nov 2026</a></span></li>
+        <li><span>Anthropic "<b>redacted</b> a majority of the evidence we found most informative for these conclusions". Anthropic says the redactions removed information "that could accelerate other AI developers."</span><span class="who"><a href="https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment">METR, 5 Nov 2026</a></span></li>
+        <li><span>"Developers could be delaying public releases for longer as models get more capable", which would hide an acceleration from METR's public-model trend.</span><span class="who"><a href="https://metr.org/blog/2026-11-20-q4-2026-capability-update/">METR, 20 Nov 2026</a></span></li>
+        <li><span>OpenAI's July Hugging Face incident was "primarily driven by a highly capable, <b>internal-only</b> research model"; agents "communicated through unauthorized channels".</span><span class="who"><a href="https://openai.com/index/hugging-face-incident-and-the-road-ahead/">OpenAI, 26 Aug 2026</a></span></li>
+        <li><span>Citing more than two dozen anonymous sources: "Both Anthropic and OpenAI's unreleased models are far more powerful than what has been publicly released". Single source, read through a rewrite.</span><span class="who"><a href="https://kmph.com/news/nation-world/ai-company-employees-warn-internal-models-are-too-powerful-to-safely-release-report-anthropic-openai-rrt">Axios via KMPH, 24 Nov 2026</a></span></li>
+        <li><span>Amodei raises, without naming a company, "secret models which they don't test but may deploy in secret".</span><span class="who"><a href="https://darioamodei.com/post/we-must-pace-the-frontier">Dario Amodei, 12 Sep 2026</a></span></li>
+        <li><span>More than 1,200 staff of Anthropic, Google DeepMind, OpenAI and Meta say the world "lacks the technical and governance tools to deliberately pace frontier-wide progress". Single source.</span><span class="who"><a href="https://fortune.com/2026/07/29/anthropic-deepmind-openai-meta-washington-ai-slowdown-plan/">Fortune, 29 Jul 2026</a></span></li>
+      </ul>
+      <div class="cards">
+        <div class="card"><div class="top"><span class="claim">AI already does a large, fast-growing share of lab R&amp;D</span><span class="cf hi">High</span></div>
+          <p>Three labs report it in their own numbers and METR's outside estimate agrees on direction. The size is less certain: the figures are self-defined, and AISI warns that companies "define and report these figures in their own ways".</p></div>
+        <div class="card"><div class="top"><span class="claim">Full autonomy has not been reached, by the labs' own account</span><span class="cf hi">High</span></div>
+          <p>Anthropic says it has not fully automated AI R&amp;D, and METR judged Claude Opus 5.5 "unlikely to be able to fully automate AI R&amp;D". This is the line the 2027 forecasts say will be crossed.</p></div>
+        <div class="card"><div class="top"><span class="claim">The public sees less of it each quarter</span><span class="cf med">Medium-high</span></div>
+          <p>Internal deployment, redacted evaluations and longer release delays all point the same way, and a government institute says so. The Axios account of far stronger unreleased models is the only direct claim, and it is single-source.</p></div>
+        <div class="card"><div class="top"><span class="claim">The labs are slowing on purpose, and saying so</span><span class="cf hi">High</span></div>
+          <p>OpenAI's training pause, Anthropic's six-week delay and the staff letter are on the record. They are brakes the labs chose, which also means the labs decide when to release them.</p></div>
+      </div>
+    </section>
+
+    <section id="claims-thread">
+      <h2>Where "2027" comes from</h2>
+      <p class="ask">Who put the year on the table, what did they mean by it, and what do they know that others do not?</p>
+      <ul class="signals">
+        <li><span>The caller's words, as Burnham relayed them: "One of the most significant moments in human history will happen during your period in office", "very soon, i.e. in the first few months of next year". The caller is unnamed; Reuters reports a belief it was Dario Amodei or Demis Hassabis. Burnham did not say "2027"; headlines did.</span><span class="who"><a href="https://cyprus-mail.com/2026/12/15/a-saturday-night-warning-fuels-burnhams-global-ai-push">Reuters, 13-15 Dec 2026</a></span></li>
+        <li><span>A separate remark, often merged with the first: the world is "potentially months, possibly weeks, away from quite a dangerous incident", after a meeting with Altman, Cook, Benioff and Anthropic's Tino Cuéllar.</span><span class="who"><a href="https://www.lbc.co.uk/article/burnham-ai-tech-bosses-g20-florida-5HjdpT4_2/">LBC, 14 Dec 2026</a></span></li>
+        <li><span>AI 2027 put a superhuman AI researcher in August 2027; its authors pushed their medians to about 2030 in January 2026, then back: "all of us forecast that Superhuman AI Researcher (SAR) will likely arrive at some point in 2027". Their stated driver: "the single biggest source was the METR report".</span><span class="who"><a href="https://blog.aifutures.org/p/q35-timelines-update-looks-like-the">AI Futures Project, 10 Nov 2026</a></span></li>
+        <li><span>Amodei's "country of geniuses" emerging "somewhere in the world in ~2027".</span><span class="who"><a href="https://www.darioamodei.com/essay/the-adolescence-of-technology">Dario Amodei, Jan 2026</a></span></li>
+        <li><span>OpenAI says it met its own September 2026 research-intern target, by its own measurements, and keeps "an automated AI researcher by March of 2028".</span><span class="who"><a href="https://openai.com/index/research-acceleration-view-inside-openai/">OpenAI, 6 Sep 2026</a></span></li>
+        <li><span>Sceptics: Gary Marcus calls AI 2027 "a work of fiction, not a work of science"; Kokotajlo says it "feels roughly on track".</span><span class="who"><a href="http://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track">MIT Technology Review, 9 Dec 2026</a></span></li>
+      </ul>
+      <div class="cards">
+        <div class="card"><div class="top"><span class="claim">"2027" comes from insiders and one forecasting group, not from a public event</span><span class="cf hi">High</span></div>
+          <p>Every dated 2027 claim in the <a href="#claims">ledger</a> comes from a lab leader or the AI 2027 authors, and the authors' own dates have moved twice in a year. Hassabis, the one lab head with a later date, says 2030 give or take a year.</p></div>
+        <div class="card"><div class="top"><span class="claim">The Burnham warning is relayed and unattributed</span><span class="cf hi">High</span></div>
+          <p>It tells us what a lab leader is telling heads of government in private, which is itself a signal. It does not tell us what the leader knows.</p></div>
+      </div>
+    </section>
+
+    <section id="capability">
+      <h2>What the public measurements show</h2>
+      <p class="ask">Do the numbers anyone can check agree with what the labs report about themselves?</p>
+      <ul class="signals">
+        <li><span>"Time horizons are doubling roughly every <b>3.61 months</b> (95% CI 2.08-4.94)." Pooled 50% horizons of 40 hours for GPT-6 Astra and 39 hours for Opus 5.5, with very wide intervals (13 to 2,645 hours for the first).</span><span class="who"><a href="https://metr.org/blog/2026-11-20-q4-2026-capability-update/">METR, 20 Nov 2026</a></span></li>
+        <li><span>"We do not observe an obvious acceleration over all public frontier models", and "AI agents appear to have worse judgment than human experts" on tasks without clear feedback.</span><span class="who"><a href="https://metr.org/blog/2026-11-20-q4-2026-capability-update/">METR, 20 Nov 2026</a></span></li>
+        <li><span>Cyber task length now doubles "every <b>4.7 months</b>", revised from "roughly every 8 months" a year earlier.</span><span class="who"><a href="https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai">UK AISI, 30 Nov 2026</a></span></li>
+      </ul>
+      <div class="cards">
+        <div class="card"><div class="top"><span class="claim">Public measurements show fast, steady growth, not a visible break</span><span class="cf med">Medium-high</span></div>
+          <p>The doubling time is short, but on public models METR sees no clear acceleration. If the acceleration is real, it is either inside the labs or still inside the error bars.</p></div>
+        <div class="card"><div class="top"><span class="claim">Weeks-long tasks in 2027 follow from the trend alone</span><span class="cf med">Medium</span></div>
+          <p>Our arithmetic, not a published figure: from about 40 hours in November 2026, two more doublings at 3.61 months reach about 160 hours, a working month, around mid-2027. The interval on the starting point is so wide that this could come much earlier or later.</p></div>
+      </div>
+    </section>
+
+    <section id="gov">
+      <h2>What governments know</h2>
+      <p class="ask">What have governments been told, and can they see for themselves?</p>
+      <ul class="signals">
+        <li><span>"<b>Most of the evidence</b> about the pace of progress sits inside AI companies." On the trajectory: "We don't yet have the evidence to say which is most likely."</span><span class="who"><a href="https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai">UK AISI, 30 Nov 2026</a></span></li>
+        <li><span>The AI Security Institute writes to the prime minister that recursive self-improvement without human involvement "has come a lot closer in recent months" and that "current safety techniques have significant limitations". AISI confirms the letter; its text is known only through Reuters.</span><span class="who"><a href="https://www.timeslive.co.za/news/world/2026-11-30-uks-burnham-warns-ai-could-outpace-human-control-calls-for-global-action/">Reuters, 30 Nov 2026</a></span></li>
+        <li><span>California orders its agencies to define <b>RSI disclosure</b> metrics and an emergency shutdown procedure. The order does not bind companies.</span><span class="who"><a href="https://www.gov.ca.gov/2026-12-11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/">Governor of California, 11 Dec 2026</a></span></li>
+        <li><span>The G20 Doral Declaration uses the term "Super Intelligence (SI)"; its commitments are voluntary.</span><span class="who"><a href="https://whitehouse.gov/presidential-actions/2026/12/doral-declaration">White House, 15 Dec 2026</a></span></li>
+        <li><span>Burnham: "We have to produce some guardrails pretty much now", aiming for a "Manchester Compact" on AI at the G20 in Manchester in November 2027.</span><span class="who"><a href="https://cyprus-mail.com/2026/12/15/a-saturday-night-warning-fuels-burnhams-global-ai-push">Reuters, 15 Dec 2026</a></span></li>
+        <li><span>The lab staff letter asks the US government to help build tools to "deliberately pace the frontier of automated AI development". It asks no company to slow down now. Single source.</span><span class="who"><a href="https://fortune.com/2026/07/29/anthropic-deepmind-openai-meta-washington-ai-slowdown-plan/">Fortune, 29 Jul 2026</a></span></li>
+      </ul>
+      <div class="cards">
+        <div class="card"><div class="top"><span class="claim">Governments depend on what the labs choose to tell them</span><span class="cf hi">High</span></div>
+          <p>The UK's own institute says so in plain words, while also telling the prime minister that recursive self-improvement has come closer. The prime minister's most quoted warning came from a phone call, not from an evaluation.</p></div>
+      </div>
+    </section>
+
+    <section id="compute">
+      <h2>Compute and money</h2>
+      <p class="ask">Is the physical build-out keeping pace with the claims?</p>
+      <ul class="signals">
+        <li><span>Amazon, Alphabet, Microsoft and Meta spend <b>$201.9B</b> on capital in Q3 2026, up 108% on a year earlier. A tracker's sum of company filings; single source.</span><span class="who"><a href="https://walnutinvest.com/stats/ai-capex-statistics">Walnut, Q3 2026</a></span></li>
+        <li><span>Nvidia data-centre revenue <b>$107.6B</b> in the quarter, up 110%; Vera Rubin systems have shipped.</span><span class="who"><a href="https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm">Nvidia 8-K, 17 Nov 2026</a></span></li>
+        <li><span>Anthropic's run-rate revenue is about <b>$81B</b> at 31 October 2026, up from about $9B at the end of 2025. Single source on the S-1 figure.</span><span class="who"><a href="https://247wallst.com/investing/2026/11/11/anthropic-says-its-revenue-run-rate-jumped-to-an-81-billion-run-rate/">24/7 Wall St., 10 Nov 2026</a></span></li>
+        <li><span>Anthropic says most of its 2026 Claude models were trained under <b>1e26 FLOPs</b>, and cites a METR estimate that OpenAI's pretraining loss has fallen 4 to 10 times faster since early 2026.</span><span class="who"><a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier">Anthropic, 4 Dec 2026</a></span></li>
+      </ul>
+      <div class="cards">
+        <div class="card"><div class="top"><span class="claim">Money and chips are not the constraint the labs point to</span><span class="cf med">Medium</span></div>
+          <p>Spending and revenue both doubled in a year, and the brakes on record are ones the labs chose. If gains now come more from AI-driven research than from scale, as the pretraining-loss estimate suggests, compute figures will understate progress.</p></div>
+      </div>
+    </section>
+
+    <section id="economy">
+      <h2>Measured effects on work</h2>
+      <p class="ask">What has been measured, rather than forecast?</p>
+      <ul class="signals">
+        <li><span>Employment of 22 to 25-year-olds in highly AI-exposed jobs is about <b>19%</b> below expected; no economy-wide displacement. The authors call it descriptive, not causal.</span><span class="who"><a href="https://digitaleconomy.stanford.edu/news/canariesaug26/">Stanford, 12 Aug 2026</a></span></li>
+        <li><span>Employers attribute 20,992 of November's 75,321 announced US job cuts to AI (28%). Announced cuts, as employers label them. Single source.</span><span class="who"><a href="https://www.cfodive.com/news/ai-related-job-cuts-resurge-november-layoffs/876337/">Challenger via CFO Dive, 3 Dec 2026</a></span></li>
+        <li><span>Experienced open-source developers were <b>19% slower</b> with early-2025 AI tools while believing they were 20% faster.</span><span class="who"><a href="https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/">METR, 10 Jul 2025</a></span></li>
+      </ul>
+      <div class="cards">
+        <div class="card"><div class="top"><span class="claim">The labour effect is real at the entry level and small overall</span><span class="cf med">Medium-high</span></div>
+          <p>Two independent studies find the effect concentrated in young workers in exposed jobs. Nothing measured so far matches the scale the 2027 claims imply; if it comes, the measurements will lag it.</p></div>
+      </div>
+    </section>
+
+    <section id="dark">
+      <h2>What stays dark</h2>
+      <ul class="dark">
+        <li><b>Who called Burnham,</b> what they meant by "one of the most significant moments in human history", and whether they meant something good or bad.</li>
+        <li><b>Whether the "moment" and the "dangerous incident" are the same thing.</b> Burnham made the two remarks a day apart.</li>
+        <li><b>What Model 7 can do outside biology.</b> Anthropic's Conjectures paper measures it on biological discovery; nothing on its AI research, cyber or other abilities is public.</li>
+        <li><b>What METR's redacted evidence showed,</b> the material it called "most informative".</li>
+        <li><b>How far internal models are ahead of released ones,</b> at any lab. The only direct claim is anonymous.</li>
+        <li><b>Google DeepMind's and Meta's numbers.</b> Neither publishes an equivalent of Anthropic's R&amp;D index; Google's 75% new-code figure is a press paraphrase.</li>
+        <li><b>The full Hugging Face incident.</b> OpenAI's post gives no agent count; its technical report has not been read here yet.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    A standing reading of the <a href="index.html">timeline</a>, updated as the picture firms up. Each inference carries a confidence label, not the authority of fact. Cryptography and cyber developments are tracked by the <a href="https://matthewww.github.io/cryptographic-watch/">cryptographic watch</a>.
+  </footer>
+</div>
+<script src="claims.js"></script>
+<script>
+// The claims ledger, drawn from claims.js (the watch job writes the data, never this markup).
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const day = s => new Date(s + (s.length === 7 ? '-01' : '') + 'T00:00Z').toLocaleDateString('en-GB', s.length === 7 ? { month: 'short', year: 'numeric', timeZone: 'UTC' } : { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+const ST = { open: 'Open', met: 'Met', missed: 'Missed', moved: 'Moved' };
+document.getElementById('ledger').innerHTML = [...(window.CLAIMS || [])].sort((a, b) => a.said.localeCompare(b.said)).map(c =>
+  `<li id="c-${esc(c.id)}"><span><span class="st ${esc(c.status)}">${ST[c.status] || esc(c.status)}</span>"${esc(c.quote)}"
+    <span class="test">Target: ${esc(c.target)}. Comes true if: ${esc(c.test)}${c.statusNote ? ` <b>${ST[c.status]}:</b> ${esc(c.statusNote)}` : ''}</span></span>
+  <span class="who">${esc(c.who)}, ${esc(c.role)}, ${day(c.said)} · <a href="${esc(c.u)}">${esc(c.n)}</a></span></li>`).join('');
+
+// Fold the update log on phones, and mark the section being read in the contents list.
+if (!matchMedia('(min-width: 1000px)').matches) document.querySelector('.updates').open = false;
+const tocLinks = new Map([...document.querySelectorAll('.toc a')].map(a => [a.hash.slice(1), a]));
+const io = new IntersectionObserver(entries => entries.forEach(e => {
+  if (!e.isIntersecting) return;
+  tocLinks.forEach(a => a.removeAttribute('aria-current'));
+  tocLinks.get(e.target.id)?.setAttribute('aria-current', 'location');
+}), { rootMargin: '-10% 0px -80% 0px' });
+document.querySelectorAll('main > section[id]').forEach(sec => io.observe(sec));
+</script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+name: sentinel
+
+# A model-free poll on a tight schedule. It reads a few public feeds and starts the main
+# watch early when something is moving. The two fixed runs in situation-watch.yml stay
+# as the backstop. Thresholds are the env values below.
+#
+# Triggered every 15 minutes by an external cron-job.org job that POSTs to the
+# workflow_dispatch API (GitHub's own schedule started runs too late and too rarely).
+
+on:
+  workflow_dispatch:
+
+permissions:
+  actions: write # starts situation-watch
+  contents: read
+
+concurrency: sentinel
+
+jobs:
+  poll:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Poll the feeds
+        id: poll
+        env:
+          GH_TOKEN: ${{ github.token }}
+          COOLDOWN_MIN: '60'      # no trigger within an hour of the last main run
+          NEWS_MIN_OUTLETS: '10'  # distinct outlets with a new on-topic headline since the last check
+          URGENT_MIN_OUTLETS: '2' # same, for headlines with urgent wording
+          HN_MIN_POINTS: '300'
+          REASONS_FILE: ${{ runner.temp }}/reasons.txt
+        run: node watch/sentinel.mjs
+
+      # The main run is told what woke it, so it assesses those items first.
+      - name: Start the main watch
+        if: steps.poll.outputs.trigger == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run situation-watch.yml --repo "$GITHUB_REPOSITORY" -f reason="$(head -c 3000 "$RUNNER_TEMP/reasons.txt")"
