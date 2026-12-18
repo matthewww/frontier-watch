@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0b0b0b">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
 <title>What 2027 could mean</title>
 <style>
 /* Analysis page. Look and rules: DESIGN.md at the repo root. */
@@ -419,12 +420,14 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--rule);
 <script>
 // The claims ledger, drawn from claims.js (the watch job writes the data, never this markup).
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+// hrefs come from the model-written claims file: render only http(s) links, never javascript:, data: etc.
+const href = u => /^https?:\/\//i.test(u || '') ? esc(u) : '#';
 const day = s => new Date(s + (s.length === 7 ? '-01' : '') + 'T00:00Z').toLocaleDateString('en-GB', s.length === 7 ? { month: 'short', year: 'numeric', timeZone: 'UTC' } : { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
 const ST = { open: 'Open', met: 'Met', missed: 'Missed', moved: 'Moved' };
 document.getElementById('ledger').innerHTML = [...(window.CLAIMS || [])].sort((a, b) => a.said.localeCompare(b.said)).map(c =>
   `<li id="c-${esc(c.id)}"><span><span class="st ${esc(c.status)}">${ST[c.status] || esc(c.status)}</span>"${esc(c.quote)}"
     <span class="test">Target: ${esc(c.target)}. Comes true if: ${esc(c.test)}${c.statusNote ? ` <b>${ST[c.status]}:</b> ${esc(c.statusNote)}` : ''}</span></span>
-  <span class="who">${esc(c.who)}, ${esc(c.role)}, ${day(c.said)} · <a href="${esc(c.u)}">${esc(c.n)}</a></span></li>`).join('');
+  <span class="who">${esc(c.who)}, ${esc(c.role)}, ${day(c.said)} · <a href="${href(c.u)}">${esc(c.n)}</a></span></li>`).join('');
 
 // Fold the update log on phones, and mark the section being read in the contents list.
 if (!matchMedia('(min-width: 1000px)').matches) document.querySelector('.updates').open = false;

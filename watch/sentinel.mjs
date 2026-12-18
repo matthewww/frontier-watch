@@ -42,7 +42,7 @@ const FEEDS = [
   ['METR', 'https://metr.org/feed.xml', /./],
   ['UK AISI', 'https://www.gov.uk/government/organisations/ai-security-institute.atom', /./],
   ['NIST', 'https://www.nist.gov/news-events/news/rss.xml', /\bAI\b|artificial intelligence|CAISI/i],
-  ['arXiv', 'http://export.arxiv.org/api/query?search_query=all:%22recursive%20self-improvement%22+OR+all:%22automated%20AI%20research%22+OR+all:%22AI%20scientist%22+OR+all:%22agentic%20discovery%22+OR+all:%22loss%20of%20control%22&sortBy=submittedDate&sortOrder=descending&max_results=30', TOPIC],
+  ['arXiv', 'https://export.arxiv.org/api/query?search_query=all:%22recursive%20self-improvement%22+OR+all:%22automated%20AI%20research%22+OR+all:%22AI%20scientist%22+OR+all:%22agentic%20discovery%22+OR+all:%22loss%20of%20control%22&sortBy=submittedDate&sortOrder=descending&max_results=30', TOPIC],
   ['AI Futures', 'https://blog.aifutures.org/feed', /./],
   ['CISA', 'https://www.cisa.gov/cybersecurity-advisories/all.xml', /\bAI\b|artificial intelligence|machine learning/i],
   ['No 10', 'https://www.gov.uk/government/organisations/prime-ministers-office-10-downing-street.atom', /\bAI\b|artificial intelligence/i],

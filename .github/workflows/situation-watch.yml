@@ -138,7 +138,10 @@ jobs:
             const vm = require('vm'), fs = require('fs'), c = { window: {} };
             for (const f of ['docs/events.js', 'docs/status.js', 'docs/claims.js']) vm.runInNewContext(fs.readFileSync(f, 'utf8'), c);
             if (!Array.isArray(c.window.EVENTS) || !c.window.EVENTS.length) throw new Error('no events');
-            if (!Array.isArray(c.window.CLAIMS)) throw new Error('no claims');"; then
+            if (!Array.isArray(c.window.CLAIMS)) throw new Error('no claims');
+            // links land in href="" on the pages: only http(s) may pass
+            for (const e of c.window.EVENTS) if (e.src && !/^https?:\/\//i.test(e.src.url || '')) throw new Error('bad event src url');
+            for (const l of c.window.CLAIMS) if (l.u && !/^https?:\/\//i.test(l.u)) throw new Error('bad claim source url');"; then
             echo "::warning::Timeline, status or claims no longer parses; dropping this run's edits to them and to the state"
             git checkout -- docs/events.js docs/status.js docs/claims.js watch/state.md
           fi
