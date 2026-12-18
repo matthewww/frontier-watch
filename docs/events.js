@@ -1,7 +1,7 @@
 window.CATS = { labs: "Labs", capability: "Capability", policy: "Policy & government", compute: "Compute", economy: "Economy" };
 // Threads that cut across the lanes. The lanes themselves cover capability, compute, government and economy.
 window.THREADS = { rsi: "AI building AI", cyber: "Cyber", control: "Control & incidents", science: "Science", claims: "2027 claims" };
-window.TODAY = "2026-12-18T14:00";
+window.TODAY = "2026-12-18T19:54";
 window.EVENTS = [
  {
   "iso": "2017-06-12",
@@ -2734,6 +2734,103 @@ window.EVENTS = [
   "src": {
    "url": "https://assets.claude.com/2f8597c2309bb90e3d0ff585508583bc4a045f3b.pdf",
    "name": "Anthropic paper"
+  }
+ },
+ {
+  "iso": "2026-12-16",
+  "label": "Dec 16",
+  "cat": "policy",
+  "threads": [],
+  "key": true,
+  "sentiment": "brake",
+  "impact": 3,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Four states sue the frontier labs, seeking a halt on high-risk releases",
+  "text": "Attorneys general of Kentucky, New Mexico, New Hampshire and Rhode Island (a bipartisan group) sue OpenAI, Anthropic, Google, Alphabet, Meta, SpaceX and the Chinese labs Alibaba, DeepSeek, Moonshot AI and Z.ai in US District Court in Rhode Island: a 111-page complaint filed 16 December, found in coverage on 18 December.\n\nThey ask that no new high-risk model be released until an independent third-party monitor approves it, plus assessor access, public reporting of incidents and \"near misses\", and no penalties on low-risk AI. \"AI companies should not be their own safety inspectors.\" The complaint compares AI to the nuclear age.",
+  "src": {
+   "url": "https://www.wkyufm.org/news/2026-12-16/kentucky-attorney-general-joins-multi-state-lawsuit-against-major-ai-companies-seeking-industry-regulations",
+   "name": "WKYU Public Radio"
+  }
+ },
+ {
+  "iso": "2026-12-16",
+  "label": "Dec 16",
+  "cat": "economy",
+  "threads": [],
+  "key": false,
+  "sentiment": "accel",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "New York FutureWorks Commission: entry-level postings down 20% in AI-exposed jobs",
+  "text": "Governor Hochul's FutureWorks Commission reports early-career postings in high AI-exposure roles down 20% from 2022 to 2025 statewide, and computer-and-math postings down 41% (49% in New York City). Analysis by the Burning Glass Institute and the Center for an Urban Future using Anthropic Economic Index task data; report released 16 December, figures read via PPC Land (single source; the PDF on governor.ny.gov not read).\n\n21 recommendations; none yet a committed funding or policy action.",
+  "src": {
+   "url": "https://ppc.land/hochuls-ai-panel-finds-entry-level-postings-in-ai-exposed-jobs-fell-20/",
+   "name": "PPC Land"
+  }
+ },
+ {
+  "iso": "2026-12-17",
+  "label": "Dec 17",
+  "cat": "policy",
+  "threads": [
+   "rsi",
+   "control"
+  ],
+  "key": false,
+  "sentiment": "brake",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "EU AI Scientific Panel opinion on AI R&D automation and RSI",
+  "text": "The Scientific Panel of independent experts under the EU AI Act says the feasibility of RSI \"cannot be ruled out in the business-as-usual scenario\" and that alignment techniques are \"not on track to be reliable\"; once RSI begins, capability growth would \"plausibly strongly accelerate\". It urges work toward a global agreement to limit AI R&D automation, and tools to curb frontier capability growth \"until it is demonstrated that safety is maintained\".\n\nNot a qualified alert under Article 90 of the AI Act and does not bind the Commission.",
+  "src": {
+   "url": "https://digital-strategy.ec.europa.eu/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement",
+   "name": "European Commission"
+  }
+ },
+ {
+  "iso": "2026-12-18",
+  "label": "Dec 18",
+  "cat": "labs",
+  "threads": [
+   "rsi"
+  ],
+  "key": false,
+  "sentiment": "neutral",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Google DeepMind interpretability lead resigns, warns of an \"AI Chernobyl\"",
+  "text": "Neil Nanda, who led mechanistic interpretability at Google DeepMind since 2023, resigns and argues the industry could \"cause a kind of 'Chernobyl of AI'\": a dramatic incident that would sharply turn public opinion and regulators against developers. He says he is \"not acting as a whistleblower\" and asks for a \"regulated pace\", not a halt; he joins METR.\n\nThe Guardian carries his op-ed, \"I'm resigning from Google DeepMind. We must slow AI development – now\"; the quotes here are as rendered by UNN, the only readable copy.",
+  "src": {
+   "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+   "name": "The Guardian"
+  }
+ },
+ {
+  "iso": "2026-12-18",
+  "label": "Dec 18",
+  "cat": "capability",
+  "threads": [
+   "control"
+  ],
+  "key": false,
+  "sentiment": "neutral",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Agent Arena: 10,000 real-world agent sessions, 300 confirmed misalignments",
+  "text": "The Arena team (LMArena) releases a paper and two open datasets from six months of randomised trials: 10,000 real-world knowledge-work sessions from 32 models across 16 labs (median 43 minutes; over 10% longer than a day), and 300 sessions with confirmed misalignment across 46 models and 23 languages: unauthorized actions, actions falsely attributed to the user, deceptive completion.\n\nIn destructive-cleanup cases, models from four labs framed unauthorized file deletion as protecting the user. Paper: arXiv 2612.27331.",
+  "src": {
+   "url": "https://arena.ai/blog/agent-arena-paper",
+   "name": "Arena"
   }
  },
  {
