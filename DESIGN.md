@@ -4,13 +4,13 @@ description: The look of the analysis subpages. A dark estimate document: answer
 applies-to: docs/analysis.html (the thread readings and the claims ledger).
 not-for: docs/index.html (the timeline keeps its own look: one page, a phone layout and a wide layout chosen by media query)
 colors:
-  page: "#0b0b0b"
-  surface: "#161616"
-  raised: "#212121"
+  page: "#1e1e1e"      # grey, set apart from the cryptographic watch's near-black
+  surface: "#282828"
+  raised: "#333333"
   ink: "#efefef"
   ink-body: "#cfcfcf"
   ink-2: "#9c9c9c"
-  rule: "#2a2a2a"
+  rule: "#3d3d3d"
   ring: "rgba(255,255,255,.10)"
   red: "#ff6b6b"      # a claim missed, nothing else
   orange: "#e76624"   # most likely / likely

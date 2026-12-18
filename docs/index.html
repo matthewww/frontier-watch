@@ -4,20 +4,22 @@
 <!-- One page, two layouts: feed-first on phones and touch devices, the wide chart layout on big fine-pointer screens (the @media block at the end of <style>; DESK in the script). -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#0b0b0b">
+<meta name="theme-color" content="#1e1e1e">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; img-src 'self' data:; manifest-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Frontier Watch">
 <link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="format-detection" content="telephone=no,date=no,address=no,email=no,url=no">
 <title>Frontier Watch</title>
 <style>
   :root {
     color-scheme: dark;
-    --page: #0b0b0b; --surface: #191919; --raised: #222; --ink: #efefef; --ink-2: #9c9c9c;
-    --rule: #303030; --ring: rgba(255,255,255,0.10);
+    --page: #1e1e1e; --surface: #282828; --raised: #333; --ink: #efefef; --ink-2: #9c9c9c;
+    --rule: #3d3d3d; --ring: rgba(255,255,255,0.10);
     --labs: #d28e05; --capability: #338ced; --policy: #e76624; --economy: #00a888; --compute: #8f7ad6;
     --chips-h: 88px; --era-h: 34px;   /* the filter bar: two rows of 44 */
   }
@@ -48,7 +50,7 @@
   /* Filters stay under the thumb's reach at the top edge; two rows, each scrolls sideways:
      categories with Major only and Latest additions right-aligned, then the thread chips. */
   .chips { position: sticky; top: 0; z-index: 20; height: var(--chips-h);
-    background: rgba(11,11,11,.86); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); border-bottom: 1px solid var(--rule); }
+    background: rgba(30,30,30,.86); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); border-bottom: 1px solid var(--rule); }
   /* The status-bar clearance applies only once the bar is stuck under it, not mid-page. */
   .chips.stuck { height: calc(var(--chips-h) + env(safe-area-inset-top)); padding-top: env(safe-area-inset-top); }
   .chips div { display: flex; gap: 6px; align-items: center; height: calc(var(--chips-h) / 2); padding: 0 16px; overflow-x: auto; scrollbar-width: none; }
@@ -65,7 +67,7 @@
   .sec::before { content: ""; position: absolute; left: 31px; top: var(--era-h); bottom: 0; width: 2px; background: var(--rule); }
   .sec h2 { position: sticky; top: calc(var(--chips-h) + env(safe-area-inset-top)); z-index: 10; margin: 0; height: var(--era-h); padding: 0 16px;
     display: flex; align-items: center; justify-content: space-between; font-size: 13px; font-weight: 600; letter-spacing: .02em;
-    background: rgba(11,11,11,.9); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
+    background: rgba(30,30,30,.9); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
   .sec h2 small { font-weight: 400; color: var(--ink-2); }
   .row { position: relative; scroll-margin-top: calc(var(--chips-h) + var(--era-h) + env(safe-area-inset-top)); }
   .row summary { list-style: none; display: grid; grid-template-columns: 32px 1fr 18px; gap: 10px; align-items: start;
@@ -160,7 +162,7 @@
     dialog p { font-size: 14px; }
     /* Major only sits with Latest additions at the right end of the top row (.chip.maj, base rules). */
     /* Desktop dock: compact text tabs and a tight frame, not thumb-sized controls. */
-    .dock { width: min(100%, 1100px); padding: 6px 24px 10px; background: rgba(14,14,14,.94); }
+    .dock { width: min(100%, 1100px); padding: 6px 24px 10px; background: rgba(30,30,30,.94); }
     .seg { display: flex; gap: 2px; width: auto; padding: 0; background: none; border-radius: 0; }
     .seg button { height: 24px; padding: 0 10px; border-radius: 6px; font-size: 12px; }
     .seg button:hover { color: var(--ink); background: var(--surface); }
