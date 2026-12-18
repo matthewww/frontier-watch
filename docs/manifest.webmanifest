@@ -1,7 +1,7 @@
 {
   "id": "index.html",
-  "name": "AI Watch",
-  "short_name": "AI Watch",
+  "name": "Frontier Watch",
+  "short_name": "Frontier Watch",
   "description": "A self-updating timeline of frontier AI progress and the claims made about it.",
   "start_url": "index.html",
   "scope": ".",

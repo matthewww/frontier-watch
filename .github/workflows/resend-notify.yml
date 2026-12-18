@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       title:
-        default: 'AI watch'
+        default: 'Frontier watch'
       priority:
         description: 'ntfy priority: default, high or urgent'
         default: 'default'

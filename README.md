@@ -1,4 +1,4 @@
-# AI Watch
+# Frontier Watch
 
 A self-updating timeline of frontier AI progress and the claims made about where it is heading, kept current by a scheduled GitHub Action that searches news, lab and research channels several times a day.
 

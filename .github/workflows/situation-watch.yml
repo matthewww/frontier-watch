@@ -165,7 +165,7 @@ jobs:
           # "text: url" (the apps link bare URLs), and bold and code marks are dropped.
           sed -E 's/\[([^]]*)\]\(([^)]*)\)/\1: \2/g; s/\*\*|__|`//g; s/^\* /- /; /^$/d; $!G' watch/notify.md > "$RUNNER_TEMP/notify.txt"
           curl -fsS -o /dev/null \
-            -H "Title: AI watch" \
+            -H "Title: Frontier watch" \
             -H "Priority: $priority" \
             --data-binary @"$RUNNER_TEMP/notify.txt" \
             "$NTFY_URL"
