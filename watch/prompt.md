@@ -102,6 +102,10 @@ Also maintain `docs/status.js`, which holds `window.STATUS = { settled, label, n
 - every run, set `added` to the exact `iso` values of the events you added to `docs/events.js` in this run, an empty array when you added none. The page's "Latest adds" filter reads it.
 - keep it valid JavaScript. Read it back after writing.
 
+## Enrichment leads
+
+Some disclosures matter to the hand-maintained pages (`docs/capabilities.html`) without being material for the timeline: product launches that introduce new architecture or input paths (harnesses, latency, tokenisation), new evaluation methods, and lab tooling of the kind the gap matrix tracks. When you find one, add a dated line to `watch/enrichment.md` under its matching heading — name, what is new in it, link — creating the heading if missing. One line each; the update command works through them the way it works the backlog. Keep them out of the timeline, the notification and the state file's timeline-material lists, and do not work them yourself.
+
 ## Claims ledger
 
 Also maintain `docs/claims.js`, which holds `window.CLAIMS` and feeds the ledger on the analysis page. One object per dated prediction by a named person or organisation: `id` (short slug), `who`, `role` (their position when they said it), `said` (`YYYY-MM-DD`, or `YYYY-MM` when the source gives no day; never guess a day), `quote` (verbatim, hedges kept), `target` (the date or range the claim points at, as the speaker gave it), `test` (what observable event would count as it coming true), `status` (`open`, `met`, `missed` or `moved`), `statusNote` (one clause with its date and source when status is not `open`), `threads`, `u`/`n` (source url and name).
