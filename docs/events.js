@@ -1324,8 +1324,8 @@ window.EVENTS = [
   }
  },
  {
-  "iso": "2026-06-25",
-  "label": "Jun 25",
+  "iso": "2026-06-22",
+  "label": "Jun 22",
   "cat": "policy",
   "threads": [
    "cyber"
@@ -1336,11 +1336,11 @@ window.EVENTS = [
   "future": false,
   "era": "Build-up, 2026",
   "flag": null,
-  "title": "EO \"Securing the Nation Against Advanced Cryptographic Attacks\"",
-  "text": "EO \"Securing the Nation Against Advanced Cryptographic Attacks\" published in the Federal Register (reported as EO 14412). Signing date and provisions not read. Single source.",
+  "title": "Executive Order 14412: post-quantum deadlines for federal systems",
+  "text": "Signed 22 June. Agencies' high-value systems must use post-quantum key establishment by 31 December 2030 and post-quantum signatures by 31 December 2031; covered contractors must meet NIST's post-quantum standards by 2030; national security systems are excluded. It names no algorithm and sets no date for dropping RSA or elliptic curves.\n\nTracked in depth by the cryptographic watch: https://matthewww.github.io/cryptographic-watch/",
   "src": {
-   "url": "https://www.federalregister.gov/documents/2026/06/25/2026-12909/securing-the-nation-against-advanced-cryptographic-attacks",
-   "name": "Federal Register API listing"
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/",
+   "name": "White House"
   }
  },
  {
@@ -1492,6 +1492,26 @@ window.EVENTS = [
   "src": {
    "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
    "name": "European Commission"
+  }
+ },
+ {
+  "iso": "2026-07-28",
+  "label": "Jul 28",
+  "cat": "capability",
+  "threads": [
+   "cyber"
+  ],
+  "key": false,
+  "sentiment": "accel",
+  "impact": 2,
+  "future": false,
+  "era": "Build-up, 2026",
+  "flag": null,
+  "title": "Anthropic's red team breaks a post-quantum signature candidate",
+  "text": "Anthropic reports an AI-found attack on HAWK-256, a challenge size of a NIST additional-signature candidate, cutting its cost to about 2^38 operations from 2^64. It says the attack \"does not impact other NIST post-quantum signature candidates or lattice-based cryptography in general\". The HAWK team withdrew the scheme the next day. HAWK was a candidate, never a standard.\n\nTracked in depth by the cryptographic watch: https://matthewww.github.io/cryptographic-watch/",
+  "src": {
+   "url": "https://www.anthropic.com/research/discovering-cryptographic-weaknesses",
+   "name": "Anthropic"
   }
  },
  {
@@ -2634,6 +2654,26 @@ window.EVENTS = [
   "src": {
    "url": "https://openai.com/index/enterprise-ai-in-2027/",
    "name": "OpenAI"
+  }
+ },
+ {
+  "iso": "2026-12-15",
+  "label": "Dec 15",
+  "cat": "capability",
+  "threads": [
+   "cyber"
+  ],
+  "key": false,
+  "sentiment": "neutral",
+  "impact": 1,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "An AI-assisted attack on elliptic curves, claimed and unreviewed",
+  "text": "Tsinghua mathematician Kaiyi Zhang releases a preprint claiming a subexponential attack on discrete logs for any elliptic curve. In an essay he says he used GPT-6.3 Astra with 32 subagents, and that OpenAI banned his account the same morning; OpenAI has not commented. His own estimate for a 256-bit curve, about 2^151 operations, stays above the best known attack.\n\nA follow-up labelled \"primarily AI-generated\" (16 Dec) claims a smaller constant but calls the attack impractical for P-256 and secp256k1. No expert has reviewed either. Zhang's account is single source. Tracked in depth by the cryptographic watch: https://matthewww.github.io/cryptographic-watch/",
+  "src": {
+   "url": "https://kaiyizhang.com/articles/discrete-logarithms.html",
+   "name": "Kaiyi Zhang"
   }
  },
  {

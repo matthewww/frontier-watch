@@ -15,12 +15,9 @@ Priority: **P1** could change a reading, a claim's status or the bottom line. **
 - **P2 Axios original on unreleased models (24 Nov 2026).** Read only through a local-TV rewrite; the original returned HTTP 403. https://axios.com/2026/11/24/anthropic-openai-unreleased-ai-safety-risks
 - **P2 Long pages read only in part.** The tool truncated at 100,000 characters: AI 2027, the AI Futures Q3.5 update, METR's Q4 update, and Amodei's essays. Read the rest, and the charts in the Q2.5 update (medians not read).
 - **P2 Quotes capped at about 125 characters.** Many quotes in `docs/claims.js` and on the analysis page are verbatim fragments. Re-read each source and extend a quote where the fragment loses meaning.
-- **P2 Anthropic "Joint statement on transition to post-quantum cryptography" (2 Dec 2026)** and the eight-company statement. Listed in Anthropic's news index; not opened. Cyber reading; check against the cryptographic watch first.
-- **P2 Executive Order 14412, "Securing the Nation Against Advanced Cryptographic Attacks".** Only the Federal Register title and date were confirmed; the White House PDF came back unreadable. A reported 2030 federal post-quantum deadline is unverified.
 - **P2 Executive Order 14409 threshold.** The "covered frontier model" threshold was due about 1 Aug 2026; no source says whether it was set.
 - **P2 Fourteen single-source timeline events.** Each says "Single source." in its text. Find a primary source or a second outlet for each, starting with the BIS remote-access rule (Federal Register text), the NSA advisory, Oracle's Abilene release, OpenAI's ~$50B revenue and the Challenger figures.
 - **P2 Shane Legg's figures.** 65% and then 70% for minimal AGI by 2028, from one outlet; a fact-check reportedly disputes 70% (HTTP 403). A search summary says his latest written figure is "over 50%" (X, 25 Nov 2026). Not in the ledger until a primary source is read.
-- **P3 Anthropic's lattice cryptography papers (30 Nov 2026) and the Mythos Preview attack on the HAWK signature scheme (Jul 2026).** Mentioned by CSO Online only.
 
 ## From the AINews "Claude Conjectures" roundup (17 Dec 2026)
 
@@ -29,9 +26,7 @@ A Latent Space newsletter digest, built mostly on X posts: https://lspace.beehii
 - **P1 Google DeepMind reallocating compute toward recursive self-improvement** (Brin, Dean, Shazeer), reported by the FT and seen via X posts. Would add Google to the AI-building-AI evidence, where it is the biggest gap. Find the FT piece or a Google statement.
 - **P1 OpenAI's first Public Benefit Impact Report**, said to report that OpenAI "doubled autonomous AI research in seven months". Linked only through an X post; find the report itself.
 - **P2 Epoch AI's critique of an Anthropic RSI paper.** X post only, no date. Which paper, and what the critique says.
-- **P2 Kaiyi Zhang's elliptic-curve discrete-log result, helped by GPT-6.3 Astra.** One ZhihuFrontier X post, no paper. Cyber reading, and the cryptographic watch's territory: check there first.
 - **P2 arXiv:2612.26854**, agent malware made by editing model weights. Cited via X posts; read the paper. Control and cyber readings.
-- **P2 A Cloudflare Workers tenant-isolation break** ("discovered Aug 18"). No primary link, year not stated.
 - **P2 Four US states suing AI labs.** No link at all. Government-move reading.
 - **P3 Model 7's single-agent result.** The roundup says one Model 7 agent produced more top-rated leads in 24 hours than 100 Opus 5.5 agents (paper Supplementary Fig. S7b). The main text read so far says only that "a single agent would need an estimated two months to match 24 hours of 100 agents". Check the supplementary figure before using the roundup's wording.
 - **P3 Claude Conjectures catalog and grant terms.** conjectures.claude.com was not fetched. When outside labs report results (Anthropic says within six months, null results included), that scores the science reading.
@@ -76,4 +71,10 @@ The timeline before 2025 is a sketch: 18 items, cited from stable pages and not 
 
 ## Done
 
+- 18 Dec 2026, checked by the cryptographic watch session:
+  - Zhang's elliptic-curve result: the same paper as the Tsinghua preprint already tracked there. The GPT-6.3 Astra attribution and the account ban come only from Zhang's essay. A 16 Dec follow-up claims a smaller constant and calls itself impractical for P-256 and secp256k1. Added as one cyber event here, linking there.
+  - Joint post-quantum statement, 2 Dec: on anthropic.com and openai.com, nine signatories including Meta (not eight). Crypto watch corrected; no event here (crypto territory).
+  - Lattice papers and HAWK: Anthropic red-team post, 28 Jul; HAWK was a candidate, not a standard, so "NIST standards unaffected" stands. Added as a cyber event here. No 30 Nov lattice post exists in Anthropic's index; the papers sit in the anthropics/formal-math repo (not read).
+  - EO 14412: signed 22 Jun 2026; post-quantum key establishment by 31 Dec 2030 and signatures by 31 Dec 2031 for agencies' high-value systems, national security systems excluded. Event here corrected and dated.
+  - Cloudflare Workers break: no 18 Aug match; the nearest is a Spectre side-channel leak disclosed 19 Aug 2026, not cryptographic and not AI. Dropped.
 - 18 Dec 2026. Claude Conjectures, raised by the AINews roundup: read Anthropic's announcement and the paper (text extracted locally). Confirmed the 2.3M-lead, 270-conjecture funnel, four experimental verifications, the 11-week campaign (7 weeks Model 4, 4 weeks Model 7) and the Model 7 figures. The roundup overstates "validated in two weeks"; Anthropic says "preliminary evidence". Two timeline events and the science reading updated.
