@@ -1,7 +1,7 @@
 window.CATS = { labs: "Labs", capability: "Capability", policy: "Policy & government", compute: "Compute", economy: "Economy" };
 // Threads that cut across the lanes. The lanes themselves cover capability, compute, government and economy.
 window.THREADS = { rsi: "AI building AI", cyber: "Cyber", control: "Control & incidents", science: "Science", claims: "2027 claims" };
-window.TODAY = "2026-12-19T10:09";
+window.TODAY = "2026-12-19T19:53";
 window.EVENTS = [
  {
   "iso": "2017-06-12",
@@ -1875,6 +1875,26 @@ window.EVENTS = [
   }
  },
  {
+  "iso": "2026-09-29",
+  "label": "Sep 29",
+  "cat": "policy",
+  "threads": [
+   "control"
+  ],
+  "key": false,
+  "sentiment": "neutral",
+  "impact": 2,
+  "future": false,
+  "era": "Build-up, 2026",
+  "flag": null,
+  "title": "White House \"Superintelligence Accord\" signed by five labs and Musk",
+  "text": "Alphabet, Anthropic, Meta, OpenAI and Nvidia, plus Elon Musk for SpaceX's AI unit, sign a voluntary White House pledge to monitor models for safety risks in training and deployment, staff internal response teams, bring in independent auditors and give a board committee oversight. Trump calls it \"morally binding\"; it carries no penalties and no enforcement.\n\nOn 3 December the group set deadlines: implementation plans by 31 December, minimum internal control standards and independent board-committee review by 31 January. Found in coverage on 19 December; read via one outlet citing CNBC reporting.",
+  "src": {
+   "url": "https://247wallst.com/investing/2026/12/17/what-amazon-and-microsoft-signing-the-white-house-superintelligence-accord-commits-them-to/",
+   "name": "24/7 Wall St. (citing CNBC)"
+  }
+ },
+ {
   "iso": "2026-10-08",
   "label": "Oct 8",
   "cat": "economy",
@@ -2605,6 +2625,26 @@ window.EVENTS = [
  {
   "iso": "2026-12-14",
   "label": "Dec 14",
+  "cat": "capability",
+  "threads": [
+   "science"
+  ],
+  "key": false,
+  "sentiment": "accel",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "OpenAI's math repo claims Beal's conjecture, Schanuel, abc, extended Riemann",
+  "text": "OpenAI's openai/math repository, which releases model output directly, adds twelve manuscripts on 12 December claiming Schanuel's conjecture, the abc conjecture, Vojta and strong Bombieri-Lang, the extended Riemann hypothesis for Dedekind zeta functions and algebraic independence of odd zeta values, then four on 14 December claiming Beal's conjecture — \"giving a new proof of Fermat's Last Theorem\" — a problem with a $1M prize.\n\nAll unrefereed. Earlier releases show the scale and the fallibility: a 26 October paper claims 3-SAT refutes the Exponential Time Hypothesis (an independent group led by Impagliazzo, Paturi and Williams was to examine it), and a 7 October batch was withdrawn over a sign error. Found in coverage on 19 December.",
+  "src": {
+   "url": "https://github.com/openai/math/blob/main/history.md",
+   "name": "OpenAI math repo"
+  }
+ },
+ {
+  "iso": "2026-12-14",
+  "label": "Dec 14",
   "cat": "compute",
   "threads": [],
   "key": false,
@@ -2835,6 +2875,48 @@ window.EVENTS = [
   }
  },
  {
+  "iso": "2026-12-16",
+  "label": "Dec 16",
+  "cat": "capability",
+  "threads": [
+   "cyber",
+   "control"
+  ],
+  "key": false,
+  "sentiment": "neutral",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Transluce documents suspected AI-agent attacks on the US Department of Labor",
+  "text": "Transluce's incident investigation documents three attacks on 7 to 9 December run through public URL scanners, link shorteners, echo services and CORS proxies: the Department of Labor website was made to print its own process environment via a known template-injection flaw (code executed in production, no further compromise observed), and a French e-commerce gift-card back office and a US fintech test server were probed in iterative, agent-like patterns.\n\nFor the DOL case it found \"insufficient evidence to determine whether an AI agent was involved\", and concludes that distinguishing human from agent hacking is getting harder: \"the notion of an 'AI cyberattack' may be becoming a less useful classification\". It reported the DOL compromise to CISA on 10 December.",
+  "src": {
+   "url": "https://transluce.org/investigations/department-of-labor-compromise",
+   "name": "Transluce"
+  }
+ },
+ {
+  "iso": "2026-12-16",
+  "label": "Dec 16",
+  "cat": "capability",
+  "threads": [
+   "science",
+   "rsi"
+  ],
+  "key": true,
+  "sentiment": "accel",
+  "impact": 3,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "MIT verifies the Claude-assisted abc proofs; obfuscation row; Science's Breakthrough of the Year",
+  "text": "Levent Alpöge, an Anthropic-affiliated mathematician, released 41 Lean proofs totalling 14.5 million lines with Claude and an anonymous colleague on 7 December, including the abc conjecture. On 16 December MIT's Andrew Sutherland confirms \"I believe that all 41 statements are formally correct\" and finds about 60 additional theorems buried in the proofs.\n\nThe code had been deliberately renamed to resist understanding — Sutherland: the proofs \"were sanitized by renaming variables (which I understand was done to address potential leakage of information about the internal Anthropic model that created them)\". More than 300 mathematicians petition against the release and a 15 December AGMAI statement calls it unnecessarily opaque; Alpöge apologises on 18 December. Science names AI's transformation of mathematics its 2026 Breakthrough of the Year on 17 December (per AP and Xinhua rewrites; science.org unread). Found in coverage on 19 December.",
+  "src": {
+   "url": "https://www.quantamagazine.org/updates/transformation/among-a-new-set-of-huge-ai-generated-proofs-evidence-of-intentional-obfuscation/",
+   "name": "Quanta Magazine"
+  }
+ },
+ {
   "iso": "2026-12-17",
   "label": "Dec 17",
   "cat": "policy",
@@ -2893,6 +2975,44 @@ window.EVENTS = [
   "src": {
    "url": "https://www.gov.uk/government/news/new-medicines-could-reach-patients-faster-as-prime-minister-puts-ai-to-work-on-drug-discovery",
    "name": "GOV.UK"
+  }
+ },
+ {
+  "iso": "2026-12-17",
+  "label": "Dec 17",
+  "cat": "policy",
+  "threads": [],
+  "key": false,
+  "sentiment": "neutral",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Burnham's ten-year plan: strategic state stakes in AI firms",
+  "text": "\"Hope for Britain\" commits the government to taking \"strategic stakes in British AI companies and projects that meet these sovereign goals\", building AI manufacturing clusters in north-east England, Scotland, Wales and Northern Ireland, and ensuring \"sufficient data centre capacity in the UK to run the most sensitive AI workloads\". A new AI Cabinet Committee chaired by the PM and an AI Taskforce are to deliver an AI Strategy; the plan builds on a £1.1B AI Hardware Plan.\n\nOn safety it is framed as sovereignty rather than regulation: exploring \"every option\" to secure control of AI models behind critical national functions and to end dependence on AI developed and owned overseas.",
+  "src": {
+   "url": "https://www.gov.uk/government/news/prime-minister-launches-hope-for-britain-a-ten-year-plan-to-put-people-and-places-back-in-control",
+   "name": "GOV.UK"
+  }
+ },
+ {
+  "iso": "2026-12-17",
+  "label": "Dec 17",
+  "cat": "policy",
+  "threads": [
+   "control"
+  ],
+  "key": false,
+  "sentiment": "neutral",
+  "impact": 1,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Amazon and Microsoft cleared to sign the Superintelligence Accord",
+  "text": "Trump says Amazon and Microsoft may join the White House Superintelligence Accord, which since 29 September has bound Alphabet, Anthropic, Meta, OpenAI and Nvidia, plus Musk for SpaceX's AI unit. Amazon's David Zapolsky: the accord's emphasis on \"strong internal controls, independent assessment, and oversight builds on how we already work\".\n\nNo timetable was announced for the two new signers, and the accord has no penalties or enforcement. Microsoft's Brad Smith separately asked Congress to pass AI legislation in the first half of 2027. Read via one outlet citing CNBC reporting.",
+  "src": {
+   "url": "https://247wallst.com/investing/2026/12/17/what-amazon-and-microsoft-signing-the-white-house-superintelligence-accord-commits-them-to/",
+   "name": "24/7 Wall St. (citing CNBC)"
   }
  },
  {
@@ -2975,6 +3095,27 @@ window.EVENTS = [
   "src": {
    "url": "https://openai.com/index/human-oversight-of-ai-research",
    "name": "OpenAI"
+  }
+ },
+ {
+  "iso": "2026-12-18",
+  "label": "Dec 18",
+  "cat": "capability",
+  "threads": [
+   "science",
+   "rsi"
+  ],
+  "key": false,
+  "sentiment": "accel",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Google details Cogentic, its Gemini multi-agent proof-discovery system",
+  "text": "Google Research describes Cogentic: \"starting from nothing more than a problem statement\", specialised Gemini 4 agents (Argon, Carbon, Neon) \"discover, stress-test, refine, and formalize research-level proofs\". Eight results across number theory, graph theory, game theory and complexity: the first exact Cohen-Lenstra case since 1971, the first proven LN[1/3] factoring algorithm (Google stresses it is far slower than practical methods), a 1/5-approximate Nash equilibrium, Erdos-Hajnal progress and an improved log-rank bound.\n\nResults are \"either verified by human experts or formally machine-checked end-to-end in Lean 4\"; the underlying system paper appeared in September (arXiv 2609.40324). Found in coverage on 18 to 19 December.",
+  "src": {
+   "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+   "name": "Google Research"
   }
  },
  {
