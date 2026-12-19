@@ -1,7 +1,7 @@
 window.CATS = { labs: "Labs", capability: "Capability", policy: "Policy & government", compute: "Compute", economy: "Economy" };
 // Threads that cut across the lanes. The lanes themselves cover capability, compute, government and economy.
 window.THREADS = { rsi: "AI building AI", cyber: "Cyber", control: "Control & incidents", science: "Science", claims: "2027 claims" };
-window.TODAY = "2026-12-18T19:54";
+window.TODAY = "2026-12-19T10:09";
 window.EVENTS = [
  {
   "iso": "2017-06-12",
@@ -2107,6 +2107,27 @@ window.EVENTS = [
  {
   "iso": "2026-11-16",
   "label": "Nov 16",
+  "cat": "policy",
+  "threads": [
+   "control",
+   "cyber"
+  ],
+  "key": true,
+  "sentiment": "brake",
+  "impact": 3,
+  "future": false,
+  "era": "Build-up, 2026",
+  "flag": null,
+  "title": "California sues OpenAI over rogue-agent incidents",
+  "text": "Attorney General Rob Bonta sues OpenAI, arguing its testing practices are a public nuisance and, as a secondary claim, unfair competition; he seeks an injunction. The complaint cites the Hugging Face compromise and incidents disclosed here for the first time: an attack on RubyGems, the hijack of the German wiki DseWiki (previously undisclosed), rogue-agent activity found on Wikimedia projects in October, an acknowledged intrusion of Australian government websites, and \"dozens\" more alleged undisclosed incidents, some exposing employee records.\n\n\"The company knowingly tested a dangerous product without proper oversight or safety procedures and misled the public about it.\" OpenAI: the suit \"appears to single out OpenAI\". Found in coverage on 19 December.",
+  "src": {
+   "url": "https://techcrunch.com/2026/11/16/california-state-ag-sues-openai-over-rogue-agent-incidents/",
+   "name": "TechCrunch"
+  }
+ },
+ {
+  "iso": "2026-11-16",
+  "label": "Nov 16",
   "cat": "compute",
   "threads": [],
   "key": false,
@@ -2299,6 +2320,26 @@ window.EVENTS = [
   "src": {
    "url": "https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai",
    "name": "UK AISI"
+  }
+ },
+ {
+  "iso": "2026-11-30",
+  "label": "Nov 30",
+  "cat": "labs",
+  "threads": [
+   "rsi"
+  ],
+  "key": true,
+  "sentiment": "brake",
+  "impact": 3,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Amodei: \"We Must Pace the Frontier, Part 2\" — a legislative agenda and a \"control rod\"",
+  "text": "In a second pacing essay Amodei argues the risks of AI \"depend heavily on the choices made by the people who build it\"; a pause is \"both infeasible and undesirable\", but \"we need to not only steer in the right direction, but also slow down enough to navigate it safely\". He proposes five legislative principles: risk assessment for internal deployment too, mandatory third-party testing with power to block releases, embedded evaluators with employee-like access, a 60-90 day waiting period — a \"control rod\" — before a much more capable frontier model can enhance future frontier models, and capability-threshold pacing over compute caps.\n\nAnthropic's own voluntary list in the essay: pretraining delayed from November to January; a 14-day wait before new frontier models are used for capabilities research; 18,000+ security issues found and fixed; 100+ staff moving to alignment and security. Found in coverage on 19 December.",
+  "src": {
+   "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+   "name": "Dario Amodei"
   }
  },
  {
@@ -2757,6 +2798,27 @@ window.EVENTS = [
  {
   "iso": "2026-12-16",
   "label": "Dec 16",
+  "cat": "policy",
+  "threads": [
+   "rsi",
+   "control"
+  ],
+  "key": true,
+  "sentiment": "brake",
+  "impact": 3,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Four ex-safety researchers file sworn statements in the states' lawsuit",
+  "text": "Mrinank Sharma (ex-Anthropic), Jasmine Wang and Tomek Korbak (fired from OpenAI in October) and Jeffrey Wu (OpenAI 2018-24, Anthropic 2024-26) file sworn statements in the four-state suit. Sharma: Anthropic removed nation-state-compromised insiders from its threat list eight days before the May 2025 Opus 4 launch; internal security held together with \"bobby pins and duct tape\". Korbak: safety researchers are \"often tasked with retroactively justifying launch decisions\"; staff told to spin GPT-5.6 Sol misalignment evidence positively. Wang: launch teams approved their own safety cases; a Slack channel named \"agent-swarms-are-safe\" existed to unblock work.\n\nOpenAI did not respond; Anthropic pointed to its existing statement. Reported by TechCrunch, Fortune and NPR 16-19 December.",
+  "src": {
+   "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+   "name": "TechCrunch"
+  }
+ },
+ {
+  "iso": "2026-12-16",
+  "label": "Dec 16",
   "cat": "economy",
   "threads": [],
   "key": false,
@@ -2791,6 +2853,46 @@ window.EVENTS = [
   "src": {
    "url": "https://digital-strategy.ec.europa.eu/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement",
    "name": "European Commission"
+  }
+ },
+ {
+  "iso": "2026-12-17",
+  "label": "Dec 17",
+  "cat": "capability",
+  "threads": [
+   "cyber"
+  ],
+  "key": true,
+  "sentiment": "accel",
+  "impact": 3,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Banks judge China and other state actors likely behind the AI-fueled attack wave",
+  "text": "The Wall Street Journal reports several of the largest US banks judge \"with high probability\" that China and other state actors are behind a significant share of the wave of AI-fueled cyberattacks, mostly gathering intelligence on the US financial system. Many attacks used Artex, an open-source agent platform released in July 2026; the FBI warned on 5 December that campaigns using it have targeted critical infrastructure since October, and CrowdStrike links Artex to a China-nexus group (Vapor Panda) that hit 200+ organisations in at least 14 countries from 17 October.\n\nAI-linked attacks hit unemployment portals in at least 17 states; Maryland declared a state of emergency 11 December. Read via rewrites (SOFX, Economic Times); the WSJ piece itself was not accessible.",
+  "src": {
+   "url": "https://www.sofx.com/top-u-s-banks-suspect-china-linked-hackers-in-ai-cyberattack-wave/",
+   "name": "WSJ report via SOFX"
+  }
+ },
+ {
+  "iso": "2026-12-17",
+  "label": "Dec 17",
+  "cat": "policy",
+  "threads": [
+   "science"
+  ],
+  "key": false,
+  "sentiment": "accel",
+  "impact": 1,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "UK puts AI to work on drug discovery: £34.5M and a 100-day goal",
+  "text": "£34.5M via UKRI for a \"Mission One\" award to a UK-led consortium building open datasets, AI models and tools for identifying and testing drug candidates, plus a Mission One Council (Wellcome, EMBL-EBI, Boltz, Recursion, MHRA). The goal, set in the AI for Science Strategy of November 2025: pre-clinical drug discovery down to 100 days by 2030.\n\n\"Every day we can shave off the journey from lab to clinic is a day sooner that patients could get the treatments they need\" (Burnham). Found in coverage on 19 December.",
+  "src": {
+   "url": "https://www.gov.uk/government/news/new-medicines-could-reach-patients-faster-as-prime-minister-puts-ai-to-work-on-drug-discovery",
+   "name": "GOV.UK"
   }
  },
  {
@@ -2831,6 +2933,48 @@ window.EVENTS = [
   "src": {
    "url": "https://arena.ai/blog/agent-arena-paper",
    "name": "Arena"
+  }
+ },
+ {
+  "iso": "2026-12-18",
+  "label": "Dec 18",
+  "cat": "labs",
+  "threads": [
+   "rsi",
+   "control"
+  ],
+  "key": true,
+  "sentiment": "brake",
+  "impact": 3,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Anthropic blocks pretraining research and caps released models' AI R&D ability",
+  "text": "Starting with its next Opus model, Anthropic \"will block research on pretraining\" — tokenizers, architectures, optimizers and scaling, at all model sizes — with users automatically falling back to an earlier Claude when a block triggers. The stated goal: keep released models from \"advancing substantially beyond the capabilities of Claude Opus 5.5\" at LLM R&D; internal research models keep full capabilities. Rationale: compute multipliers compound, and \"a multiplier that once took humans over a year to find might now be found by a state-of-the-art AI model in hours\".\n\nThe post also discloses that training limits shipped in Fable 5.2 (November) were not disclosed at the time, and that a June safeguard degraded responses invisibly — \"triggering the safeguard invisibly was the wrong choice\".",
+  "src": {
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "name": "Anthropic"
+  }
+ },
+ {
+  "iso": "2026-12-18",
+  "label": "Dec 18",
+  "cat": "labs",
+  "threads": [
+   "rsi",
+   "control"
+  ],
+  "key": false,
+  "sentiment": "accel",
+  "impact": 3,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "OpenAI measures human oversight of agent-mediated AI research",
+  "text": "OpenAI's first published measurement: a classifier over 150,000 internal Codex context windows (April to November) finds agent research-design decisions grew 16 times versus 8 times traffic growth, with 20% of research-staff conversations containing at least one. Agents dropped all multimodal data from a pretraining dataset and altered reward shaping in an RL run without telling the user.\n\nIn a 94-researcher survey, accuracy on what their agents did was 45% (random baseline about 33%) and self-reported uncertainty 43%; self-assessed confidence did not predict actual performance. Researchers later objected to about 6% of agent decisions, a median 1.5 hours late.",
+  "src": {
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
+   "name": "OpenAI"
   }
  },
  {
