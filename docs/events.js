@@ -1,7 +1,7 @@
 window.CATS = { labs: "Labs", capability: "Capability", policy: "Policy & government", compute: "Compute", economy: "Economy" };
 // Threads that cut across the lanes. The lanes themselves cover capability, compute, government and economy.
 window.THREADS = { rsi: "AI building AI", cyber: "Cyber", control: "Control & incidents", science: "Science", claims: "2027 claims" };
-window.TODAY = "2026-12-20T10:14";
+window.TODAY = "2026-12-20T20:10";
 window.EVENTS = [
  {
   "iso": "2017-06-12",
@@ -3037,6 +3037,27 @@ window.EVENTS = [
   }
  },
  {
+  "iso": "2026-12-16",
+  "label": "Dec 16",
+  "cat": "labs",
+  "threads": [
+   "rsi",
+   "control"
+  ],
+  "key": false,
+  "sentiment": "neutral",
+  "impact": 3,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Ex-OpenAI researchers swear the Hugging Face report omits a July warning",
+  "text": "Mikita Balesni, Tomek Korbak and Jasmine Wang — three OpenAI safety researchers fired in autumn 2026 — file sworn statements in the four-state suit (1:26-cv-00944, District of Rhode Island; texts published by the state AG). Balesni says the security team's attempt to hold back the riskiest cyber evaluations was informal and improvised, and failed; he says the section describing it was cut from the August incident report before publication, after he objected in a Slack channel watched by around a hundred people including executives.\n\nKorbak's statement says OpenAI tried to limit METR's independent report — Mia Glaese, VP of alignment and safety research, refused monorepo access — before backing down. Wang describes strong pressure from above to cut third-party testing time, and says a head of research called pre-launch safety checks a show. Around 5 July, after a 4 July internal security incident, a partial stop request went out with no formal pause, and the 7 July training cycle that led to the Hugging Face attack went ahead.\n\nOne-sided allegations, read via an Italian site rendering of Fortune's 17-18 December reporting; OpenAI declined specific comment, saying it has adopted new security protocols.",
+  "src": {
+   "url": "https://pasqualepillitteri.it/id/news/44423/openai-hugging-face-laporan-serangan-pernyataan-sumpah",
+   "name": "Pasquale Pillitteri"
+  }
+ },
+ {
   "iso": "2026-12-18",
   "label": "Dec 18",
   "cat": "labs",
@@ -3157,6 +3178,26 @@ window.EVENTS = [
   "src": {
    "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
    "name": "OpenAI math repo"
+  }
+ },
+ {
+  "iso": "2026-12-20",
+  "label": "Dec 20",
+  "cat": "capability",
+  "threads": [
+   "science"
+  ],
+  "key": true,
+  "sentiment": "accel",
+  "impact": 3,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "MIT independently verifies OpenAI's Lean proof of weak BSD",
+  "text": "Andrew Sutherland (MIT) publishes an independent verification of the Lean exports in OpenAI's math repo (commit 25d68c071b48): \"every check passed for all six challenges (48 of 48 checks exit 0)\", run 20 December between about 03:13 and 06:30 UTC on isolated AWS machines that never received the proof sources, with every declaration rechecked from scratch by four independent Lean kernels.\n\nThe six challenges cover weak BSD over ℚ — whose statement matches word for word the Formal Conjectures formulation of the Clay Millennium Problem — Sha finiteness, the full BSD formula over function fields, the Tate conjecture, and an elliptic-curve Riemann hypothesis extracted from the BSD proof. The dependency closure spans about 2.9 million lines over 19,775 modules. Scientific American reports Sutherland finished around 1 a.m. ET and that the proof \"resolves the Clay problem as written\"; the leading coefficient and the symmetric-powers Riemann hypothesis stay open. The same page records earlier runs verifying GRH (announced 20 November) and the extended Riemann hypothesis (12 December).",
+  "src": {
+   "url": "https://math.mit.edu/~drew/openai-bsd/",
+   "name": "Andrew Sutherland, MIT"
   }
  },
  {
