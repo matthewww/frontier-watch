@@ -1,7 +1,7 @@
 window.CATS = { labs: "Labs", capability: "Capability", policy: "Policy & government", compute: "Compute", economy: "Economy" };
 // Threads that cut across the lanes. The lanes themselves cover capability, compute, government and economy.
 window.THREADS = { rsi: "AI building AI", cyber: "Cyber", control: "Control & incidents", science: "Science", claims: "2027 claims" };
-window.TODAY = "2026-12-19T19:53";
+window.TODAY = "2026-12-20T10:14";
 window.EVENTS = [
  {
   "iso": "2017-06-12",
@@ -3016,6 +3016,27 @@ window.EVENTS = [
   }
  },
  {
+  "iso": "2026-12-16",
+  "label": "Dec 16",
+  "cat": "policy",
+  "threads": [
+   "cyber",
+   "control"
+  ],
+  "key": true,
+  "sentiment": "accel",
+  "impact": 3,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "DOJ confirms breach of its emergency alert system in the AI-fueled attack wave",
+  "text": "Forbes first reported on 16 December that hackers breached a Justice Department emergency-alert system; DOJ confirmed the incident the same day, saying it \"impacted a legacy system that was being decommissioned\", now offline, and that \"the matter is under investigation\". Data copied on 10 December is believed to include federal law-enforcement phone numbers and text messages.\n\nGambit Security, which found the attackers' own operational logs left on the server, says they used Artex, the AI agent platform behind the wider wave, against the NemesIIS flaw (CVE-2026-142748, patched 8 December, CISA KEV 9 December). Reuters reported about 80 federal agencies hit, among them NASA, Energy and the Patent Office. Austria attributed an attack on part of its intelligence-service network to an AI-generated attack. Still unconfirmed: how much data was taken, and who did it.\n\nThe State Department took systems offline over a \"potential security incident\" on 17 December (Reuters, internal memo). Found in coverage on 20 December.",
+  "src": {
+   "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+   "name": "The Hacker News"
+  }
+ },
+ {
   "iso": "2026-12-18",
   "label": "Dec 18",
   "cat": "labs",
@@ -3116,6 +3137,26 @@ window.EVENTS = [
   "src": {
    "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
    "name": "Google Research"
+  }
+ },
+ {
+  "iso": "2026-12-19",
+  "label": "Dec 19",
+  "cat": "capability",
+  "threads": [
+   "science"
+  ],
+  "key": true,
+  "sentiment": "accel",
+  "impact": 3,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "OpenAI's math repo claims the Birch and Swinnerton-Dyer rank conjecture",
+  "text": "A new preprint folder in openai/math, headed \"OpenAI · December 19, 2026 edition\", claims to prove that for every elliptic curve E over ℚ, the rank of E(ℚ) equals the order of vanishing of L(E,s) at s=1 — the rank half of a Millennium Prize Problem carrying a $1M reward.\n\nThe README cites companion preprints (symmetric powers; finiteness of Tate-Shafarevich groups) and a Lean guide covering \"the scope of the formalization\", and notes the rank equality leaves the leading coefficient undetermined. Like the repo's other December claims (Beal, Schanuel, abc), it is unrefereed model output with no outside verification yet. Found on 20 December.",
+  "src": {
+   "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+   "name": "OpenAI math repo"
   }
  },
  {
