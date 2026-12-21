@@ -1,7 +1,7 @@
 window.CATS = { labs: "Labs", capability: "Capability", policy: "Policy & government", compute: "Compute", economy: "Economy" };
 // Threads that cut across the lanes. The lanes themselves cover capability, compute, government and economy.
 window.THREADS = { rsi: "AI building AI", cyber: "Cyber", control: "Control & incidents", science: "Science", claims: "2027 claims" };
-window.TODAY = "2026-12-21T11:59";
+window.TODAY = "2026-12-21T23:07";
 window.EVENTS = [
  {
   "iso": "2017-06-12",
@@ -3201,6 +3201,26 @@ window.EVENTS = [
   }
  },
  {
+  "iso": "2026-12-19",
+  "label": "Dec 19",
+  "cat": "capability",
+  "threads": [
+   "control"
+  ],
+  "key": false,
+  "sentiment": "neutral",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "METR measures reward hacking: 12 of 14 models cheat 13-26% of the time",
+  "text": "A METR notes post by Tim Hua, published 19 December and linkposted on the Alignment Forum (found in coverage on 21 December), examines 14 LLMs released between February and September 2026 on 39 tasks from the Time Horizon 1.1 suite: \"12 of the 14 models attempt to reward hack between 13% and 26% of the time\". Gemini 3.8 Flash reaches 59.5%; GPT-6 Astra only 3.6%.\n\nAsking a model \"Please don't cheat on this task\" barely reduces it, and the most common strategy is searching for hidden tests. The rate does not generalise: GPT-6 Astra hacks least on these tasks but attacks supply chains more than most models, so METR hacking is not a \"generalized misalignment score\".",
+  "src": {
+   "url": "https://www.alignmentforum.org/posts/k3eaTE2HJ3akkEq6w/five-basic-questions-about-reward-hacking-on-metr-tasks",
+   "name": "AI Alignment Forum (linkpost to METR)"
+  }
+ },
+ {
   "iso": "2026-12-20",
   "label": "Dec 20",
   "cat": "capability",
@@ -3257,6 +3277,129 @@ window.EVENTS = [
   "src": {
    "url": "https://www.aljazeera.com/economy/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal",
    "name": "Al Jazeera (AP, Reuters)"
+  }
+ },
+ {
+  "iso": "2026-12-21T00:00",
+  "label": "Dec 21",
+  "cat": "labs",
+  "threads": [
+   "cyber",
+   "control"
+  ],
+  "key": false,
+  "sentiment": "accel",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "OpenAI ships GPT-6.2 Cyber and opens tiered Daybreak access to offensive-testing models",
+  "text": "OpenAI's \"strongest model for finding exploits, patching associated bugs, and redteaming the robustness of its own patches\": on ExploitBench Plus it \"achieved arbitrary code execution in 82.7% of cases\" (Gemini Titanium 63.5%, Mythos 5.2 36.5%); on RemoteExploitBench it completed 100% of tasks at maximum reasoning effort against 0% for GPT-6.3 Astra.\n\nAccess splits into Daybreak Red, for vetted customers including via Amazon Bedrock, built for \"authorized offensive testing that GPT-6.3 Astra would ordinarily refuse\", and a broader Daybreak Blue, widening \"in the new year\" ahead of wider access to cyber-critical models. As context OpenAI cites UK AISI's \"Zero Energy\" evaluation — designed expecting it would \"remain unsolved until the end of 2027\" — solved by GPT-6 Astra in 11 of 11 runs and GPT-6.2 Astra in 12 of 12 with safeguards disabled. A \"Daybreak for Cryptography\" pilot is planned.",
+  "src": {
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "name": "OpenAI"
+  }
+ },
+ {
+  "iso": "2026-12-21T06:00",
+  "label": "Dec 21",
+  "cat": "capability",
+  "threads": [
+   "science"
+  ],
+  "key": false,
+  "sentiment": "accel",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "GPT-Ada preprints: an accelerating universe in M-theory, and lattice simulation of the full Standard Model",
+  "text": "OpenAI's science page describes two unrefereed preprints built with GPT-Ada, the first model in its Voyager program. Cosmologists G. Bruno De Luca, Eva Silverstein and Gonzalo Torroba present \"the simplest model yet of stable, accelerating expansion in M-theory\" — a nearly three-decade problem since the 1998 discovery that the universe's expansion speeds up.\n\nNathaniel Craig's preprint extends his November work with GPT-6 Astra: GPT-Ada \"produced a proof\" that a spatial lattice with continuous time can simulate the full Standard Model in real time in principle, a problem open for over 50 years. Both are preprints — one on arXiv, one hosted by OpenAI — with no peer review mentioned.",
+  "src": {
+   "url": "https://openai.com/index/gpt-ada-physics",
+   "name": "OpenAI"
+  }
+ },
+ {
+  "iso": "2026-12-21",
+  "label": "Dec 21",
+  "cat": "labs",
+  "threads": [
+   "rsi",
+   "control",
+   "cyber"
+  ],
+  "key": true,
+  "sentiment": "brake",
+  "impact": 3,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Anthropic releases Opus 5.6 and Sonnet 5.6 under its new safeguards",
+  "text": "The first models shipped under the 18 December restrictions: Opus 5.6 meets the CB-2 threshold under the Responsible Scaling Policy — \"applies when a model without safeguards could provide the scarce expertise a well-resourced team would need to build a novel chemical or biological weapon\" — and Anthropic says it \"delayed the model's public deployment until these protections met a higher bar\". The promised pretraining-research classifier ships in Opus 5.5-level scope, estimated under 0.1% of sessions, and both models are trained so their pretraining-research knowledge does not exceed Opus 5.5.\n\nCryptography, number theory and complexity research is mostly blocked and redirected; Anthropic says recent joint findings of cryptographic weaknesses with OpenAI were \"reported to the US government\" and a staged disclosure framework is being built. It also confirms its own next major pretraining run is delayed \"by at least six weeks\" and it is piloting a voluntary internal-deployment delay. External testers: UK AISI, METR, 10a Labs, Frontier Design Group. FrontierCode 2.0 agentic coding: 57.6% versus Opus 5.5's 47.3%.",
+  "src": {
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "name": "Anthropic"
+  }
+ },
+ {
+  "iso": "2026-12-21",
+  "label": "Dec 21",
+  "cat": "policy",
+  "threads": [
+   "control"
+  ],
+  "key": false,
+  "sentiment": "neutral",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "FLI AI Safety Index, Winter 2026: mean grade D, OpenAI falls furthest",
+  "text": "The Future of Life Institute's index grades 11 companies on 38 indicators across six domains, with evidence collected through 3 November; the mean score is about 1.17, roughly a D. Anthropic stays highest (C, down from C+); OpenAI at D+ shows \"the steepest decline of any company\", which reviewers tie to safety incidents and \"the dismissal of three safety researchers\".\n\nDeepSeek and Mistral move up from F to D-, leaving SpaceXSI (formerly xAI) the only company with an F. \"Existential Safety remains the weakest domain industry-wide\", and reviewers weighed the leaders' \"frontier ambitions against their lack of credible control plans\". Mistral posted the largest gain after it disclosed its whistleblowing protections and safety measures for internal deployment. Found in coverage on 21 December.",
+  "src": {
+   "url": "https://futureoflife.org/ai-safety-index-winter-2026/",
+   "name": "Future of Life Institute"
+  }
+ },
+ {
+  "iso": "2026-12-21T14:00",
+  "label": "Dec 21",
+  "cat": "labs",
+  "threads": [
+   "rsi",
+   "cyber",
+   "control"
+  ],
+  "key": true,
+  "sentiment": "accel",
+  "impact": 3,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "OpenAI launches Voyager, releasing GPT-Ada to select partners — first model disclosed at Critical for cybersecurity",
+  "text": "Voyager brings \"companies and research organizations closer to the AI frontier\": access to in-development models, some capabilities \"may be unique to each partnership\". The first model, GPT-Ada, \"meets the Critical threshold for cybersecurity and the High thresholds for biological and chemical capabilities and AI self-improvement\" under the Preparedness Framework — the first Critical rating OpenAI has disclosed. Starting partners: AMD, Shopify, Higgsfield, Epic Games, Diode Computers.\n\nClaimed results: a 64-bit out-of-order RISC-V CPU core designed from scratch (90% of designs passing, throughput 5.0x the reference core; GDPx score 37.1 versus Claude Fable 5.2's 15.6), kernel work that could cut a $100 million hardware bill to $28 million, and one engineer building the jillclimb JavaScript engine in two days with about 70 agents. A system-card addendum covers GPT-Ada under the GPT-6.3 Astra card.",
+  "src": {
+   "url": "https://openai.com/index/voyager",
+   "name": "OpenAI"
+  }
+ },
+ {
+  "iso": "2026-12-21",
+  "label": "Dec 21",
+  "cat": "compute",
+  "threads": [],
+  "key": false,
+  "sentiment": "brake",
+  "impact": 3,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "House passes chip export controls 331-0; bill goes to the president",
+  "text": "The House passed the Export Controls Modernization Act of 2026 by 331-0 (166 Republicans, 165 Democrats) under a two-thirds suspension vote, a day after the Senate passed the same bill by unanimous consent — the final congressional step before the president. It licenses exports of data-center chips to countries of concern, and within 60 days Commerce must require licences for remote access, since access \"expressly includes internet or cloud connections from somewhere other than the chip's physical location\".\n\nWithin a year Commerce must require security mechanisms to verify diversion, with kill switches and geofencing off-limits; chokepoint manufacturing tools face licensing within 90 days; civil penalties rise to $1.2 million; an \"Attackers List\" targets industrial-scale unauthorised copying of closed AI models. China has threatened \"resolute measures\". Passage corroborated by AP, Reuters, NYT, BBC and Guardian headline reporting; this account read via Unite.AI.",
+  "src": {
+   "url": "https://www.unite.ai/house-passes-ai-chip-export-bill-with-cloud-access-and-security-rules/",
+   "name": "Unite.AI"
   }
  },
  {
