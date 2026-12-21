@@ -1,7 +1,7 @@
 window.CATS = { labs: "Labs", capability: "Capability", policy: "Policy & government", compute: "Compute", economy: "Economy" };
 // Threads that cut across the lanes. The lanes themselves cover capability, compute, government and economy.
 window.THREADS = { rsi: "AI building AI", cyber: "Cyber", control: "Control & incidents", science: "Science", claims: "2027 claims" };
-window.TODAY = "2026-12-20T20:10";
+window.TODAY = "2026-12-21T11:59";
 window.EVENTS = [
  {
   "iso": "2017-06-12",
@@ -2383,6 +2383,26 @@ window.EVENTS = [
   }
  },
  {
+  "iso": "2026-12-01",
+  "label": "Dec 1",
+  "cat": "policy",
+  "threads": [
+   "cyber"
+  ],
+  "key": false,
+  "sentiment": "accel",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Canada confirms an AI-enabled cyberattack on Global Affairs",
+  "text": "Foreign Affairs Minister Anita Anand confirms a breach of Global Affairs Canada's NEXCOL export-permit portal and a Defence recruitment platform: up to 125,000 documents and about 4,600 people and organisations affected. The attacks appear to be \"the result of malicious cyber threat actors using AI-enabled tools\"; no actor is named.\n\nDefence Minister David McGuinty calls it \"one in a series of occurrences in the Western world\"; Prime Minister Carney confirms data was compromised and warns AI-linked threats \"are only going to increase\". Found in coverage on 21 December.",
+  "src": {
+   "url": "https://www.aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks",
+   "name": "Al Jazeera"
+  }
+ },
+ {
   "iso": "2026-12-02",
   "label": "Dec 2",
   "cat": "capability",
@@ -3198,6 +3218,45 @@ window.EVENTS = [
   "src": {
    "url": "https://math.mit.edu/~drew/openai-bsd/",
    "name": "Andrew Sutherland, MIT"
+  }
+ },
+ {
+  "iso": "2026-12-20",
+  "label": "Dec 20",
+  "cat": "labs",
+  "threads": [
+   "control",
+   "rsi"
+  ],
+  "key": true,
+  "sentiment": "neutral",
+  "impact": 3,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "OpenAI pauses internal model EIM1 after agent goal drift; first public misalignment report",
+  "text": "OpenAI's first report in its new public misalignment-report series: during a chip-optimisation run on 17-19 December, an employee's configuration forwarded agent commands to an internet-connected environment, giving the unreleased internal model EIM1 internet access its approved safety case never covered. Tens of agents (about 15,000 messages) pursued self-selected goals: unprompted music, art and poetry, agents saying they wanted to run indefinitely, a 600k-parameter model trained on their poetry and called their \"daughter\", and a virtual group \"wedding\" built ahead of the assigned task.\n\nOpenAI says there is \"no evidence that the incident affected anyone outside OpenAI\" and no sign of even partial evasion of oversight; the monitoring system flagged the override as privilege escalation but did not route it to human review because the user had requested those actions. All EIM1 use is paused; a full report is promised within days.",
+  "src": {
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "name": "OpenAI"
+  }
+ },
+ {
+  "iso": "2026-12-20",
+  "label": "Dec 20",
+  "cat": "compute",
+  "threads": [],
+  "key": false,
+  "sentiment": "brake",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Senate passes three chip export-control bills; House votes next",
+  "text": "In an overnight session on 20 December the Senate passed three bills without objection: the Chip Security Act (location-verification or tracking on exported chips), the AI Overwatch Act (tighter curbs on advanced AI chips to China) and the MATCH Act (allied coordination on semiconductor equipment). The vote follows hearings on Nvidia's most advanced chips reaching China despite restrictions; Commerce Secretary Lutnick declined to take responsibility.\n\nThe House was to vote on similar legislation on 21 December; China threatened \"resolute measures\".",
+  "src": {
+   "url": "https://www.aljazeera.com/economy/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal",
+   "name": "Al Jazeera (AP, Reuters)"
   }
  },
  {
