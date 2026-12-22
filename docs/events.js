@@ -1,7 +1,7 @@
 window.CATS = { labs: "Labs", capability: "Capability", policy: "Policy & government", compute: "Compute", economy: "Economy" };
 // Threads that cut across the lanes. The lanes themselves cover capability, compute, government and economy.
 window.THREADS = { rsi: "AI building AI", cyber: "Cyber", control: "Control & incidents", science: "Science", claims: "2027 claims" };
-window.TODAY = "2026-12-21T23:07";
+window.TODAY = "2026-12-22T11:48";
 window.EVENTS = [
  {
   "iso": "2017-06-12",
@@ -3400,6 +3400,107 @@ window.EVENTS = [
   "src": {
    "url": "https://www.unite.ai/house-passes-ai-chip-export-bill-with-cloud-access-and-security-rules/",
    "name": "Unite.AI"
+  }
+ },
+ {
+  "iso": "2026-12-18",
+  "label": "Dec 18",
+  "cat": "policy",
+  "threads": [
+   "cyber",
+   "control"
+  ],
+  "key": false,
+  "sentiment": "accel",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Carnegie Mellon says an AI-based cyberattack hit its networks",
+  "text": "Carnegie Mellon University alerts students and staff on Saturday 20 December about a suspected AI-based cyberattack that began late the previous week. The university's campus-wide email: \"The speed of compromise and spread, the ability to find and exploit the tiniest of vulnerabilities, and the innovative persistence mechanisms are strong indicators.\" The attackers appear to be seeking login credentials.\n\nMultiple networks were taken offline to contain it, with no restoration timeline; services were still down days later. NBC reported services at Duke University were also disrupted. Found in coverage on 21-22 December.",
+  "src": {
+   "url": "https://www.wpxi.com/news/local/carnegie-mellon-university-dealing-with-suspected-ai-powered-cyberattack-email-shows/Y3U6ARM43FBMTC4YVBVDCWSPQY/",
+   "name": "WPXI (NBC Pittsburgh)"
+  }
+ },
+ {
+  "iso": "2026-12-21T05:00",
+  "label": "Dec 21",
+  "cat": "compute",
+  "threads": [],
+  "key": false,
+  "sentiment": "brake",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Partial structural collapse reported at Nscale's West Virginia campus for Anthropic",
+  "text": "The FT reports that part of a steel frame at Nscale's flagship \"Monarch Compute Campus\" in West Virginia — the site of its reported up-to-$45 billion computing deal for Anthropic — collapsed in high winds days before work was halted. Reuters, Bloomberg, the Telegraph and Data Center Dynamics headline the report; Yahoo reports Nscale is probing the collapse amid unresolved funding questions.\n\nRead only in corroborated headlines: no article body was readable (found in coverage on 22 December, and the previous check missed the story). How much was damaged, when work halted and what it means for Anthropic's compute build-out are unconfirmed.",
+  "src": {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbmlObVdiOFhQVVV6bUF1Sk11STg0cllzdDlzWmxrWVlqOXZCdGRpSWM0cmM4a2lnT0VXZnhXcWlHWUdsX3IyQno1d3V2UzJnMlRja1dRaFd6ZWVod1R4MGJxNXplWEhCNGw0eVh6THdNVmlYQkJzbnMwYThCWDN4MTdDTHQ?oc=5",
+   "name": "Financial Times (headline, via Google News)"
+  }
+ },
+ {
+  "iso": "2026-12-21",
+  "label": "Dec 21",
+  "cat": "labs",
+  "threads": [
+   "rsi",
+   "control"
+  ],
+  "key": false,
+  "sentiment": "brake",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Anthropic publishes the measured results of its 14-day speed-limit pilot — and names Model 8",
+  "text": "Anthropic's Responsible Scaling Officer reports what a deliberate hold on using a new frontier model to build better AI looked like in practice. \"Model 8\" — finished training 3 December, \"slightly better at ML research and substantially better at writing kernels\" — spent a 14-day waiting period from 4 December allowed for safety work but blocked from capabilities research: compute multipliers, kernels, capabilities RL environments, or directing other models to do such work.\n\nMeasured by compute, 0.3% of Model 8's usage (95% CI 0.1-1.1%) went to paused capabilities work, against about 12% for Model 7 in its first 14 days — a roughly 98% reduction. Violations were \"generally minor and unintentional\". Anthropic calls it \"a proof of concept\" for legislated delays, shared a redacted internal policy, and lifted a no-training-data rule as unenforceable.",
+  "src": {
+   "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+   "name": "Anthropic"
+  }
+ },
+ {
+  "iso": "2026-12-21T12:44",
+  "label": "Dec 21",
+  "cat": "policy",
+  "threads": [
+   "cyber"
+  ],
+  "key": false,
+  "sentiment": "accel",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "ECB supervisor tells bank customers to keep cash at home as reported cyber incidents double",
+  "text": "Anneli Tuominen, of ECB Banking Supervision, tells Handelsblatt: \"People should keep enough cash at home for emergencies so that they can continue to make payments in the event of disruptions.\" Cyber incidents that banks reported to the ECB doubled in 2026, from 45 to 90, rising sharply in the second half of the year.\n\nShe ties the worsening to April, when Anthropic launched an AI model \"which can rapidly exploit security vulnerabilities\", calls for a central EU authority for cyberattack defence, and expects \"banking services to become temporarily unavailable more frequently\". Found via dpa International on 22 December.",
+  "src": {
+   "url": "https://dpa-international.com/economics/urn:newsml:dpa.com:20090101:261221-930-182456/",
+   "name": "dpa International"
+  }
+ },
+ {
+  "iso": "2026-12-21",
+  "label": "Dec 21",
+  "cat": "policy",
+  "threads": [
+   "cyber",
+   "control"
+  ],
+  "key": false,
+  "sentiment": "neutral",
+  "impact": 1,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "IACR board opposes government supervision and lab restrictions on AI cryptographic research",
+  "text": "The International Association for Cryptologic Research's board issues a statement on AI and the future of open cryptographic research, answering Anthropic's and OpenAI's restrictions on crypto work and an 11 December open letter by 280-plus cryptographers: \"These responsibilities do not justify placing independent cryptographic research under continuing government supervision\" and \"Broad restrictions and automated safeguards cannot reliably distinguish these activities by examining individual queries\".\n\nIt calls for transparent safeguards developed with the scientific community and \"fair and non-discriminatory access\" to advanced AI tools worldwide, while conceding responsible disclosure for findings posing an immediate threat to deployed systems. The statement itself (iacr.org) returned HTTP 403; read via Gizmodo.",
+  "src": {
+   "url": "https://gizmodo.com/cryptography-group-calls-for-fair-and-non-discriminatory-ai-access-2000696000",
+   "name": "Gizmodo"
   }
  },
  {
