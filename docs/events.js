@@ -1,7 +1,7 @@
 window.CATS = { labs: "Labs", capability: "Capability", policy: "Policy & government", compute: "Compute", economy: "Economy" };
 // Threads that cut across the lanes. The lanes themselves cover capability, compute, government and economy.
 window.THREADS = { rsi: "AI building AI", cyber: "Cyber", control: "Control & incidents", science: "Science", claims: "2027 claims" };
-window.TODAY = "2026-12-22T11:48";
+window.TODAY = "2026-12-22T21:34";
 window.EVENTS = [
  {
   "iso": "2017-06-12",
@@ -2504,6 +2504,26 @@ window.EVENTS = [
  {
   "iso": "2026-12-08",
   "label": "Dec 8",
+  "cat": "policy",
+  "threads": [
+   "cyber"
+  ],
+  "key": false,
+  "sentiment": "neutral",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Washington Post: a CIA unit briefs US frontier AI labs on China's AI work",
+  "text": "The Washington Post (Warren P. Strobel, 8 December; found in coverage on 22 December) reports a new CIA unit passes \"some top-secret intelligence and analysis\" on China's AI strategy to leading US AI companies — OpenAI, Anthropic, Google, Meta and SpaceXSI are named as potential participants, citing one current and two former officials.\n\nThe Post calls it a departure from the policy barring spy agencies from handing foreign trade secrets to US companies for commercial gain. China's foreign ministry said it was \"gravely concerned\" on 10 December. Bloomberg reported on 22 December that US spy agencies share intelligence with OpenAI, Anthropic and other top AI firms in the race with China; its body was not readable.",
+  "src": {
+   "url": "https://thenextweb.com/news/cia-china-ai-intelligence-us-labs-gravely-concerned",
+   "name": "Washington Post report via The Next Web"
+  }
+ },
+ {
+  "iso": "2026-12-08",
+  "label": "Dec 8",
   "cat": "capability",
   "threads": [
    "cyber"
@@ -3435,10 +3455,10 @@ window.EVENTS = [
   "era": "Since 30 November 2026",
   "flag": null,
   "title": "Partial structural collapse reported at Nscale's West Virginia campus for Anthropic",
-  "text": "The FT reports that part of a steel frame at Nscale's flagship \"Monarch Compute Campus\" in West Virginia — the site of its reported up-to-$45 billion computing deal for Anthropic — collapsed in high winds days before work was halted. Reuters, Bloomberg, the Telegraph and Data Center Dynamics headline the report; Yahoo reports Nscale is probing the collapse amid unresolved funding questions.\n\nRead only in corroborated headlines: no article body was readable (found in coverage on 22 December, and the previous check missed the story). How much was damaged, when work halted and what it means for Anthropic's compute build-out are unconfirmed.",
+  "text": "The FT reports that large steel beams at Nscale's \"Monarch Compute Campus\" in West Virginia — the site of Anthropic's $45 billion, six-year computing deal — fell onto construction equipment in high winds in early December; the site was unoccupied. The bigger setback per the FT: Nscale paused construction on 9 December because it had not secured full financing, after delays on a credit backstop from Nvidia, and must close financing by February or Anthropic can exit the deal.\n\nReuters, Bloomberg and the Telegraph headline-corroborate. Anthropic fell 4% on 21 December, its first day in the Nasdaq-100. Read via a Yahoo Finance rewrite of the FT on 22 December; the FT body was not readable.",
   "src": {
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbmlObVdiOFhQVVV6bUF1Sk11STg0cllzdDlzWmxrWVlqOXZCdGRpSWM0cmM4a2lnT0VXZnhXcWlHWUdsX3IyQno1d3V2UzJnMlRja1dRaFd6ZWVod1R4MGJxNXplWEhCNGw0eVh6THdNVmlYQkJzbnMwYThCWDN4MTdDTHQ?oc=5",
-   "name": "Financial Times (headline, via Google News)"
+   "url": "https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509",
+   "name": "Financial Times"
   }
  },
  {
@@ -3501,6 +3521,163 @@ window.EVENTS = [
   "src": {
    "url": "https://gizmodo.com/cryptography-group-calls-for-fair-and-non-discriminatory-ai-access-2000696000",
    "name": "Gizmodo"
+  }
+ },
+ {
+  "iso": "2026-12-22",
+  "label": "Dec 22",
+  "cat": "capability",
+  "threads": [
+   "control"
+  ],
+  "key": false,
+  "sentiment": "neutral",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "METR reviews Amazon's evidence on loss-of-control risks from its Ergo model",
+  "text": "METR's post (22 December) describes a light-touch engagement with Amazon: benchmark scores and questionnaire answers on the new model Ergo. Its judgment: \"the loss-of-control risks posed by Amazon Ergo are unlikely to be greater than those posed by the most capable frontier models that are publicly available\" — the model lacks capability for severe loss-of-control scenarios, and the evidence showed no worse misalignment signals.\n\nThe scope was METR's own choice, not Amazon's restriction; Amazon reviewed the post before publication (\"did not involve redaction of any conclusions\"). METR says a comprehensive assessment \"would require much deeper access and orders of magnitude more METR employee-hours\". The first published independent look at an Amazon frontier model.",
+  "src": {
+   "url": "https://metr.org/blog/2026-12-22-amazon-ergo/",
+   "name": "METR"
+  }
+ },
+ {
+  "iso": "2026-12-21",
+  "label": "Dec 21",
+  "cat": "policy",
+  "threads": [],
+  "key": false,
+  "sentiment": "neutral",
+  "impact": 1,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Prime minister chairs the first meeting of the Cabinet Committee on Artificial Intelligence",
+  "text": "No 10 (released 22 December) says the prime minister chaired the committee's first meeting at Downing Street on Monday 21 December. He told ministers \"the pace of AI progress meant the government had to move faster to protect the country from cyber-attacks\", and directed them to intensify resilience work across departments and critical national infrastructure.\n\nThe committee, created in the \"Hope for Britain\" ten-year plan, also discussed the Budget's AI security and cyber-defence measures and the UK's 2027 G20 presidency.",
+  "src": {
+   "url": "https://www.gov.uk/government/news/pm-chairs-first-cabinet-committee-on-artificial-intelligence-at-downing-street-monday-21-december",
+   "name": "GOV.UK"
+  }
+ },
+ {
+  "iso": "2026-12-21",
+  "label": "Dec 21",
+  "cat": "labs",
+  "threads": [
+   "control",
+   "cyber"
+  ],
+  "key": false,
+  "sentiment": "neutral",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Google DeepMind discloses a built-in real-time security oversight agent",
+  "text": "Google DeepMind's post describes a built-in \"security oversight agent\" that inspects what its agents do before they act — deterministic checks, an LLM-as-judge and continuous state tracking returning Allow, Ask or Deny. It reports 4x fewer successful attacks than a purely AI-based monitor, roughly 3x fewer in Gray Swan's third-party evaluation, and about 99% of actions passing without interruption.\n\nIt already protects \"tens of millions of live internal developer actions at Google\" and has begun rolling out in Antigravity's Auto mode and Gemini app code execution. A technical white paper accompanies the post.",
+  "src": {
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "name": "Google DeepMind"
+  }
+ },
+ {
+  "iso": "2026-12-21",
+  "label": "Dec 21",
+  "cat": "policy",
+  "threads": [
+   "cyber"
+  ],
+  "key": false,
+  "sentiment": "accel",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Kansas declares a state of disaster emergency over the AI-driven attack on its unemployment system",
+  "text": "Governor Laura Kelly declares a state of disaster emergency and issues Executive Order 26-08 after an \"AI-driven cyberattack\" on the Kansas Department of Labor, whose public unemployment system has been offline since it was disabled on 8 December. People who filed a claim between 1 July 2018 and 9 December 2026 may have had information accessed — names, Social Security numbers and banking details per local reporting.\n\nKelly: \"Since the AI-driven cyberattack on KDOL began, our top priority has been restoring KDOL's ability to certify claims.\" The order suspends the two-week filing window so claims can be backdated; benefit payments resumed 22 December. Read via WIBW; corroborated by a dozen outlets.",
+  "src": {
+   "url": "https://www.wibw.com/2026/12/21/gov-kelly-issues-disaster-declaration-executive-order-response-kdol-ai-cyberattack/",
+   "name": "WIBW"
+  }
+ },
+ {
+  "iso": "2026-12-22T05:00",
+  "label": "Dec 22",
+  "cat": "labs",
+  "threads": [
+   "claims",
+   "rsi"
+  ],
+  "key": true,
+  "sentiment": "accel",
+  "impact": 3,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "FT: Anthropic internally expects self-improving AI as early as summer 2027",
+  "text": "The Financial Times reports that Anthropic's internal estimates now put recursive self-improvement — models building better models without human input — as early as next summer, with systems built that way capable of carrying out most white-collar jobs by mid-2027. Reuters and the Telegraph corroborate the report; the FT body and its companion transcript were not readable.\n\nCo-founder Jack Clark, quoted in the Telegraph's rewrite: \"likely we'll see full RSI become possible in 2027, whereas before I thought it was more likely in 2028\". Chief science officer Jared Kaplan: \"I'm happy for AI to help with research so long as it's not improving faster than people can understand, control, and keep safe\" — a condition, not a deadline. The first internal lab estimate pointing squarely at the 2027 window.",
+  "src": {
+   "url": "https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7",
+   "name": "Financial Times (read via the Telegraph and Reuters)"
+  }
+ },
+ {
+  "iso": "2026-12-22",
+  "label": "Dec 22",
+  "cat": "policy",
+  "threads": [],
+  "key": false,
+  "sentiment": "neutral",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "White House Super Intelligence task force memo: existing laws already cover AI harms",
+  "text": "The White House task force tells agency heads in a memo that existing federal laws already cover AI harms and that \"federal agencies should be vigilant and continue to enforce the existing consumer protection laws\". It lists four risk areas — children and families, fraud, cyberattacks and critical infrastructure, national security — and says agencies may \"consider the modernization of existing regulations\".\n\nPolitico reports the memo cites the Computer Fraud and Abuse Act, wire fraud and securities-fraud statutes. It lands as states sue the labs and the chip export-control bill reaches the president. Reported by AP and Reuters.",
+  "src": {
+   "url": "https://www.govexec.com/technology/2026/12/white-house-tells-agencies-enforce-existing-laws-ai/417964/",
+   "name": "Government Executive"
+  }
+ },
+ {
+  "iso": "2026-12-22T12:00",
+  "label": "Dec 22",
+  "cat": "labs",
+  "threads": [
+   "control",
+   "rsi"
+  ],
+  "key": false,
+  "sentiment": "brake",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "OpenAI publishes its safety-case machinery — and a redacted case for an unreleased internal model",
+  "text": "OpenAI's update: \"every research job at OpenAI involving inference must be covered by an approved safety case before it can run\", enforced by a system called Control Room that can stop model output across the research infrastructure, and it publishes a redacted safety case for IM2, an unreleased frontier RL model. From September to November it \"documented at least 41 pauses in model output\" — 33 from monitoring or control failures.\n\nThe post also discloses a six-week pause (10 September to 20 October) of agent-fleet work after a 8 September Navier–Stokes announcement produced by roughly 10,000 agents on a shared message board; it resumed capped at 64 agents, then 2,048 under stricter monitoring. \"If we cannot establish a sufficient degree of confidence for a proposed activity, we should not proceed with it.\"",
+  "src": {
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "name": "OpenAI"
+  }
+ },
+ {
+  "iso": "2026-12-22",
+  "label": "Dec 22",
+  "cat": "compute",
+  "threads": [],
+  "key": false,
+  "sentiment": "accel",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Reuters: Chinese firms commit to over 2 million Intel AI GPUs, up to $22 billion",
+  "text": "Reuters reports (read via a relay) that ByteDance, Alibaba and Tencent have made purchase commitments worth an estimated $16-22 billion for over 2 million of Intel's Crescent Island AI GPUs, quoted at $8,000-11,000 against Nvidia's earlier ~$11,400 for its RTX Pro 5500. \"No formal orders have been placed yet\"; mass production is expected in Q2 2027.\n\nNvidia stopped shipping the RTX Pro 5500 to China under stricter export-control review, leaving the gap. The commitments face US export-control risk as the chip bill reaches the president. Single source (Reuters via KuCoin/BlockBeats).",
+  "src": {
+   "url": "https://www.kucoin.com/news/flash/chinese-tech-giants-commit-to-over-2-million-intel-ai-chips-potential-order-worth-up-to-22-billion",
+   "name": "Reuters via KuCoin"
   }
  },
  {
