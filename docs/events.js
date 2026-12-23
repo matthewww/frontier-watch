@@ -1,7 +1,7 @@
 window.CATS = { labs: "Labs", capability: "Capability", policy: "Policy & government", compute: "Compute", economy: "Economy" };
 // Threads that cut across the lanes. The lanes themselves cover capability, compute, government and economy.
 window.THREADS = { rsi: "AI building AI", cyber: "Cyber", control: "Control & incidents", science: "Science", claims: "2027 claims" };
-window.TODAY = "2026-12-23T11:42";
+window.TODAY = "2026-12-23T21:35";
 window.EVENTS = [
  {
   "iso": "2017-06-12",
@@ -2818,6 +2818,26 @@ window.EVENTS = [
   }
  },
  {
+  "iso": "2026-12-16",
+  "label": "Dec 16",
+  "cat": "policy",
+  "threads": [
+   "cyber"
+  ],
+  "key": false,
+  "sentiment": "accel",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "New Zealand documents: officials warned in May that frontier AI raises attack speed and scale",
+  "text": "Documents released to Newsroom under the Official Information Act (16 December; found in coverage on 23 December) show the National Cyber Security Centre briefed Prime Minister Luxon and four ministers in May 2026 that frontier AI lets attackers find and chain vulnerabilities at scale — \"Frontier AI is reducing these barriers\" — and warns \"a number of New Zealand organisations may not be able to keep up\".\n\nIt cites security firm GreyNoise's count of 2.3 million AI-assisted or AI-driven attacks in 90 days and more than 107,000 catalogued vulnerabilities in the first 11 months of the year, equal to the prior 2.5 years combined. RNZ reports separately (22 December) that Five Eyes warned the agency eight months ago to brace for a surge in AI-driven attacks.",
+  "src": {
+   "url": "https://newsroom.co.nz/2026/12/16/luxon-briefed-on-ai-cyber-attack-risks-in-may/",
+   "name": "Newsroom"
+  }
+ },
+ {
   "iso": "2026-12-17",
   "label": "Dec 17",
   "cat": "capability",
@@ -3744,6 +3764,44 @@ window.EVENTS = [
   }
  },
  {
+  "iso": "2026-12-22",
+  "label": "Dec 22",
+  "cat": "capability",
+  "threads": [
+   "cyber"
+  ],
+  "key": false,
+  "sentiment": "accel",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Cloudflare: incident-response calls up 3,000% since 1 December",
+  "text": "Cloudflare's blog (22 December) says its REACT Incident Response Unit \"has seen a 3,000% increase in incident response calls since December 1\", attributing the surge to \"agentic offensive frameworks (AOFs)\" — including nation-state actors targeting government systems — that let attackers accelerate campaigns sharply. It describes AI agents weaponising error messages and one read-only token exfiltrating over 28 GB in about 10 hours.\n\nA first-party measurement of the attack wave that has taken down Kansas's unemployment system and Carnegie Mellon's networks. Reuters separately reports cyber firms turning away hack victims as demand outstrips capacity.",
+  "src": {
+   "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+   "name": "Cloudflare"
+  }
+ },
+ {
+  "iso": "2026-12-22",
+  "label": "Dec 22",
+  "cat": "policy",
+  "threads": [],
+  "key": false,
+  "sentiment": "neutral",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Five labs pitch US AI regulation: mandatory pre-release testing and new government bodies",
+  "text": "A Reuters Factbox (22 December) collects the labs' proposals ahead of Democrats taking control of Congress in January: Microsoft supports required pre-release testing; OpenAI calls for \"a new government agency to protect Americans from AI harms\"; Amodei wants government able to stop releases of systems that \"pose unprecedented risk\"; Hassabis floats \"a FINRA-style self-regulatory standards body\".\n\nIn Congress, incoming Speaker Jeffries backs mandatory independent testing and incoming Senate Intelligence chair Warner proposes NSA pre-release checks for frontier models — while the White House memo the same week says existing laws already suffice. Reuters not readable; read via a re-report.",
+  "src": {
+   "url": "https://www.msn.com/en-us/news/other/factbox-ai-firms-seek-to-shape-us-rules-before-democrats-take-control-of-congress/ar-AA2k9gD7",
+   "name": "Reuters Factbox (read via The News International)"
+  }
+ },
+ {
   "iso": "2026-12-23",
   "label": "Dec 23",
   "cat": "compute",
@@ -3759,6 +3817,67 @@ window.EVENTS = [
   "src": {
    "url": "https://interactive.aljazeera.com/aje/2026/ai-spend-2026/",
    "name": "Al Jazeera"
+  }
+ },
+ {
+  "iso": "2026-12-23",
+  "label": "Dec 23",
+  "cat": "policy",
+  "threads": [
+   "cyber"
+  ],
+  "key": false,
+  "sentiment": "accel",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Portugal puts its Cyber Crisis Office on alert over AI-driven attacks",
+  "text": "Reuters reports (23 December) that Portugal moved its Cyber Crisis Office — the body coordinating the national response to large-scale cyber incidents — up to the second of three operational modes, before crisis mode: enhanced monitoring, closer threat-intelligence sharing and preventive measures for critical organisations.\n\nIt follows a 20 December attack on Caixa Geral de Depósitos, the state-owned bank, which temporarily took its website and app offline, and what authorities describe as a sharp recent rise in AI-enabled attacks: AI tools \"significantly accelerate the discovery and exploitation of vulnerabilities — faster than defensive systems can respond\".",
+  "src": {
+   "url": "https://ua.news/en/dovkolo-svitu/portugaliia-perevela-kiberofis-u-rezhim-gotovnosti-cherez-shi-ataki-channel-newsasia",
+   "name": "Reuters via UA.News/Channel NewsAsia"
+  }
+ },
+ {
+  "iso": "2026-12-23",
+  "label": "Dec 23",
+  "cat": "policy",
+  "threads": [
+   "cyber"
+  ],
+  "key": false,
+  "sentiment": "neutral",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Canadians rush banks for cash after official advice; some branches run short",
+  "text": "After federal guidance to keep 72 hours of emergency supplies and some cash against possible AI-driven cyberattacks on payments, Canadians queued at banks; per Global News, branches in British Columbia and Ottawa struggled to meet demand and at least one temporarily ran out of cash entirely. A CDIC tweet saying deposit insurance \"doesn't cover deposit losses due to fraud, scams or theft\" fed the rush; the agency apologised and clarified eligible deposits stay insured on 20 December.\n\nAustralia reports cash demand up \"by double digits\" in recent weeks after its own attacks. In Washington, Vice President Vance was asked whether the US should issue a similar warning: \"My answer to that is no. We don't see a crisis coming down.\"",
+  "src": {
+   "url": "https://gizmodo.com/banks-in-canada-run-out-of-cash-after-government-warns-ai-could-hobble-financial-system-2000856257",
+   "name": "Gizmodo (citing Global News)"
+  }
+ },
+ {
+  "iso": "2026-12-23T20:56",
+  "label": "Dec 23",
+  "cat": "labs",
+  "threads": [
+   "rsi",
+   "claims"
+  ],
+  "key": true,
+  "sentiment": "brake",
+  "impact": 3,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Altman: \"This is an urgent moment for AI\" — OpenAI proposes a federal agency and says it has slowed itself",
+  "text": "Hours after the White House memo told agencies existing laws suffice, Sam Altman posts (23 December, 20:56 UTC): \"This is an urgent moment for AI.\" He proposes a federal agency focused only on the few companies building systems capable of catastrophic harm, with common capability limits, safety-case requirements to exceed them and powers to inspect development: \"Eventually, we believe this agency will have to place limits on how smart AI can be relative to people\".\n\nHe also states: \"On our own initiative, we have substantially slowed the rate of our capability improvement to focus on safety and security\" — the clearest on-record counterpart yet to Anthropic's pace-the-frontier programme, a day after the FT reported Anthropic internally expects self-improving AI as early as summer 2027.",
+  "src": {
+   "url": "https://x.com/sama/status/2135841878721589325",
+   "name": "Sam Altman on X (text read via a mirror)"
   }
  },
  {
