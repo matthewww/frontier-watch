@@ -1,7 +1,7 @@
 window.CATS = { labs: "Labs", capability: "Capability", policy: "Policy & government", compute: "Compute", economy: "Economy" };
 // Threads that cut across the lanes. The lanes themselves cover capability, compute, government and economy.
 window.THREADS = { rsi: "AI building AI", cyber: "Cyber", control: "Control & incidents", science: "Science", claims: "2027 claims" };
-window.TODAY = "2026-12-24T11:42";
+window.TODAY = "2026-12-24T21:21";
 window.EVENTS = [
  {
   "iso": "2017-06-12",
@@ -3786,6 +3786,26 @@ window.EVENTS = [
  {
   "iso": "2026-12-22",
   "label": "Dec 22",
+  "cat": "capability",
+  "threads": [
+   "cyber"
+  ],
+  "key": false,
+  "sentiment": "accel",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Microsoft names Storm-3429 using an \"agentic offensive framework\" against Ivanti ITSM tenants",
+  "text": "Microsoft Defender Experts (22 December) trace a campaign begun 18 December against Ivanti ITSM integrations to the actor it tracks as Storm-3429, assessed to have used an \"agentic offensive framework\" (AOF) to automate the intrusion: sign-ins with valid client secrets from rotating Hong Kong IPs, Microsoft Graph reconnaissance, persistence by adding secrets to other applications, and mailbox searches for \"password\", \"secret\", \"vpn\" and \"api key\". Ivanti confirmed a database of customer credentials was accessed and suspended its ITSM cloud environments.\n\nThe first first-party, named-actor attribution of the December attack wave to agentic offensive tooling; Microsoft points defenders to Perception, its multi-agent security system.",
+  "src": {
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+   "name": "Microsoft Security Blog"
+  }
+ },
+ {
+  "iso": "2026-12-22",
+  "label": "Dec 22",
   "cat": "policy",
   "threads": [],
   "key": false,
@@ -3862,6 +3882,26 @@ window.EVENTS = [
  {
   "iso": "2026-12-23",
   "label": "Dec 23",
+  "cat": "policy",
+  "threads": [
+   "cyber"
+  ],
+  "key": false,
+  "sentiment": "accel",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Greece's DIAS interbank payment system hit by an \"AI-assisted cyberattack\"; personal data leaked",
+  "text": "Greek outlets and the national agency AMNA report (from 23 December) that DIAS, which routes Greece's interbank payments, suffered an \"AI-assisted cyberattack\": a \"limited personal data breach\" leaking four data types including IBANs, with transactions unaffected and payment services operating normally. Crisis Monitor reports an attempted cover-up, and analysts warn of databases cross-referenced from the DIAS and tax-agency leaks.\n\nThe first AI-attributed attack on a national interbank payment system in the December wave. The attribution and scope rest on Greek and wire reporting; DIAS's own statement and the AMNA piece were not readable. Found in the sweep on 24 December.",
+  "src": {
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQM0UwdkY2cU1DNHBXOTh2Vld5aVBmYjJvRTNsdGNrZlE1eHhNbDVfX0NpY3lJSmtCbE9UWmNFclFGTlV3SFRXTHlTamh3TF9pQ0xWNTR4azJLSDNSS2VFVV9LTHV1UVpjNEdTdS1mNzN2Y0xPWS0ySjU4NTg2SVNCcU1sNEVzMU1SeW81WVVHVDFhMnY3NmJIb2tSTmdlMjQ1cndBaFlWUXFKRkxt?oc=5",
+   "name": "Kathimerini via Google News"
+  }
+ },
+ {
+  "iso": "2026-12-23",
+  "label": "Dec 23",
   "cat": "labs",
   "threads": [
    "control"
@@ -3930,10 +3970,50 @@ window.EVENTS = [
   "era": "Since 30 November 2026",
   "flag": null,
   "title": "SEC pressed Anthropic to use \"super intelligence\" in its IPO prospectus",
-  "text": "The Washington Post (24 December) reports that SEC staff, in a comment letter on Anthropic's IPO filing, pressed it to use the administration's term \"super intelligence\" — the headline says \"to comply with Trump's order renaming AI to super intelligence\". The Defiant adds that Anthropic revised its prospectus to use the term interchangeably with artificial intelligence.\n\nA US regulator carrying the government's \"super intelligence\" vocabulary into a frontier lab's securities filing bears on the declared-milestone reading: it is the state adopting the term, though it establishes no milestone. The letter's own date is not visible in what was read, so this is dated by the report; the bodies were unreadable (403/404), so it rests on headlines.",
+  "text": "The Washington Post (24 December) reports that SEC staff, in a comment letter on Anthropic's IPO filing, pressed it to use the administration's term \"super intelligence\" — the headline says \"to comply with Trump's order renaming AI to super intelligence\". The Defiant adds that Anthropic revised its prospectus to use the term interchangeably with artificial intelligence.\n\nA US regulator carrying the government's \"super intelligence\" vocabulary into a frontier lab's securities filing bears on the declared-milestone reading: it is the state adopting the term, though it establishes no milestone. The letter's own date is not visible; the bodies were unreadable (403/404), so it rests on headlines. Later on 24 December, SEC EDGAR's full-text index confirmed the phrase \"super intelligence\" appears in all four Anthropic S-1 filings (26 October to 17 November), and DD News and IBT Australia reported that the prospectus also warns AI may pose \"existential risks to humanity\" and that Anthropic added the phrase 27 times. The 15MB filing itself was too large to read, so the phrase's contexts rest on the reporting.",
   "src": {
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSVVoWEhQcUxaSHotNFJjMVlLM09fUnRBQUU2WkYyS0hJRzlGQ21rS29JTnBGWEtRbl84LW51NHE2MThRMlVKNXdrVjNBYlAwbUlTeVBPQzY4RWxfVUhnQ3BYZm50VmN5Y0pyLTZ0TnZWQjcyeVg5dGxHQ2lSTDIwNF93S2RzZWdBTE91RVg5bk82eVZ5S29TV09uN0xyUmhFUVVzbDNfMU5FSzE5MzFFSzVjZjFvalBvZjJZbzJjZ05XVHhQdnRVeWhlYw?oc=5",
    "name": "The Washington Post via Google News"
+  }
+ },
+ {
+  "iso": "2026-12-24",
+  "label": "Dec 24",
+  "cat": "labs",
+  "threads": [
+   "claims"
+  ],
+  "key": false,
+  "sentiment": "accel",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Altman: AI models \"are now smarter than people in important ways\"",
+  "text": "Wire and business coverage on 24 December (AP, MarketWatch, Business Insider, the Guardian and others) reports Sam Altman saying AI models \"are now smarter than people in important ways\" and warning AI has reached a turning point, calling for \"clear direction\" from the federal government — a follow-up to his 23 December federal-agency proposal.\n\nA lab leader on record that a capability line has been crossed in important respects, though he names no AGI threshold and nothing about the 2027 \"moment\". Headline-level: the AP original and most article bodies were blocked or 403, so whether this is a new post or an interview is unconfirmed.",
+  "src": {
+   "url": "https://apnews.com/article/sam-altman-openai-safety-legislation-3d10f19c663c16ac63dac554bcf4830f",
+   "name": "AP (headline via multiple outlets; body unreadable here)"
+  }
+ },
+ {
+  "iso": "2026-12-24",
+  "label": "Dec 24",
+  "cat": "policy",
+  "threads": [
+   "cyber"
+  ],
+  "key": false,
+  "sentiment": "accel",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Singapore's NHG Health: suspected AI cyberattack exposed data of 1.1 million people",
+  "text": "NHG Health, one of Singapore's three public healthcare clusters, disclosed that personal data of about 1.1 million people was accessed through its customer management system in a breach that went undetected for months. Reuters and other outlets describe it as a \"suspected AI cyberattack\"; the Straits Times carried the disclosure on 24 December.\n\nThe largest healthcare breach of the AI-attributed wave so far. The AI attribution is reported as suspected, not confirmed by authorities in what was read; the primary disclosure page and BleepingComputer were not readable.",
+  "src": {
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbXJoWWlZaUk5bEliVmd1UHR4algwMWFTeGFSZHJlTUZ5ank2NjVmdUU4OFRxRnA2dXhCWkgwUGlvY1NCNXQwMlhqVzBaYTRLUkhlNnota095UzByemRzYkRNcnY2b0xaVDNyUE92UFVlbU1zeTBwR1ZseUpfMkpyaWlzVDFyX2oyLTFtRnlxSGQyVWtUX0tzNGRxZEdwWlB4cUtwbHc3eFlmZS1ja2hRclhxd3NtbVJ2cDJONVpfWW5PTC1BM2JXM0VyMA?oc=5",
+   "name": "Reuters via Google News"
   }
  },
  {
