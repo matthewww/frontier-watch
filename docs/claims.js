@@ -90,6 +90,14 @@ window.CLAIMS = [
   "threads": ["claims", "gov"], "u": "https://cyprus-mail.com/2026/12/15/a-saturday-night-warning-fuels-burnhams-global-ai-push", "n": "Reuters via Cyprus Mail"
  },
  {
+  "id": "musk-si-2027", "who": "Elon Musk", "role": "owner, SpaceXSI (formerly xAI); Superintelligence Accord signatory", "said": "2026-12-25",
+  "quote": "Digital superintelligence will exceed almost all (maybe all) humans at everything in 2027",
+  "target": "in 2027",
+  "test": "An AI system recognised as digital superintelligence that exceeds almost all (or all) humans at everything.",
+  "status": "open", "statusNote": null,
+  "threads": ["claims"], "u": "https://www.trtworld.com/article/cfc71eb753f4", "n": "TRT World (quoting Musk's X post via Anadolu)"
+ },
+ {
   "id": "hassabis-agi-2030", "who": "Demis Hassabis", "role": "CEO, Google DeepMind", "said": "2026-05",
   "quote": "maybe like 2030 plus or minus a year",
   "target": "2029 to 2031",

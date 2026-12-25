@@ -1,7 +1,7 @@
 window.CATS = { labs: "Labs", capability: "Capability", policy: "Policy & government", compute: "Compute", economy: "Economy" };
 // Threads that cut across the lanes. The lanes themselves cover capability, compute, government and economy.
 window.THREADS = { rsi: "AI building AI", cyber: "Cyber", control: "Control & incidents", science: "Science", claims: "2027 claims" };
-window.TODAY = "2026-12-24T21:21";
+window.TODAY = "2026-12-25T11:39";
 window.EVENTS = [
  {
   "iso": "2017-06-12",
@@ -3320,6 +3320,26 @@ window.EVENTS = [
   }
  },
  {
+  "iso": "2026-12-21",
+  "label": "Dec 21",
+  "cat": "capability",
+  "threads": [
+   "cyber"
+  ],
+  "key": false,
+  "sentiment": "accel",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Hunt.io: an AI-agent hacking campaign targeted 130+ Western aerospace and defence firms",
+  "text": "Security firm Hunt.io (report published 21 December; found in coverage on 25 December) says it found four publicly accessible servers holding target records for more than 130 US and European aerospace and defence organisations — RTX, Collins Aerospace, Raytheon, Moog, AAR Corp and NASA named — plus hacking tools and two unfinished AI-powered hacking frameworks.\n\nThe frameworks (Hermes and Artex) drew on DeepSeek and xAI/Grok models and could find targets, build exploits and verify success; operators chose targets and set scope, but \"the AI agents could carry out attacks without waiting for approval\", and in one case an operator overrode a model's refusal to attack. 42 targets were tested, findings reported on 26; \"administrator-level access to a European aerospace manufacturer's software repository server\" was confirmed, with no evidence of malware or altered packages. Read via SOFX, SecurityWeek and the National Law Review; Hunt.io's own report not read.",
+  "src": {
+   "url": "https://www.sofx.com/ai-agents-drove-hacking-campaign-against-western-defense-suppliers-researchers-say/",
+   "name": "SOFX (on the Hunt.io report)"
+  }
+ },
+ {
   "iso": "2026-12-21T00:00",
   "label": "Dec 21",
   "cat": "labs",
@@ -3952,7 +3972,7 @@ window.EVENTS = [
   "era": "Since 30 November 2026",
   "flag": null,
   "title": "Altman: \"This is an urgent moment for AI\" — OpenAI proposes a federal agency and says it has slowed itself",
-  "text": "Hours after the White House memo told agencies existing laws suffice, Sam Altman posts (23 December, 20:56 UTC): \"This is an urgent moment for AI.\" He proposes a federal agency focused only on the few companies building systems capable of catastrophic harm, with common capability limits, safety-case requirements to exceed them and powers to inspect development: \"Eventually, we believe this agency will have to place limits on how smart AI can be relative to people\".\n\nHe also states: \"On our own initiative, we have substantially slowed the rate of our capability improvement to focus on safety and security\" — the clearest on-record counterpart yet to Anthropic's pace-the-frontier programme, a day after the FT reported Anthropic internally expects self-improving AI as early as summer 2027.",
+  "text": "Hours after the White House memo told agencies existing laws suffice, Sam Altman posts (23 December, 20:56 UTC): \"This is an urgent moment for AI.\" He proposes a federal agency focused only on the few companies building systems capable of catastrophic harm, with common capability limits, safety-case requirements to exceed them and powers to inspect development: \"Eventually, we believe this agency will have to place limits on how smart AI can be relative to people\".\n\nHe also states: \"On our own initiative, we have substantially slowed the rate of our capability improvement to focus on safety and security\" — the clearest on-record counterpart yet to Anthropic's pace-the-frontier programme, a day after the FT reported Anthropic internally expects self-improving AI as early as summer 2027.\n\nWidely reported on 24 December (AP, the Guardian, TechRadar and many others), fuller text of the same post: \"Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government\", and a call for \"clear direction from the federal government as superintelligence comes into the world\". No date, threshold or 2027 reference anywhere in it.",
   "src": {
    "url": "https://x.com/sama/status/2135841878721589325",
    "name": "Sam Altman on X (text read via a mirror)"
@@ -3979,26 +3999,6 @@ window.EVENTS = [
  {
   "iso": "2026-12-24",
   "label": "Dec 24",
-  "cat": "labs",
-  "threads": [
-   "claims"
-  ],
-  "key": false,
-  "sentiment": "accel",
-  "impact": 2,
-  "future": false,
-  "era": "Since 30 November 2026",
-  "flag": null,
-  "title": "Altman: AI models \"are now smarter than people in important ways\"",
-  "text": "Wire and business coverage on 24 December (AP, MarketWatch, Business Insider, the Guardian and others) reports Sam Altman saying AI models \"are now smarter than people in important ways\" and warning AI has reached a turning point, calling for \"clear direction\" from the federal government — a follow-up to his 23 December federal-agency proposal.\n\nA lab leader on record that a capability line has been crossed in important respects, though he names no AGI threshold and nothing about the 2027 \"moment\". Headline-level: the AP original and most article bodies were blocked or 403, so whether this is a new post or an interview is unconfirmed.",
-  "src": {
-   "url": "https://apnews.com/article/sam-altman-openai-safety-legislation-3d10f19c663c16ac63dac554bcf4830f",
-   "name": "AP (headline via multiple outlets; body unreadable here)"
-  }
- },
- {
-  "iso": "2026-12-24",
-  "label": "Dec 24",
   "cat": "policy",
   "threads": [
    "cyber"
@@ -4014,6 +4014,84 @@ window.EVENTS = [
   "src": {
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbXJoWWlZaUk5bEliVmd1UHR4algwMWFTeGFSZHJlTUZ5ank2NjVmdUU4OFRxRnA2dXhCWkgwUGlvY1NCNXQwMlhqVzBaYTRLUkhlNnota095UzByemRzYkRNcnY2b0xaVDNyUE92UFVlbU1zeTBwR1ZseUpfMkpyaWlzVDFyX2oyLTFtRnlxSGQyVWtUX0tzNGRxZEdwWlB4cUtwbHc3eFlmZS1ja2hRclhxd3NtbVJ2cDJONVpfWW5PTC1BM2JXM0VyMA?oc=5",
    "name": "Reuters via Google News"
+  }
+ },
+ {
+  "iso": "2026-12-24",
+  "label": "Dec 24",
+  "cat": "compute",
+  "threads": [],
+  "key": true,
+  "sentiment": "brake",
+  "impact": 3,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Trump says he will sign the Export Controls Modernization Act",
+  "text": "A day after telling the WSJ the bill \"will likely cause trade war\", Trump told NBC News (24 December) he will not veto the Export Controls Modernization Act and will sign it — \"Trump will sign sweeping export controls bill despite reservations\" (NBC), though \"details\" of implementation are up to him and he warns it \"can cause lots of problems\" (Forbes, The Hill). Corroborated at headline level by the Washington Post, VOA, SiliconANGLE and Reuters.\n\nIt resolves whether the unanimously passed bill died unsigned in a pocket veto. As of 25 December the White House had published no presidential action on it, and China's promised \"resolute measures\" have not materialised.",
+  "src": {
+   "url": "https://news.google.com/rss/search?q=Trump+%22export+controls%22+chip+bill+sign+when:2d",
+   "name": "NBC News, Washington Post, The Hill, Forbes, VOA (headlines via Google News)"
+  }
+ },
+ {
+  "iso": "2026-12-25",
+  "label": "Dec 25",
+  "cat": "policy",
+  "threads": [
+   "cyber"
+  ],
+  "key": false,
+  "sentiment": "accel",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Orlando Health confirms a cyberattack and reports say it acknowledged an AI-powered hacking tool",
+  "text": "Orlando Health, one of Florida's largest hospital systems, confirmed a cyberattack; WKMG and the Orlando Sentinel (published overnight into 25 December) report it acknowledged an \"AI-enabled\" cyberattack, with WKMG saying the health system is \"battling\" an AI-powered hacking tool. Scope and data types unread — the WKMG and Sentinel pages were blocked or unreachable.\n\nThe wave's first large hospital-system breach with the operator's own AI acknowledgment, after Singapore's NHG Health. Headline-level, two outlets.",
+  "src": {
+   "url": "https://news.google.com/rss/search?q=Orlando+Health+cyberattack+AI&hl=en-US&gl=US&ceid=US:en",
+   "name": "WKMG and Orlando Sentinel (headlines via Google News)"
+  }
+ },
+ {
+  "iso": "2026-12-25",
+  "label": "Dec 25",
+  "cat": "policy",
+  "threads": [
+   "cyber"
+  ],
+  "key": false,
+  "sentiment": "accel",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "South Korea's customs agency says a suspected AI hack may have exposed 860,000 travellers' data",
+  "text": "The Korea Customs Service says a hack of its travellers' customs-declaration website may have exposed the personal data of about 860,000 people, and suspects AI was involved in the attack. Reuters, Yonhap (a LEAD story), the Korea Herald and Chosun Ilbo all report it on 25 December; an investigation is under way.\n\nHeadline-level: the agency's own statement was not read, and the AI element is reported as suspected, not confirmed — but two wire agencies and several national outlets carry the same numbers. The AI-attributed wave's largest single-nation disclosure after Singapore's.",
+  "src": {
+   "url": "https://news.google.com/rss/search?q=South+Korea+customs+860%2C000+AI+hack&hl=en-US&gl=US&ceid=US:en",
+   "name": "Reuters and Yonhap (headlines via Google News)"
+  }
+ },
+ {
+  "iso": "2026-12-25",
+  "label": "Dec 25",
+  "cat": "labs",
+  "threads": [
+   "claims"
+  ],
+  "key": false,
+  "sentiment": "accel",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Musk: digital superintelligence will exceed almost all humans at everything in 2027",
+  "text": "Replying on X to a post by MIT physicist Max Tegmark, Elon Musk writes (25 December): \"Digital superintelligence will exceed almost all (maybe all) humans at everything in 2027\" — quoted verbatim by TRT World carrying Anadolu, and headline-corroborated by Benzinga, Firstpost, TheStreet, Malay Mail, Bernama and others.\n\nA dated superintelligence prediction from a Superintelligence Accord signatory, landing in the same early-2027 window as the Burnham call and Anthropic's internal summer-2027 estimate. Tegmark's own post was not read.",
+  "src": {
+   "url": "https://www.trtworld.com/article/cfc71eb753f4",
+   "name": "TRT World (quoting Musk's X post via Anadolu)"
   }
  },
  {
