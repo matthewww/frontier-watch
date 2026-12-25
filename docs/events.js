@@ -1,7 +1,7 @@
 window.CATS = { labs: "Labs", capability: "Capability", policy: "Policy & government", compute: "Compute", economy: "Economy" };
 // Threads that cut across the lanes. The lanes themselves cover capability, compute, government and economy.
 window.THREADS = { rsi: "AI building AI", cyber: "Cyber", control: "Control & incidents", science: "Science", claims: "2027 claims" };
-window.TODAY = "2026-12-25T11:39";
+window.TODAY = "2026-12-25T21:23";
 window.EVENTS = [
  {
   "iso": "2017-06-12",
@@ -4035,6 +4035,64 @@ window.EVENTS = [
   }
  },
  {
+  "iso": "2026-12-24",
+  "label": "Dec 24",
+  "cat": "policy",
+  "threads": [
+   "cyber"
+  ],
+  "key": false,
+  "sentiment": "neutral",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Pentagon's 2026 Cyber Strategy: frontier AI models as targets, private firms in offensive cyber",
+  "text": "The War Department releases the unclassified summary of its 2026 Cyber Strategy — the first since 2023, signed by Hegseth on 20 November. It warns AI is \"enabling a broader set of threat actors to leverage cyber as a weapon of choice\" and to \"automate exploitation of vulnerabilities, and compress attack timelines\".\n\nIt makes protecting America's frontier models — which it calls \"super intelligence\" — a priority: as they grow more capable they \"will also become more attractive targets for adversaries seeking to steal, manipulate, degrade, or replicate U.S. capabilities\".\n\nIt plans to accelerate AI adoption across defensive cyber missions and a \"Cyber Effects as a Service\" model in which private firms deliver offensive outcomes under Pentagon direction. Read via DefenseScoop; Bloomberg, the New York Times and The Record corroborate at headline level.",
+  "src": {
+   "url": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/",
+   "name": "DefenseScoop"
+  }
+ },
+ {
+  "iso": "2026-12-24",
+  "label": "Dec 24",
+  "cat": "policy",
+  "threads": [
+   "control"
+  ],
+  "key": false,
+  "sentiment": "neutral",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "The Information: labs build an AI incident-reporting framework with the White House; Nvidia and SpaceX join",
+  "text": "The Information reports (24 December) that the Frontier Model Forum — the industry body whose members include OpenAI and Anthropic — is developing a shared AI incident-reporting framework, likely to launch early next year, which the piece describes as a \"quasi safety regulator\" built with the White House. Nvidia and SpaceX have joined the forum.\n\nIf as described, the first common industry channel for reporting incidents like EIM1 and the Hugging Face compromise, brokered by the same administration whose task-force memo said existing laws suffice. Single source: The Information is paywalled; TradingView, Investing.com and Business Upturn corroborate at headline level.",
+  "src": {
+   "url": "https://news.google.com/rss/search?q=%22Frontier+Model+Forum%22+incident+reporting+when:2d&hl=en-US&gl=US&ceid=US:en",
+   "name": "The Information via Google News (headline-level re-reports)"
+  }
+ },
+ {
+  "iso": "2026-12-24",
+  "label": "Dec 24",
+  "cat": "compute",
+  "threads": [],
+  "key": false,
+  "sentiment": "brake",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "China warns of \"massive shocks\" and weighs broader rare-earth export curbs over the chip bill",
+  "text": "As Trump told NBC he will sign the Export Controls Modernization Act, China warned that US chip controls would cause \"massive shocks\" to global supply chains (FT, 24 December), threatened \"resolute countermeasures\", and — per a Reuters exclusive — is weighing broader rare-earth export curbs in the showdown. Trump answered that the US would be \"in good shape\".\n\nBeijing's promised response to the bill the House passed 331-0 now looks likely to extend beyond chips. Headline-level: the FT and Reuters bodies were not readable.",
+  "src": {
+   "url": "https://news.google.com/rss/search?q=China+rare+earth+export+curbs+chip+bill+when:2d&hl=en-US&gl=US&ceid=US:en",
+   "name": "Reuters and FT headlines via Google News"
+  }
+ },
+ {
   "iso": "2026-12-25",
   "label": "Dec 25",
   "cat": "policy",
@@ -4092,6 +4150,26 @@ window.EVENTS = [
   "src": {
    "url": "https://www.trtworld.com/article/cfc71eb753f4",
    "name": "TRT World (quoting Musk's X post via Anadolu)"
+  }
+ },
+ {
+  "iso": "2026-12-25",
+  "label": "Dec 25",
+  "cat": "policy",
+  "threads": [
+   "rsi"
+  ],
+  "key": false,
+  "sentiment": "accel",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Japan's NEDO selects Sakana AI for up to ¥22bn to develop self-improving AI for robots and drones",
+  "text": "Japan's New Energy and Industrial Technology Development Organization has selected Sakana AI for its physical-AI model development project, with support reported at up to ¥22 billion to build self-improving AI for robots and drones. The Next Web, Unite.AI and several aggregators report it on 25 December.\n\nA government programme directly funding work its coverage describes as self-improving AI. Found in coverage on 25 December; NEDO's own page and sakana.ai show no English announcement, so the figures rest on the reporting.",
+  "src": {
+   "url": "https://news.google.com/rss/search?q=Sakana+AI+NEDO+self-improving&hl=en-US&gl=US&ceid=US:en",
+   "name": "The Next Web and Unite.AI via Google News"
   }
  },
  {
