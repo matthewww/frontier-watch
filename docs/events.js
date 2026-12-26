@@ -1,7 +1,7 @@
 window.CATS = { labs: "Labs", capability: "Capability", policy: "Policy & government", compute: "Compute", economy: "Economy" };
 // Threads that cut across the lanes. The lanes themselves cover capability, compute, government and economy.
 window.THREADS = { rsi: "AI building AI", cyber: "Cyber", control: "Control & incidents", science: "Science", claims: "2027 claims" };
-window.TODAY = "2026-12-25T21:23";
+window.TODAY = "2026-12-26T11:06";
 window.EVENTS = [
  {
   "iso": "2017-06-12",
@@ -4093,6 +4093,27 @@ window.EVENTS = [
   }
  },
  {
+  "iso": "2026-12-24",
+  "label": "Dec 24",
+  "cat": "capability",
+  "threads": [
+   "rsi",
+   "capability"
+  ],
+  "key": false,
+  "sentiment": "accel",
+  "impact": 1,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "RSIBench: a frontier agent measurably improves its own agent harness",
+  "text": "A preprint posted to arXiv on 24 December introduces RSIBench, which lets an agent revise an open-source agent harness round by round and scores the final harness on 100 held-out tasks spanning terminal use, software engineering and science. Claude Opus 5 gained +8.33 percentage points across held-out tasks; GPT-5.5 gained only +0.55 overall and lost 8.33 points held-out despite improving on training tasks.\n\nAn outside, reproducible measurement of a model improving the scaffolding around itself with weights fixed — the authors call it \"an empirical testbed for a concrete step toward RSI\". Code and data public at rsigym.org. Found in the sweep on 26 December.",
+  "src": {
+   "url": "https://arxiv.org/abs/2612.41450",
+   "name": "arXiv (RSIBench)"
+  }
+ },
+ {
   "iso": "2026-12-25",
   "label": "Dec 25",
   "cat": "policy",
@@ -4170,6 +4191,26 @@ window.EVENTS = [
   "src": {
    "url": "https://news.google.com/rss/search?q=Sakana+AI+NEDO+self-improving&hl=en-US&gl=US&ceid=US:en",
    "name": "The Next Web and Unite.AI via Google News"
+  }
+ },
+ {
+  "iso": "2026-12-26",
+  "label": "Dec 26",
+  "cat": "policy",
+  "threads": [
+   "cyber"
+  ],
+  "key": false,
+  "sentiment": "accel",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "WSJ investigation: North Korean hackers used ChatGPT, Claude, Gemini and Grok in a $400 million crypto theft",
+  "text": "A Wall Street Journal investigation (published 26 December) reports that North Korean hackers — including the group it calls FaceStealer, believed to be Mandiant's UNC1069 — used ChatGPT, Claude, Gemini and Grok to create malicious software and analyse stolen data in a campaign that took more than $400 million from over 1,400 victims across 18 months.\n\nThe FBI seized more than 900 webcam recordings of victims and the Justice Department disrupted the group's cloud infrastructure on 12 November; Chainalysis puts North Korea's 2026 crypto-theft haul near $8 billion across 41 attacks. Single source (WSJ, paywalled; read via re-reports); several outlets corroborate at headline level.",
+  "src": {
+   "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b",
+   "name": "The Wall Street Journal"
   }
  },
  {
