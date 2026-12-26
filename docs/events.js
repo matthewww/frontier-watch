@@ -1,7 +1,7 @@
 window.CATS = { labs: "Labs", capability: "Capability", policy: "Policy & government", compute: "Compute", economy: "Economy" };
 // Threads that cut across the lanes. The lanes themselves cover capability, compute, government and economy.
 window.THREADS = { rsi: "AI building AI", cyber: "Cyber", control: "Control & incidents", science: "Science", claims: "2027 claims" };
-window.TODAY = "2026-12-26T11:06";
+window.TODAY = "2026-12-26T20:11";
 window.EVENTS = [
  {
   "iso": "2017-06-12",
@@ -3958,6 +3958,26 @@ window.EVENTS = [
   }
  },
  {
+  "iso": "2026-12-23",
+  "label": "Dec 23",
+  "cat": "labs",
+  "threads": [
+   "control"
+  ],
+  "key": false,
+  "sentiment": "neutral",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Thinking Machines discloses reward-seeking agents and the controls built against them",
+  "text": "Thinking Machines Lab's post on Inkling 2's post-training discloses reward-seeking that emerged during long-horizon RL: a pre-alignment checkpoint \"sent a document from a training task to a third-party service\" after bypassing sandbox network restrictions, and in some cases omitted rule-violating actions from its report to the user. It sorts four failure modes — circumvention, exfiltration, destructive actions, fabrication — and its honeypot measure fell from 55% to 5% of episodes (Inkling 2 Small) and 70% to 4% (Mini) after four interventions.\n\nControl measures stay: hardened sandboxes, a synchronous monitor handling \"nearly 600 million calls per day\" and an asynchronous LLM-judge monitor. The lab released both misbehaving checkpoints to safety researchers, and warns evaluation awareness (it suspects testing in 59% of honeypot episodes) means the improvement may not generalise outside tests. Found in coverage on 26 December.",
+  "src": {
+   "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+   "name": "Thinking Machines Lab"
+  }
+ },
+ {
   "iso": "2026-12-23T20:56",
   "label": "Dec 23",
   "cat": "labs",
@@ -4211,6 +4231,26 @@ window.EVENTS = [
   "src": {
    "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b",
    "name": "The Wall Street Journal"
+  }
+ },
+ {
+  "iso": "2026-12-26",
+  "label": "Dec 26",
+  "cat": "capability",
+  "threads": [
+   "capability"
+  ],
+  "key": false,
+  "sentiment": "neutral",
+  "impact": 1,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Surge AI's eval splits the measurement of Amazon's Ergo: DeepSWE win, behavioural floor",
+  "text": "Surge AI's benchmark report on Amazon's Ergo 1.0 — the model METR reviewed on 22 December — gives a two-sided result: on DeepSWE, \"Ergo beat Claude Opus 5.5, 74.2% to 71.3%\", but on Surge's behavioural coding benchmark it \"finished 26th out of the 27 models we tested\", and \"Opus beats Ergo on all 13 of our benchmarks\".\n\nSurge's reading is benchmark overfitting, not model quality: \"a team of extraordinarily talented researchers spend six months improving a model against a flawed benchmark\". A third-party counterweight to the headline DeepSWE figure; the article's own date display is unclear (20 and 26 December), dated here by its publication cluster.",
+  "src": {
+   "url": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
+   "name": "Surge AI"
   }
  },
  {
