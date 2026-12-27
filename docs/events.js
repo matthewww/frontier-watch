@@ -1,7 +1,7 @@
 window.CATS = { labs: "Labs", capability: "Capability", policy: "Policy & government", compute: "Compute", economy: "Economy" };
 // Threads that cut across the lanes. The lanes themselves cover capability, compute, government and economy.
 window.THREADS = { rsi: "AI building AI", cyber: "Cyber", control: "Control & incidents", science: "Science", claims: "2027 claims" };
-window.TODAY = "2026-12-26T20:11";
+window.TODAY = "2026-12-27T11:16";
 window.EVENTS = [
  {
   "iso": "2017-06-12",
@@ -3839,6 +3839,102 @@ window.EVENTS = [
   "src": {
    "url": "https://www.msn.com/en-us/news/other/factbox-ai-firms-seek-to-shape-us-rules-before-democrats-take-control-of-congress/ar-AA2k9gD7",
    "name": "Reuters Factbox (read via The News International)"
+  }
+ },
+ {
+  "iso": "2026-12-24",
+  "label": "Dec 24",
+  "cat": "capability",
+  "threads": [
+   "cyber"
+  ],
+  "key": false,
+  "sentiment": "accel",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "PaperCut warns zero-days in its print servers are under active AI-assisted exploitation",
+  "text": "The vendor's advance notice says \"threat actors are actively exploiting multiple vulnerabilities in internet-facing servers using artificial intelligence (AI)-assisted, multi-step attacks\" on NG/MF Application Servers, timed for reduced holiday staffing. Even freshly patched 26.0.7 and 25.0.14 remain vulnerable until fixes due 28 December 23:00 UTC; version-24 users must upgrade twice.\n\nPaperCut says researchers used AI to find the exploit chains and it has reports of similar techniques in live attacks, and warns automated tooling can produce working exploits from released patches \"within 24 to 48 hours\". Customers are told to block inbound internet access. The Hacker News reports Anthropic's threat-intelligence team is helping with detection and fixes. Vendor advisory page unfetchable; read via Field Effect.",
+  "src": {
+   "url": "https://fieldeffect.com/blog/active-exploitation-of-zero-day-vulnerabilities-in-ngmf-servers",
+   "name": "Field Effect (on PaperCut's advisory)"
+  }
+ },
+ {
+  "iso": "2026-12-24",
+  "label": "Dec 24",
+  "cat": "compute",
+  "threads": [],
+  "key": false,
+  "sentiment": "brake",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "New York signs the Responsible Data Center Development Act; moratorium extended to end-2027",
+  "text": "Governor Hochul signs the law (S.10642/A.11560) described as the nation's strongest against unchecked hyperscale data-centre development: the July 2026 executive-order moratorium on 36MW+ facilities is extended by six months, to the end of 2027; sales-tax breaks end for 20MW+ facilities, which must supply their own power or pay a premium, procure 70% renewable energy by 2040, and pay $1 million per megawatt into a community fund with binding benefits agreements. Hospitals and schools are exempt.\n\n\"If Big Tech wants to do business in New York, these companies will have to pay their own electric bills.\" The release never says AI, but coverage framed the pause as an AI data-centre freeze; first seen at headline level on 25 December.",
+  "src": {
+   "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law",
+   "name": "Governor Hochul"
+  }
+ },
+ {
+  "iso": "2026-12-25",
+  "label": "Dec 25",
+  "cat": "compute",
+  "threads": [],
+  "key": false,
+  "sentiment": "accel",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Japan's Cabinet approves a ¥160 trillion five-year growth strategy spanning AI, chips and data centres",
+  "text": "Adopted 25 December: about ¥160 trillion of public-private investment over fiscal 2027-31 (about ¥27.2 trillion government), ¥39.4 trillion for semiconductors including physical AI, ¥4.6 trillion for robotics, and ¥21.9 trillion for cloud and data centres — over 10GW of added data-centre capacity by fiscal 2031 and 20GW by fiscal 2035, backed by about 15GW of new power infrastructure.\n\nTargets include 2nm mass production in H2 fiscal 2027 and ¥15 trillion of domestic chip sales by 2030. Mostly private money; the financing special account still needs legislation in the next Diet session. Read via Unite.AI; corroborated at headline level by TNW and others.",
+  "src": {
+   "url": "https://www.unite.ai/japans-cabinet-approves-five-year-ai-and-chip-investment-plan/",
+   "name": "Unite.AI"
+  }
+ },
+ {
+  "iso": "2026-12-26",
+  "label": "Dec 26",
+  "cat": "capability",
+  "threads": [
+   "cyber"
+  ],
+  "key": false,
+  "sentiment": "accel",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Orlando Health confirms an attack by Artex, the AI hacking tool; systems offline about six days",
+  "text": "The hospital system says it was \"actively defending select systems against Artex, an AI-enabled hacking tool\" and took systems offline to protect patients and staff; the attack is reported contained after about six days, with hospitals on paper records, MyChart restored and Epic EHR restoration awaiting security clearance. It has not said whether patient data was accessed.\n\nArtex is the AI-agent framework the FBI named on 5 December and that Hunt.io found in the 130+ defence-supplier campaign — its first confirmed large hospital-system victim. Updates ran from 25 to 27 December.",
+  "src": {
+   "url": "https://www.clickorlando.com/news/local/2026/12/26/orlando-health-says-cyberattack-contained/",
+   "name": "WKMG News 6"
+  }
+ },
+ {
+  "iso": "2026-12-26",
+  "label": "Dec 26",
+  "cat": "capability",
+  "threads": [
+   "cyber"
+  ],
+  "key": false,
+  "sentiment": "accel",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Caixin: an AI-driven attack wave hit more than 50 Chinese payment firms through ERP systems",
+  "text": "Caixin reports (26 December, citing industry sources; the latest wave on the evening of 24 December) that attackers broke into ERP and office-automation systems at more than 50 Chinese payment companies — many running Kingdee or Yonyou software — then modified code and issued fraudulent transfer instructions through bank-enterprise direct-connection interfaces; one company lost several million yuan.\n\nThe first reported AI-attributed attack wave inside China's payment infrastructure. Context from the same report: Group-IB counted AI-driven intrusions at 54 financial organisations worldwide from August to early December, up from one in the first half of the year. Single source (Caixin).",
+  "src": {
+   "url": "https://securityaffairs.com/",
+   "name": "Security Affairs (on Caixin)"
   }
  },
  {
