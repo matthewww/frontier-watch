@@ -1,7 +1,7 @@
 window.CATS = { labs: "Labs", capability: "Capability", policy: "Policy & government", compute: "Compute", economy: "Economy" };
 // Threads that cut across the lanes. The lanes themselves cover capability, compute, government and economy.
 window.THREADS = { rsi: "AI building AI", cyber: "Cyber", control: "Control & incidents", science: "Science", claims: "2027 claims" };
-window.TODAY = "2026-12-27T11:16";
+window.TODAY = "2026-12-27T20:47";
 window.EVENTS = [
  {
   "iso": "2017-06-12",
@@ -4347,6 +4347,46 @@ window.EVENTS = [
   "src": {
    "url": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
    "name": "Surge AI"
+  }
+ },
+ {
+  "iso": "2026-12-27",
+  "label": "Dec 27",
+  "cat": "policy",
+  "threads": [
+   "cyber"
+  ],
+  "key": false,
+  "sentiment": "accel",
+  "impact": 3,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Singapore police and CSA confirm AI tools including Artex in the recent data breaches; suspects identified",
+  "text": "Singapore's police force and Cyber Security Agency say the recent data breaches — including NHG Health's breach of about 1.1 million people's data — involved AI-enabled tools, naming Artex and \"agentic offensive frameworks\"; suspects have been identified and are believed to be overseas. Same-day reporting adds breaches at Wego (hotel-booking data) and Maybank Singapore ($227,000 in unauthorised fund transfers).\n\nThe first official confirmation that Artex — the tool the FBI named on 5 December and Orlando Health confirmed facing on 25 December — was used across two continents. Read only at headline level: the Straits Times, CNA and Business Times articles were not fetchable.",
+  "src": {
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVGRSS1h1OUVnQzR0eGRpRlJIT0ZlZ3RqQldnVzdwV1loQ3FpcElBYWNLZGNKUG45aXV2c1EwWWdKeWFsREdReklfZUlOSV9VeHluSmZrZUJEMWhoV01INnVRLU1YMjduR3psdlVrSGtVc0ZaaTlkaWtQRHgxclFNdG9vczRRVjBwdWhWVmxhNld6ZnR6Y2xqTU81ZnZHUUs3TmtyNGc2NkoxTmEtVWRVdy13azBZdW5HUzk1NUhGZw?oc=5",
+   "name": "Straits Times, CNA and Business Times headlines via Google News"
+  }
+ },
+ {
+  "iso": "2026-12-27",
+  "label": "Dec 27",
+  "cat": "labs",
+  "threads": [
+   "cyber"
+  ],
+  "key": false,
+  "sentiment": "brake",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "DeepMind adds dedicated cryptanalysis safeguards to Gemini and bans using its models to weaken cryptography",
+  "text": "Google DeepMind announces dedicated cryptanalysis safeguards on its latest Gemini models, Carbon and Neon, and updates its Generative AI Prohibited Use Policy to ban using its models to break or weaken \"widely used cryptography\". It says AI \"is rapidly accelerating the risk of breaking widely used cryptography\" and cites the 2 December NSA, CISA and National Cyber Director advisory on post-quantum migration.\n\nLegitimate security work stays allowed; the lab expects the guardrails to affect \"a limited number of very specific requests\". The first lab usage-policy change built directly on the December cryptanalysis wave; the cryptographic watch tracks it in depth.",
+  "src": {
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "name": "Google DeepMind"
   }
  },
  {
