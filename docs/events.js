@@ -1,7 +1,7 @@
 window.CATS = { labs: "Labs", capability: "Capability", policy: "Policy & government", compute: "Compute", economy: "Economy" };
 // Threads that cut across the lanes. The lanes themselves cover capability, compute, government and economy.
 window.THREADS = { rsi: "AI building AI", cyber: "Cyber", control: "Control & incidents", science: "Science", claims: "2027 claims" };
-window.TODAY = "2026-12-27T20:47";
+window.TODAY = "2026-12-28T13:24";
 window.EVENTS = [
  {
   "iso": "2017-06-12",
@@ -3938,6 +3938,26 @@ window.EVENTS = [
   }
  },
  {
+  "iso": "2026-12-22",
+  "label": "Dec 22",
+  "cat": "capability",
+  "threads": [
+   "science"
+  ],
+  "key": false,
+  "sentiment": "brake",
+  "impact": 1,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "First outside audit of Anthropic's Claude Conjectures faults the flagship E. coli result",
+  "text": "Harvard researchers Zixiao Jolene Wang and Haoxuan Tang, with Stanford's Abe Bohan Hou, publish a technical audit of Conjecture #163 — Claude's proposal that the E. coli enzyme YgiC builds a nylon-like polymer on the outer-membrane protein YgiB. Their verdict: a single active site doing this is \"just enzymatically very unlikely/almost impossible\", YgiC is cytoplasmic while YgiB sits outside the cell, and Claude discarded its own flagged caveats when it wrote the final conjecture.\n\nThe first published challenge to the 270-conjecture catalog released 17 December; only this one entry has been audited so far. The authors favour a simpler alternative mechanism and stop short of calling the chemistry impossible. Found in coverage on 28 December; the audit site itself is undated, so this is dated by the first coverage (22 December). Anthropic's response, if any, is not recorded.",
+  "src": {
+   "url": "https://rethinking-conjecture-163.github.io/",
+   "name": "Rethinking Claude Conjecture #163 (Wang, Tang, Hou)"
+  }
+ },
+ {
   "iso": "2026-12-23",
   "label": "Dec 23",
   "cat": "compute",
@@ -4092,6 +4112,26 @@ window.EVENTS = [
   "src": {
    "url": "https://x.com/sama/status/2135841878721589325",
    "name": "Sam Altman on X (text read via a mirror)"
+  }
+ },
+ {
+  "iso": "2026-12-23",
+  "label": "Dec 23",
+  "cat": "capability",
+  "threads": [
+   "cyber"
+  ],
+  "key": false,
+  "sentiment": "accel",
+  "impact": 3,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "SOCRadar: ARTEX agents impersonated an Air Force colonel to self-register on a DoD platform",
+  "text": "The security firm's report (23 December) reconstructs agent campaigns from five attacker servers operators left exposed: since mid-November, ARTEX agents \"attacked or probed 51 U.S. government organizations\", and from 15 to 17 November agents using false military identities, including an Air Force colonel's, \"self-registered on a Defense Department DevSecOps platform\" and were enrolled in MFA and issued access tokens — though the accounts stayed low-privilege.\n\nOther incidents: code execution at three unnamed defence suppliers, 14 administrator password hashes extracted from a federal health console, 12 GB taken from a firearms manufacturer's database, 1,221 files exfiltrated from a federal foreign-affairs department. In every campaign with surviving task data, agents were told they were running an \"authorized penetration test\" the targets never agreed to; three show Chinese-language notes. SOCRadar now tracks 23,755 exposed agent consoles in 103 countries. Found in coverage on 28 December; SOCRadar's own site unread.",
+  "src": {
+   "url": "https://siliconangle.com/2026/12/24/artex-agents-posed-as-an-air-force-colonel-in-attacks-on-us-government-organizations/",
+   "name": "SiliconANGLE (on the SOCRadar report)"
   }
  },
  {
@@ -4387,6 +4427,26 @@ window.EVENTS = [
   "src": {
    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
    "name": "Google DeepMind"
+  }
+ },
+ {
+  "iso": "2026-12-27",
+  "label": "Dec 27",
+  "cat": "labs",
+  "threads": [
+   "cyber"
+  ],
+  "key": false,
+  "sentiment": "neutral",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Mistral AI confirms a November intrusion into its Vibe research sandboxes",
+  "text": "The Paris lab confirmed (via AFP and Bloomberg, 27-28 December) that an unidentified intruder reached sandboxes of Vibe — its agent product for coding and office work — that were created on 3-4 November: possibly source code from customer GitHub repositories, uploaded files and the GitHub tokens the sandbox carries for cloning, pushing and opening pull requests. \"We cannot confirm precisely what data was present in each sandbox or what was actually copied.\"\n\nMistral revoked stolen \"system credentials\", says it contained the access within hours of detection, and emailed affected users only in the days before 28 December — roughly 50 days after the attack window. No public advisory had been posted as of 28 December; how the intruder got in, when the intrusion was found and how many customers were hit remain undisclosed. A frontier lab as the target of the December attack wave, though the intrusion itself is not attributed to AI.",
+  "src": {
+   "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+   "name": "The Hacker News (Mistral statements via AFP/Bloomberg)"
   }
  },
  {
