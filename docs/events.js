@@ -1,7 +1,7 @@
 window.CATS = { labs: "Labs", capability: "Capability", policy: "Policy & government", compute: "Compute", economy: "Economy" };
 // Threads that cut across the lanes. The lanes themselves cover capability, compute, government and economy.
 window.THREADS = { rsi: "AI building AI", cyber: "Cyber", control: "Control & incidents", science: "Science", claims: "2027 claims" };
-window.TODAY = "2026-12-29T12:48";
+window.TODAY = "2026-12-29T22:16";
 window.EVENTS = [
  {
   "iso": "2017-06-12",
@@ -4557,6 +4557,108 @@ window.EVENTS = [
   "src": {
    "url": "https://cowboystatedaily.com/",
    "name": "Cowboy State Daily (read via its front page)"
+  }
+ },
+ {
+  "iso": "2026-12-27",
+  "label": "Dec 27",
+  "cat": "capability",
+  "threads": [
+   "science"
+  ],
+  "key": true,
+  "sentiment": "accel",
+  "impact": 3,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "MIT kernel-verifies OpenAI's Lean proofs of the full BSD and Sato-Tate conjectures",
+  "text": "Andrew Sutherland (MIT) publishes verification files for Lean proofs in OpenAI's openai/math repo at a December commit: all 88 checks passed across eleven comparator challenges — full BSD for every abelian variety over a number field, including the leading-coefficient formula and Sha finiteness, plus Sato-Tate equidistribution and the Kato main conjecture (3.58 million lines on top of Mathlib).\n\nNine challenges passed Lean's own kernel only with two author-supplied patches; the independent kernels accepted every declaration in minutes. The standing caveat: \"Whether they say what the scope document and the papers claim is a separate question, which these checks do not answer.\" Checks ran 27-29 December; page updated 29 Dec 06:46 UTC. It covers the pieces the 20 December weak-BSD verification left open.",
+  "src": {
+   "url": "https://math.mit.edu/~drew/full-bsd/",
+   "name": "Andrew Sutherland, MIT"
+  }
+ },
+ {
+  "iso": "2026-12-29T15:31",
+  "label": "Dec 29",
+  "cat": "capability",
+  "threads": [
+   "science",
+   "rsi"
+  ],
+  "key": false,
+  "sentiment": "accel",
+  "impact": 3,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Anonymous 18-million-line Langlands proof library goes under independent verification",
+  "text": "An anonymous GitHub user (constantterm/gln) posts about 18,164,373 lines of Lean claiming Langlands reciprocity for GLn — 3,858 theorems including Ramanujan-Selberg and Riemann-hypothesis statements — with a README dated 25 December, sixty years to the day after Langlands formulated the programme. Scientific American reports every prior proof of comparable scale came from OpenAI or Anthropic models and speculation points to Alpöge (unconfirmed).\n\nMIT's Andrew Sutherland is machine-checking it: 5 of 8 checks passed, the comparator still running, \"Nothing has been rejected\" — but \"Whether they say what their names suggest is a separate question, which these checks do not answer.\" Found in coverage on 29 December.",
+  "src": {
+   "url": "https://math.mit.edu/~drew/gln/",
+   "name": "Andrew Sutherland, MIT"
+  }
+ },
+ {
+  "iso": "2026-12-29",
+  "label": "Dec 29",
+  "cat": "labs",
+  "threads": [
+   "cyber",
+   "rsi"
+  ],
+  "key": true,
+  "sentiment": "neutral",
+  "impact": 3,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Google confirms Gemini 4 model code stolen from a cloud testing environment",
+  "text": "Google discloses that a hacker exploited a vulnerability \"involving an employee credential\" to copy code of Gemini 4 Carbon and Gemini 4 Hydrogen from a cloud testing environment on 24-25 December; disclosed 29 December, the FBI is investigating (per the FT) and Alphabet filed a material-incident disclosure with the SEC. Google reports \"no signs of model tampering, insider involvement, or unauthorised access to customer, user, or training data\", has not said whether weights were taken, and says it has seen \"multiple attempts to access, copy or work out\" model code, citing a February distillation campaign of over 100,000 prompts.\n\nReuters calls it the first publicly disclosed theft of AI technology from a major Silicon Valley firm; experts say the severity turns on whether weights went too. Disclosed two days after Mistral's own sandbox intrusion; no link established.",
+  "src": {
+   "url": "https://www.rnz.co.nz/news/world/3382946/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach",
+   "name": "Reuters via RNZ"
+  }
+ },
+ {
+  "iso": "2026-12-29",
+  "label": "Dec 29",
+  "cat": "labs",
+  "threads": [
+   "claims",
+   "rsi",
+   "control"
+  ],
+  "key": false,
+  "sentiment": "neutral",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Suleyman's 15 predictions for 2027: knowledge-work automation by August, a loss-of-control incident, a pause only after a disaster",
+  "text": "Microsoft AI CEO Mustafa Suleyman posts a 15-point thread, \"Predictions for AI in 2027\": frontier labs breaking away \"with 100x more compute\", RSI causing \"an 'intelligence take off'\", \"AI will be able to do most of the tasks of a digital knowledge worker\" around August 2027, \"A serious loss of control incident\", and \"World leaders agree to a pause\" — but only after a disaster, capping intelligence and setting safety milestones. He also predicts a cyberattack on critical infrastructure and the first use of the US-China AI hotline.\n\nWires (Anadolu, NDTV Profit) report he expects AI to outsmart any human by end-2027. A lab leader sketching what an early-2027 \"moment\" could be; he proposes a token tax toward basic income.",
+  "src": {
+   "url": "https://threadreaderapp.com/thread/2137942334503370810",
+   "name": "Mustafa Suleyman on X (read via Threadreader)"
+  }
+ },
+ {
+  "iso": "2026-12-29",
+  "label": "Dec 29",
+  "cat": "policy",
+  "threads": [],
+  "key": false,
+  "sentiment": "neutral",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "House Democrats call five tech CEOs to a February 9 AI hearing",
+  "text": "The House Energy and Commerce Committee's Democratic majority calls Elon Musk, Mark Zuckerberg, Sam Altman, Sundar Pichai and Dario Amodei to testify on AI safety on 9 February — the new Congress's first major AI hearing, confirmed by CNBC, Fast Company and the Telegraph (\"Tech bosses agree to be grilled by Democrats over AI\"). It follows the labs' December rush to propose regulation ahead of Democrats taking control in January.\n\nElizabeth Warren separately warned against letting AI companies set their own rules. What the hearing will examine is not yet announced.",
+  "src": {
+   "url": "https://news.google.com/rss/search?q=House+AI+hearing+February+9+Amodei+Altman+testify&hl=en-US&gl=US&ceid=US:en",
+   "name": "CNBC, Fast Company and Telegraph headlines via Google News"
   }
  },
  {

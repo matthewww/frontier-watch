@@ -112,5 +112,14 @@ window.CLAIMS = [
   "test": "AI performs 8 of the 10 listed tasks, including Nobel-calibre discoveries, Pulitzer-calibre books and 10,000+ lines of bug-free code with little human involvement. Marcus pays $2,000 if it does; Brundage pays $20,000 if not.",
   "status": "open", "statusNote": null,
   "threads": ["claims", "capability"], "u": "https://garymarcus.substack.com/p/where-will-ai-be-at-the-end-of-2027", "n": "Marcus on AI"
+ },
+ {
+  "id": "suleyman-knowledge-worker-2027", "who": "Mustafa Suleyman", "role": "CEO, Microsoft AI",
+  "said": "2026-12-29",
+  "quote": "AI will be able to do most of the tasks of a digital knowledge worker",
+  "target": "around August 2027",
+  "test": "AI performs most of the tasks of a digital knowledge worker (he adds actual job losses would spread over five-plus years).",
+  "status": "open", "statusNote": null,
+  "threads": ["claims", "rsi"], "u": "https://threadreaderapp.com/thread/2137942334503370810", "n": "Mustafa Suleyman on X (read via Threadreader)"
  }
 ];
