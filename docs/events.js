@@ -1,7 +1,7 @@
 window.CATS = { labs: "Labs", capability: "Capability", policy: "Policy & government", compute: "Compute", economy: "Economy" };
 // Threads that cut across the lanes. The lanes themselves cover capability, compute, government and economy.
 window.THREADS = { rsi: "AI building AI", cyber: "Cyber", control: "Control & incidents", science: "Science", claims: "2027 claims" };
-window.TODAY = "2026-12-28T13:24";
+window.TODAY = "2026-12-29T12:48";
 window.EVENTS = [
  {
   "iso": "2017-06-12",
@@ -4447,6 +4447,116 @@ window.EVENTS = [
   "src": {
    "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
    "name": "The Hacker News (Mistral statements via AFP/Bloomberg)"
+  }
+ },
+ {
+  "iso": "2026-12-27",
+  "label": "Dec 27",
+  "cat": "compute",
+  "threads": [],
+  "key": false,
+  "sentiment": "brake",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "SoftBank pauses SB Energy's IPO, stalling funding for the $500bn Ohio AI campus",
+  "text": "Bloomberg reports (27-28 December) that SoftBank has paused the listing of SB Energy, which was to help fund its roughly $500 billion Ohio AI data-centre campus, and that a $1.5 billion Nvidia share purchase planned off the back of it stalls too. SB Group's own financial costs have more than doubled.\n\nOfficials told the Columbus Dispatch the Ohio project itself remains on track. Headline-level: the Bloomberg original and the re-reports were not readable; found in coverage on 28 December.",
+  "src": {
+   "url": "https://news.google.com/rss/search?q=SB%20Energy%20IPO%20pause&hl=en-US&gl=US&ceid=US:en",
+   "name": "Bloomberg via Google News (headline-level re-reports)"
+  }
+ },
+ {
+  "iso": "2026-12-27T21:39",
+  "label": "Dec 27",
+  "cat": "compute",
+  "threads": [],
+  "key": false,
+  "sentiment": "brake",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Trump reverses: will not sign the chip export bill but will let it become law",
+  "text": "On Truth Social (27 December, Reuters timestamp 21:39 UTC) Trump writes: \"I will allow this misguided legislation to move forward, but will not sign it because it is so bad and dangerous for our country\" — reversing his 24 December pledge to sign. Under the ten-day rule the Export Controls Modernization Act becomes law without his signature around 1 January, Congress still being in session.\n\nHe calls it an \"unnecessary measure\" that would hurt American farmers and ties with Beijing, and — per WSJ and Axios reporting quoted by Reuters — told Republicans that cutting China off from AI chips would make a Taiwan invasion \"inevitable\"; in the same post he referred to Taiwan as part of China, drawing a Taiwanese rebuttal. Bloomberg: the decision tests the US-China truce.",
+  "src": {
+   "url": "https://www.timeslive.co.za/news/world/2026-12-28-trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law/",
+   "name": "Reuters via TimesLIVE"
+  }
+ },
+ {
+  "iso": "2026-12-28",
+  "label": "Dec 28",
+  "cat": "compute",
+  "threads": [],
+  "key": false,
+  "sentiment": "brake",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Singapore brings the first criminal charges in the Nvidia chip-smuggling probe: Megaspeed",
+  "text": "Singapore charges data-centre firm Megaspeed International over the suspected illegal diversion of 576 servers containing Nvidia chips valued at $161.8 million, allegedly working with cloud firm Aperia International to move them to hardware firm Superphi. It is the seventh company and fifth individual charged in the probe; the US Justice Department indicted Chinese national Shuwei \"Sam\" Shao and two co-defendants on export-control charges earlier in December.\n\nMegaspeed says Shao \"was not and never had been employed by the company\". The first criminal charges in the case. Read via Al Jazeera and a 60-plus-outlet cluster.",
+  "src": {
+   "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips",
+   "name": "Al Jazeera"
+  }
+ },
+ {
+  "iso": "2026-12-28",
+  "label": "Dec 28",
+  "cat": "economy",
+  "threads": [],
+  "key": false,
+  "sentiment": "brake",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "FT: OpenAI misses its internal fourth-quarter target; $13.5bn burned in the quarter",
+  "text": "The Financial Times reports (story circulating 28 December) that OpenAI's fourth-quarter 2026 results fell short of internal targets: growth has cooled since a $50 billion annualised revenue run-rate in the summer, the company burned $13.5 billion of cash in the latest quarter, and it plans roughly $600 billion of computing-infrastructure spending through 2030. President Greg Brockman reportedly told employees growth and efficiency will take priority over adding users.\n\nNebius, CoreWeave and Oracle shares fell about 4% on the report. Single source — the FT body unread; read via 24/7 Wall St.",
+  "src": {
+   "url": "https://247wallst.com/tech/2026/12/28/nebius-and-coreweave-fall-4-as-openai-reportedly-misses-its-internal-fourth-quarter-target-and-burns-billions-in-cash/",
+   "name": "24/7 Wall St. (on the FT report)"
+  }
+ },
+ {
+  "iso": "2026-12-28",
+  "label": "Dec 28",
+  "cat": "labs",
+  "threads": [],
+  "key": false,
+  "sentiment": "brake",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Anthropic removes a hidden Claude Desktop device-check after users find it",
+  "text": "Anthropic's support post confirms it ran a fraud-prevention \"device check\" inside Claude Desktop from 15 to 27 December — aimed at bulk fake accounts being resold — that reached \"fewer than 10% of Free, Pro, Max, and Ultra accounts\" and collected hashed device identifiers, hardware, security and VPN settings and region data; never chats or anything typed. Users found a dormant module nicknamed \"Umber Finch\" that could tally keypresses, check open ports and scan hardware; some called it spyware.\n\nAnthropic disabled the test, is deleting the data, concedes the code \"was broader than the test required\", and says the mobile apps ran similar code, now off. Found in coverage on 28 December; engineer Addy Osmani posted \"I want to say that we're sorry.\"",
+  "src": {
+   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "name": "Anthropic support post"
+  }
+ },
+ {
+  "iso": "2026-12-28",
+  "label": "Dec 28",
+  "cat": "capability",
+  "threads": [
+   "cyber"
+  ],
+  "key": false,
+  "sentiment": "accel",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Wyoming declares a cyberattack state of emergency; personal data taken from state systems",
+  "text": "Governor Mark Gordon declares a state of emergency (Executive Order 2026-0013) at a press conference on 28 December over a wave of cyberattacks on state web servers and a payroll vendor — one on Christmas Day. Officials confirm personal information of state employees and residents was taken; dozens of state websites remain offline and the National Guard is on call.\n\nNational security-trade outlets describe the attacks as AI-assisted; Wyoming's own local coverage mentions no AI attribution, so the AI element is not confirmed by the state. Read via Cowboy State Daily and Wyoming Public Media (front pages).",
+  "src": {
+   "url": "https://cowboystatedaily.com/",
+   "name": "Cowboy State Daily (read via its front page)"
   }
  },
  {
