@@ -1,7 +1,7 @@
 window.CATS = { labs: "Labs", capability: "Capability", policy: "Policy & government", compute: "Compute", economy: "Economy" };
 // Threads that cut across the lanes. The lanes themselves cover capability, compute, government and economy.
 window.THREADS = { rsi: "AI building AI", cyber: "Cyber", control: "Control & incidents", science: "Science", claims: "2027 claims" };
-window.TODAY = "2026-12-29T22:16";
+window.TODAY = "2026-12-30T12:10";
 window.EVENTS = [
  {
   "iso": "2017-06-12",
@@ -4659,6 +4659,104 @@ window.EVENTS = [
   "src": {
    "url": "https://news.google.com/rss/search?q=House+AI+hearing+February+9+Amodei+Altman+testify&hl=en-US&gl=US&ceid=US:en",
    "name": "CNBC, Fast Company and Telegraph headlines via Google News"
+  }
+ },
+ {
+  "iso": "2026-12-29",
+  "label": "Dec 29",
+  "cat": "capability",
+  "threads": [
+   "cyber"
+  ],
+  "key": false,
+  "sentiment": "accel",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Spain arrests a man in Barcelona over the AI-attributed attack on the DGT traffic authority",
+  "text": "Spanish authorities announced late on 29 December that a man was detained in Barcelona after a home search, in a joint operation (\"Operation Gridlock\") of the police, Civil Guard, National Cryptologic Center and Madrid prosecutors. The attack, detected around 21 December, knocked out the miDGT mobile app and restricted online traffic procedures for citizens, dealerships and transport firms.\n\nInvestigators reported signs that the suspect used AI to automate attack stages and run multiple operations at once, and are probing whether he targeted other agencies and companies. The first arrest reported in the AI-attributed attack wave.",
+  "src": {
+   "url": "https://www.thenews.com.pk/latest/1429622-spain-arrests-barcelona-man-suspected-of-ai-powered-cyberattack-on-dgt-traffic-authority",
+   "name": "The News International (on wire reporting)"
+  }
+ },
+ {
+  "iso": "2026-12-30",
+  "label": "Dec 30",
+  "cat": "policy",
+  "threads": [
+   "rsi"
+  ],
+  "key": true,
+  "sentiment": "accel",
+  "impact": 3,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "South Korea funds its own frontier AI company — with a roadmap to fully autonomous AI research by 2035",
+  "text": "At the 17th Science and Technology Ministerial Meeting (30 December, chaired by Deputy PM and Science Minister Bae Kyung-hoon) South Korea approved ₩4.645 trillion (~$3.4bn) of 2027 public investment to found a \"Frontier AI\" company: government stake capped at 30%, private investors holding at least 70% and matching the public money through 2030, applications from 31 December, and a model competitive with leading open models targeted for 2027.\n\nBusinessKorea reports 8,000 of the government's 33,000 GPUs going to the project; Unite.AI, reading the ministry's plan documents, reports a July 2027 launch target and applicants required to show 10,000 Vera Rubin-class GPUs. The same meeting set an \"AI Scientist\" roadmap — human-AI collaboration by 2029, human-supervised autonomous operation by 2032, fully autonomous research by 2035 — the first government timetable ending in autonomous AI research. Framed as a response to US and Chinese labs restricting access to frontier models.",
+  "src": {
+   "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=285019",
+   "name": "BusinessKorea"
+  }
+ },
+ {
+  "iso": "2026-12-30",
+  "label": "Dec 30",
+  "cat": "capability",
+  "threads": [
+   "cyber"
+  ],
+  "key": false,
+  "sentiment": "accel",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Singapore raises its cyber alert as the AI-linked wave reaches Changi Airport and Singapore Pools",
+  "text": "Bloomberg reports (30 December) that Singapore raised its national cyber threat alert on 21 December as the AI-linked attack wave spread: Changi Airport Group disclosed passport data for roughly 1.7 million passengers stolen (detected 6 December; \"no credit card or banking details were compromised\"), and Singapore Pools disclosed ID numbers and residential addresses of about 494,000 customers (26 December) — on top of NHG Health's 1.1 million.\n\nThe 27 December police/CSA advisory names three \"agentic offensive frameworks\" — ARTEX, CyberStrikeAI and Cairn; per ETNews a tracking platform counted 7,650 internet addresses running AI hacking agents worldwide in one week, 479 in Singapore. CNBC separately reports about $20M in unauthorised transfers across Asian banks, with banks compensating customers. Bloomberg's original was not readable; the detail rests on an AI Weekly rewrite.",
+  "src": {
+   "url": "https://aiweekly.co/alerts/singapore-raises-cyber-alert-as-breaches-hit-changi-nhg-pools",
+   "name": "AI Weekly (on Bloomberg)"
+  }
+ },
+ {
+  "iso": "2026-12-30",
+  "label": "Dec 30",
+  "cat": "policy",
+  "threads": [
+   "cyber"
+  ],
+  "key": false,
+  "sentiment": "neutral",
+  "impact": 1,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "India's RBI directs banks to rehearse cyberattacks as AI-powered threats mount",
+  "text": "Reuters reports (exclusive, 30 December, unnamed sources) that the Reserve Bank of India has asked banks to run cyberattack simulations and show their work as AI-powered attacks on finance mount; re-reports put the requirement at more than 25 threat and fraud scenarios. India becomes the latest major economy to respond administratively to the AI attack wave, after Japan's reported incident-reporting bill order and a dozen national advisories.\n\nReuters's own piece was not readable; the figure of 25+ scenarios rests on re-reports.",
+  "src": {
+   "url": "https://news.google.com/rss/search?q=RBI+banks+cyberattack+simulation+AI+when:2d&hl=en-US&gl=US&ceid=US:en",
+   "name": "Reuters exclusive (headlines via Google News)"
+  }
+ },
+ {
+  "iso": "2026-12-30",
+  "label": "Dec 30",
+  "cat": "compute",
+  "threads": [],
+  "key": false,
+  "sentiment": "accel",
+  "impact": 1,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Huawei: record 2026 revenue above ¥1 trillion as Ascend 950 chips ramp",
+  "text": "Huawei's year-end statement puts 2026 revenue above 1 trillion yuan (~$150 billion) for the first time, a record, as its Ascend 950 AI chips ramp production; rotating chairman Xu Zhijun (Eric Xu) warns of \"prolonged tightness\" in advanced-process chip supply under US sanctions.\n\nThe clearest measure yet of the sanctioned Chinese AI-chip buildout's scale. Headline-level: read via six rewrites (Chosunbiz, China Labour Bulletin, MLQ.ai and others); the statement itself was not read.",
+  "src": {
+   "url": "https://news.google.com/rss/search?q=Huawei+trillion+yuan+revenue+Ascend+950&hl=en-US&gl=US&ceid=US:en",
+   "name": "Headline cluster (Chosunbiz, China Labour Bulletin, MLQ.ai)"
   }
  },
  {
