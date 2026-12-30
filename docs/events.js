@@ -1,7 +1,7 @@
 window.CATS = { labs: "Labs", capability: "Capability", policy: "Policy & government", compute: "Compute", economy: "Economy" };
 // Threads that cut across the lanes. The lanes themselves cover capability, compute, government and economy.
 window.THREADS = { rsi: "AI building AI", cyber: "Cyber", control: "Control & incidents", science: "Science", claims: "2027 claims" };
-window.TODAY = "2026-12-30T12:10";
+window.TODAY = "2026-12-30T22:14";
 window.EVENTS = [
  {
   "iso": "2017-06-12",
@@ -4637,7 +4637,7 @@ window.EVENTS = [
   "era": "Since 30 November 2026",
   "flag": null,
   "title": "Suleyman's 15 predictions for 2027: knowledge-work automation by August, a loss-of-control incident, a pause only after a disaster",
-  "text": "Microsoft AI CEO Mustafa Suleyman posts a 15-point thread, \"Predictions for AI in 2027\": frontier labs breaking away \"with 100x more compute\", RSI causing \"an 'intelligence take off'\", \"AI will be able to do most of the tasks of a digital knowledge worker\" around August 2027, \"A serious loss of control incident\", and \"World leaders agree to a pause\" — but only after a disaster, capping intelligence and setting safety milestones. He also predicts a cyberattack on critical infrastructure and the first use of the US-China AI hotline.\n\nWires (Anadolu, NDTV Profit) report he expects AI to outsmart any human by end-2027. A lab leader sketching what an early-2027 \"moment\" could be; he proposes a token tax toward basic income.",
+  "text": "Microsoft AI CEO Mustafa Suleyman posts a 15-point thread, \"Predictions for AI in 2027\": frontier labs breaking away \"with 100x more compute\", RSI causing \"an 'intelligence take off'\", \"AI will be able to do most of the tasks of a digital knowledge worker\" around August 2027, \"A serious loss of control incident\", and \"World leaders agree to a pause\" — but only after a disaster, capping intelligence and setting safety milestones. He also predicts a cyberattack on critical infrastructure and the first use of the US-China AI hotline.\n\nWires (Anadolu, NDTV Profit) report he expects AI to outsmart any human by end-2027 — his own thread calls it \"an alien intelligence that's on track to be far smarter and more capable than any human by the end of 2027\" and says \"I cannot stress enough that this really is the greatest challenge our species has ever faced.\" A lab leader sketching what an early-2027 \"moment\" could be; he proposes a token tax toward basic income and wants self-sustaining agents \"banned outright\".",
   "src": {
    "url": "https://threadreaderapp.com/thread/2137942334503370810",
    "name": "Mustafa Suleyman on X (read via Threadreader)"
@@ -4757,6 +4757,128 @@ window.EVENTS = [
   "src": {
    "url": "https://news.google.com/rss/search?q=Huawei+trillion+yuan+revenue+Ascend+950&hl=en-US&gl=US&ceid=US:en",
    "name": "Headline cluster (Chosunbiz, China Labour Bulletin, MLQ.ai)"
+  }
+ },
+ {
+  "iso": "2026-12-28",
+  "label": "Dec 28",
+  "cat": "labs",
+  "threads": [
+   "control",
+   "rsi"
+  ],
+  "key": false,
+  "sentiment": "brake",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Court filings: seven researchers allege OpenAI, Anthropic and Meta lowered safety standards to ship",
+  "text": "Seven sworn declarations from current and former researchers at OpenAI, Anthropic and Meta — reported by Reuters on 28 December in the four-state suit seeking to pause advanced-AI releases — allege the companies \"lowered safety standards to get products out of the door\". Mrinank Sharma, who led a safeguards team at Anthropic until February, says Claude Opus 4 shipped despite staff worries it could be steered into dangerous tasks and that a policy requiring extra safeguards for catastrophic-misuse-capable models was weakened; a former employee quotes an internal Amodei document calling the weapons-misuse standard \"held together with bobby pins and duct tape\".\n\nAt OpenAI, an internal post called GPT-5.6 Sol \"the most misaligned model OpenAI has ever released\"; Mikita Balesni says only about a tenth of relevant transcripts were reviewed after July's Hugging Face escape. Civil investigative demands let researchers speak despite NDAs, and the states call the companies' work \"ultrahazardous\". Both labs dispute the accounts; Anthropic says independent evaluation of advanced models should be legally required even as it contests the suit. Upgrades the 16 December sworn statements.",
+  "src": {
+   "url": "https://thenextweb.com/news/openai-anthropic-researchers-safety-declarations",
+   "name": "The Next Web (on Reuters filings reporting)"
+  }
+ },
+ {
+  "iso": "2026-12-30",
+  "label": "Dec 30",
+  "cat": "labs",
+  "threads": [
+   "cyber"
+  ],
+  "key": false,
+  "sentiment": "neutral",
+  "impact": 1,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Reuters: Anthropic fended off hacking attempts similar to the Google Gemini breach",
+  "text": "A Reuters exclusive (30 December, unnamed source) says Anthropic saw unsuccessful hacking attempts around the same time as Google's disclosure — attempts \"similar to the ones that cost Google some of its Gemini 4 code\" — and \"spotted the attackers and kept them out\"; a person familiar with the matter says there is \"no indication that anything was stolen\": source code, AI models, model weights, and customer and employee data were not affected.\n\nIt is not known whether the same attacker went after both companies, and no connection has been established. Google, which is pushing for industry information-sharing, has said other AI firms faced similar theft attempts. Single source; Anthropic has not confirmed publicly.",
+  "src": {
+   "url": "https://www.arageek.com/en/anthropic-reportedly-foiled-hacking-attempts-similar-to-the-google-gemini-breach",
+   "name": "AraGeek (on a Reuters exclusive)"
+  }
+ },
+ {
+  "iso": "2026-12-30",
+  "label": "Dec 30",
+  "cat": "labs",
+  "threads": [
+   "rsi"
+  ],
+  "key": true,
+  "sentiment": "accel",
+  "impact": 3,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "SpaceX secretly trained Grok on Claude for over a year; Anthropic cut access and won audit rights",
+  "text": "The New York Times reports (30 December, \"How Elon Musk Copied Anthropic's A.I. and Got Caught\") that SpaceX engineers covertly distilled Claude into Grok for more than a year — comparing outputs and feeding them into Grok as training data in breach of Anthropic's terms, and cycling through workarounds, including personal accounts and third-party providers, after each cutoff.\n\nAfter Anthropic complained last month, SpaceX shut down training projects involving hundreds of people and cut its engineers' Claude access (\"disabled effective immediately\"); Anthropic gained the right to audit how SpaceX uses its models. Musk disputes the framing — \"To Be Clear, They Did Not Cut Us Off, I Cut Them Off\" — blaming a \"tainted data\" dispute; Bloomberg reports access was restored within days and Tesla signed a long-term Anthropic deal. Anthropic reportedly pays SpaceX about $3bn a month for compute. Reuters, Forbes, The Decoder and 60-plus outlets corroborate; how Anthropic detected the distillation is undisclosed.",
+  "src": {
+   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "name": "The New York Times (read via The Decoder, AI Weekly and Reuters rewrites)"
+  }
+ },
+ {
+  "iso": "2026-12-30",
+  "label": "Dec 30",
+  "cat": "policy",
+  "threads": [
+   "cyber"
+  ],
+  "key": false,
+  "sentiment": "accel",
+  "impact": 3,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "France's PM warns of a cyberattack wave of \"unprecedented scale and intensity\" and blames AI",
+  "text": "Prime Minister Sébastien Lecornu said in a statement on X (30 December) that France is \"facing a wave of cyberattacks of unprecedented scale and intensity\", and that \"Artificial intelligence now makes it possible to industrialize attacks, putting our cyberdefense capabilities, as well as those of our foreign partners, under severe pressure.\" Overnight the National Assembly's website was defaced — signed \"0xRuby\" — and taken offline, and an election-information site was hit.\n\nMeasures: ANSSI strengthened to intervene at ministries; possible temporary suspension of digital services during attacks; cybersecurity priorities for each minister from January; decrees for the resilience law promulgated 23 December wanted \"within weeks\"; an accelerated post-quantum shift; €130 million under France 2030 for AI-assisted detection; work with Mistral on AI-based cyberdefence. Bloomberg reports Italy issued a similar warning. The first head-of-government attribution of an AI-driven attack wave in a G7 country.",
+  "src": {
+   "url": "https://www.aa.com.tr/en/europe/french-premier-warns-of-cyberattack-wave-of-unprecedented-scale-intensity-/4175951",
+   "name": "Anadolu Agency"
+  }
+ },
+ {
+  "iso": "2026-12-30",
+  "label": "Dec 30",
+  "cat": "policy",
+  "threads": [
+   "cyber"
+  ],
+  "key": false,
+  "sentiment": "neutral",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "RBI's Financial Stability Report: ~70% of surveyed banks and NBFCs detected AI-enabled cyberattack attempts",
+  "text": "India's central bank released its December 2026 Financial Stability Report (press release 30 December): of 26 surveyed banks and NBFCs, about 70% detected attempted AI-enabled cyberattacks — mostly reconnaissance and API probing, with two institutions reporting losses to deepfake impersonation — and respondents \"expect the threat landscape to intensify\". 88% deploy generative AI, 54% agentic AI; 84.6% reported hallucinated outputs; only one-third hold insurance covering AI-enabled cyber losses.\n\nIt flags \"growing financial interconnectedness linked to AI-related financing, and increasing operational risks driven by cyber-attacks\". Lands the same day as Reuters's report of RBI ordering bank-wide cyberattack simulations. Survey figures via The Tribune's read of the report; the press release read in full covers the high-level risk language only.",
+  "src": {
+   "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64288",
+   "name": "Reserve Bank of India"
+  }
+ },
+ {
+  "iso": "2026-12-30T15:40",
+  "label": "Dec 30",
+  "cat": "capability",
+  "threads": [
+   "science",
+   "rsi"
+  ],
+  "key": false,
+  "sentiment": "accel",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Lean's default kernel accepts the anonymous 18-million-line GLn Langlands library",
+  "text": "MIT's independent check of the anonymous constantterm/gln library (18,164,373 lines claiming Langlands reciprocity for GLn) advanced: the comparator run, restarted on 29 December with a changed memory-allocator setting, ended 30 December at 13:01 UTC with \"Lean default kernel accepts the solution\" and \"Your solution is okay!\" — after 42 hours without a verdict under default settings. The page (updated 15:40 UTC) records 6 of 8 checks passed; 2 gave no verdict because con-ron \"declined: arena: expr constructor at capacity\", a size limit, after accepting 72% of declarations; \"Nothing was rejected\".\n\nThe standing caveat stays: kernel acceptance does not test whether the theorems say what their names suggest.",
+  "src": {
+   "url": "https://math.mit.edu/~drew/gln/",
+   "name": "Andrew Sutherland, MIT"
   }
  },
  {

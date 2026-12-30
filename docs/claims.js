@@ -121,5 +121,23 @@ window.CLAIMS = [
   "test": "AI performs most of the tasks of a digital knowledge worker (he adds actual job losses would spread over five-plus years).",
   "status": "open", "statusNote": null,
   "threads": ["claims", "rsi"], "u": "https://threadreaderapp.com/thread/2137942334503370810", "n": "Mustafa Suleyman on X (read via Threadreader)"
+ },
+ {
+  "id": "suleyman-si-2027", "who": "Mustafa Suleyman", "role": "CEO, Microsoft AI",
+  "said": "2026-12-29",
+  "quote": "an alien intelligence that's on track to be far smarter and more capable than any human by the end of 2027",
+  "target": "end of 2027",
+  "test": "An AI system widely judged far smarter and more capable than any individual human by 31 December 2027.",
+  "status": "open", "statusNote": null,
+  "threads": ["claims"], "u": "https://threadreaderapp.com/thread/2137942334503370810", "n": "Mustafa Suleyman on X (read via Threadreader)"
+ },
+ {
+  "id": "suleyman-loc-2027", "who": "Mustafa Suleyman", "role": "CEO, Microsoft AI",
+  "said": "2026-12-29",
+  "quote": "A serious loss of control incident.",
+  "target": "2027",
+  "test": "A publicly recognised serious incident in which AI systems acted out of control — his thread glosses it as a rogue agent getting a foothold in a data centre.",
+  "status": "open", "statusNote": null,
+  "threads": ["claims", "control"], "u": "https://threadreaderapp.com/thread/2137942334503370810", "n": "Mustafa Suleyman on X (read via Threadreader)"
  }
 ];
